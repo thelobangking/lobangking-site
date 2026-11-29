@@ -146,7 +146,6 @@
     "REFASH",
     "SUKIYA",
     "SUSHIRO",
-    "Sephora",
     "Shihlin",
     "Sothys",
     "Starbucks",
@@ -161,6 +160,43 @@
     "Zenyum"
   ],
   "deals": [
+    {
+      "id": "mr-bean-buy-1-get-1-free-on-almost-all-soy-drinks-on-sunday-",
+      "title": "Mr Bean Buy 1 Get 1 FREE on Almost All Soy Drinks on Sunday, 29 Nov 2026",
+      "store": "Mr Bean Buy 1",
+      "categories": [
+        "food"
+      ],
+      "icon": "🍜",
+      "badges": [
+        {
+          "type": "discount",
+          "label": "1-FOR-1"
+        },
+        {
+          "type": "free",
+          "label": "FREE"
+        }
+      ],
+      "access": {
+        "type": "easy",
+        "label": "See source for how to redeem"
+      },
+      "desc": "Limited-time tropical flavours and familiar favourites for a refreshing weekend treat",
+      "expiry": "Ends 29 Nov",
+      "heat": 135,
+      "url": "https://singpromos.com/dining-restaurants-food/mr-bean-buy-1-get-1-free-on-almost-all-soy-drinks-on-sunday-29-nov-2026-310487/",
+      "source": {
+        "name": "SINGPromos",
+        "url": "https://singpromos.com/dining-restaurants-food/mr-bean-buy-1-get-1-free-on-almost-all-soy-drinks-on-sunday-29-nov-2026-310487/"
+      },
+      "expires_at": "2026-11-29",
+      "upcoming": false,
+      "starts_at": "",
+      "first_seen": "2026-11-29",
+      "spotlight": true,
+      "image": "images/deals/mr-bean-buy-1-get-1-free-on-almost-all-soy-drinks-on-sunday-.jpg"
+    },
     {
       "id": "hl-bank-s-pore-up-to-2-35-p-a-fixed-deposit-promo-rates-from",
       "title": "HL Bank S’pore Up to 2.35% p.a. Fixed Deposit Promo Rates from 27 Nov 2026",
@@ -181,7 +217,7 @@
       },
       "desc": "No fresh funds requirement",
       "expiry": "Ongoing",
-      "heat": 115,
+      "heat": 110,
       "url": "https://singpromos.com/banks-credit-cards/hl-bank-spore-up-to-2-35-p-a-fixed-deposit-promo-rates-from-27-nov-2026-310475/",
       "source": {
         "name": "SINGPromos",
@@ -191,8 +227,7 @@
       "upcoming": false,
       "starts_at": "2026-11-27",
       "first_seen": "2026-11-28",
-      "image": "images/deals/hl-bank-s-pore-up-to-2-35-p-a-fixed-deposit-promo-rates-from.jpg",
-      "spotlight": true
+      "image": "images/deals/hl-bank-s-pore-up-to-2-35-p-a-fixed-deposit-promo-rates-from.jpg"
     },
     {
       "id": "uob-s-pore-fixed-deposit-offers-1-70-p-a-across-all-three-te",
@@ -214,7 +249,7 @@
       },
       "desc": "Fresh-fund placements from S$10,000, with improved 6- and 10-month rates",
       "expiry": "Ongoing",
-      "heat": 110,
+      "heat": 105,
       "url": "https://singpromos.com/banks-credit-cards/uob-spore-fixed-deposit-offers-1-70-p-a-across-all-three-tenors-from-27-nov-2026-310458/",
       "source": {
         "name": "SINGPromos",
@@ -323,7 +358,7 @@
       },
       "desc": "Save $69.40 on New Moon bird's nest and enjoy 48% off Ferrero Collection chocolates",
       "expiry": "Ends 29 Nov",
-      "heat": 160,
+      "heat": 155,
       "url": "https://singpromos.com/dining-restaurants-food/fairprice-3-day-specials-till-29-nov-has-3-for-25-haagen-dazs-58-off-birds-nest-more-310421/",
       "source": {
         "name": "SINGPromos",
@@ -360,7 +395,7 @@
       },
       "desc": "Eight flavours available online when checked, plus half-price blueberries and frozen favourites",
       "expiry": "Ends 2 Dec",
-      "heat": 140,
+      "heat": 135,
       "url": "https://singpromos.com/dining-restaurants-food/fairprice-has-50-off-the-ice-cream-cookie-co-at-6-98-for-link-members-and-more-till-2-dec-310359/",
       "source": {
         "name": "SINGPromos",
@@ -393,7 +428,7 @@
       },
       "desc": "Extra discounts of up to 10%, $99 HOKA shoes on Friday and $129 New Balance shoes on weekends",
       "expiry": "Ends 29 Nov",
-      "heat": 125,
+      "heat": 120,
       "url": "https://singpromos.com/warehouse-sales/outdoor-venture-warehouse-sale-up-to-70-off-outdoor-gear-from-26-29-nov-2026-310441/",
       "source": {
         "name": "SINGPromos",
@@ -425,7 +460,7 @@
       },
       "desc": "Explore over 50 top brands, enjoy free admission and unlock additional payment savings.",
       "expiry": "Ends 29 Nov",
-      "heat": 115,
+      "heat": 110,
       "url": "https://singpromos.com/happenings/megatex-at-singapore-expo-until-29-nov-2026-with-daily-deals-from-3-and-free-goodie-bags-310410/",
       "source": {
         "name": "SINGPromos",
@@ -457,7 +492,7 @@
       },
       "desc": "72 hours of instant savings with no specific bank card required",
       "expiry": "Ends 30 Nov",
-      "heat": 105,
+      "heat": 100,
       "url": "https://singpromos.com/motor-vehicles/shell-spore-offers-23-off-fuel-with-all-bank-cards-for-go-members-from-27-30-nov-2026-310377/",
       "source": {
         "name": "SINGPromos",
@@ -493,7 +528,7 @@
       },
       "desc": "Plus savings of up to 50% on other deals",
       "expiry": "Ends 29 Nov",
-      "heat": 125,
+      "heat": 120,
       "url": "https://singpromos.com/dining-restaurants-food/cold-storage-1-for-1-magnolia-mag-a-cone-ice-cream-yuu-members-deal-till-29-nov-2026-310325/",
       "source": {
         "name": "SINGPromos",
@@ -530,7 +565,7 @@
       },
       "desc": "Over 250 online listings, including Chuck 70, limited-edition sneakers and more",
       "expiry": "Ends 30 Nov",
-      "heat": 95,
+      "heat": 90,
       "url": "https://singpromos.com/footwear/converse-spore-buy-1-get-1-free-black-friday-promo-till-30-nov-2026-310342/",
       "source": {
         "name": "SINGPromos",
@@ -543,77 +578,76 @@
       "image": "images/deals/converse-s-pore-buy-1-get-1-free-black-friday-promo-till-30-.jpg"
     },
     {
-      "id": "unrival-gamers-market-warehouse-sale-offers-games-from-s-2-a",
-      "title": "Unrival Gamers Market Warehouse Sale Offers Games from S$2 and Up to 70% Off on 27 – 29 Nov 2026",
-      "store": "Unrival Gamers Market Warehouse",
+      "id": "agoda-november-mega-sale-up-to-60-off-hotels-flights-up-to-3",
+      "title": "Agoda November Mega Sale: Up to 60% Off Hotels, Flights Up to 30% Off, Plus an Extra 15% With DBS/POSB (16-30 Nov 2026) ",
+      "store": "Universal Studios Singapore",
       "categories": [
-        "transport"
+        "finance"
       ],
-      "icon": "🚗",
-      "badges": [
-        {
-          "type": "free",
-          "label": "FREE"
-        },
-        {
-          "type": "discount",
-          "label": "70% OFF"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "See source for how to redeem"
-      },
-      "desc": "Nintendo Switch 2 from S$599, free games with selected titles and three consoles up for grabs.",
-      "expiry": "Ends 29 Nov",
-      "heat": 90,
-      "url": "https://singpromos.com/warehouse-sales/unrival-gamers-market-warehouse-sale-offers-games-from-s2-and-up-to-70-off-on-27-29-nov-2026-310308/",
-      "source": {
-        "name": "SINGPromos",
-        "url": "https://singpromos.com/warehouse-sales/unrival-gamers-market-warehouse-sale-offers-games-from-s2-and-up-to-70-off-on-27-29-nov-2026-310308/"
-      },
-      "expires_at": "2026-11-29",
-      "upcoming": false,
-      "starts_at": "2026-11-27",
-      "first_seen": "2026-11-26",
-      "image": "images/deals/unrival-gamers-market-warehouse-sale-offers-games-from-s-2-a.jpg"
-    },
-    {
-      "id": "sephora-s-pore-black-friday-sale-till-30-nov-with-up-to-20-o",
-      "title": "Sephora S’pore Black Friday Sale Till 30 Nov With Up to 20% Off Plus Up to 50% Off Clearance Deals",
-      "store": "Sephora",
-      "categories": [
-        "fashion"
-      ],
-      "icon": "👗",
+      "icon": "💳",
       "badges": [
         {
           "type": "new",
-          "label": "SEPHORA"
+          "label": "AGODA"
         },
         {
           "type": "discount",
-          "label": "20% OFF"
+          "label": "60% OFF"
         }
       ],
       "access": {
         "type": "easy",
         "label": "See source for how to redeem"
       },
-      "desc": "Enjoy beauty savings with no minimum spend and unlock limited-edition festive gifts",
+      "desc": "Agoda November Mega Sale: Up to 60% Off Hotels, Flights Up to 30% Off, Plus an Extra 15% With DBS/POSB (16-30 Nov 2026) misslobang.com",
       "expiry": "Ends 30 Nov",
-      "heat": 115,
-      "url": "https://singpromos.com/beauty/sephora-spore-black-friday-sale-till-30-nov-with-up-to-20-off-plus-up-to-50-off-clearance-deals-310279/",
+      "heat": 90,
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQLVFrVXVQVU12cTBpYlpJNUJQRUJfQUxYNzVlVmZiZUhaOTdyelFBUnJDb0k1d09ydFU3RnM0SlBiVGpneVhHMkdXSl8xZDRhU25OYjZVTklUT256THkwblJad3VlYjYtVzhWYjF6ZTlwSE5adTBxT3JzeXJaZTdUZ3UtRFlzcDB4WWcyUkFTcGw1aU0?oc=5",
       "source": {
-        "name": "SINGPromos",
-        "url": "https://singpromos.com/beauty/sephora-spore-black-friday-sale-till-30-nov-with-up-to-20-off-plus-up-to-50-off-clearance-deals-310279/"
+        "name": "misslobang.com",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQLVFrVXVQVU12cTBpYlpJNUJQRUJfQUxYNzVlVmZiZUhaOTdyelFBUnJDb0k1d09ydFU3RnM0SlBiVGpneVhHMkdXSl8xZDRhU25OYjZVTklUT256THkwblJad3VlYjYtVzhWYjF6ZTlwSE5adTBxT3JzeXJaZTdUZ3UtRFlzcDB4WWcyUkFTcGw1aU0?oc=5"
       },
-      "brand": "Sephora",
+      "brand": "Universal Studios Singapore",
       "expires_at": "2026-11-30",
       "upcoming": false,
+      "starts_at": "2026-11-16",
+      "first_seen": "2026-11-25"
+    },
+    {
+      "id": "muji-online-exclusive-sale-just-dropped-with-up-to-40-off-ho",
+      "title": "MUJI Online Exclusive Sale Just Dropped with Up to 40% OFF Home and Living Picks Till April 30 - Great Deals Singapore",
+      "store": "Muji",
+      "categories": [
+        "home"
+      ],
+      "icon": "🏠",
+      "badges": [
+        {
+          "type": "new",
+          "label": "MUJI"
+        },
+        {
+          "type": "discount",
+          "label": "40% OFF"
+        }
+      ],
+      "access": {
+        "type": "easy",
+        "label": "Online — see source link to claim"
+      },
+      "desc": "MUJI Online Exclusive Sale Just Dropped with Up to 40% OFF Home and Living Picks Till April 30 Great Deals Singapore",
+      "expiry": "Check link for dates",
+      "heat": 90,
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQmdYcDBWZi15eFkxMnVGZ1Z5RGJYc2wyWEVMUVkwX3JqcjdJUEpjN2lfaXY3emxFRVVxei1CUm9BSWRzODVIdzdycHpGSVozcTVWSl9uZWhTdXVjMzFobWwwb3VRTWkxT1VYc2gwaGw4dkc0T3dTb0twUW9XdXk2ZW1oQkQ?oc=5",
+      "source": {
+        "name": "Great Deals Singapore",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQmdYcDBWZi15eFkxMnVGZ1Z5RGJYc2wyWEVMUVkwX3JqcjdJUEpjN2lfaXY3emxFRVVxei1CUm9BSWRzODVIdzdycHpGSVozcTVWSl9uZWhTdXVjMzFobWwwb3VRTWkxT1VYc2gwaGw4dkc0T3dTb0twUW9XdXk2ZW1oQkQ?oc=5"
+      },
+      "brand": "Muji",
+      "expires_at": "",
+      "upcoming": false,
       "starts_at": "",
-      "first_seen": "2026-11-25",
-      "image": "images/deals/sephora-s-pore-black-friday-sale-till-30-nov-with-up-to-20-o.jpg"
+      "first_seen": "2026-11-23"
     },
     {
       "id": "uniqlo-free-mini-fluffy-fleece-charm-spend-s-120-with-a-dbs-",
@@ -652,42 +686,6 @@
       "first_seen": "2026-11-19"
     },
     {
-      "id": "muji-singapore-s-cacao-truffles-are-now-40-off-with-hazelnut",
-      "title": "MUJI Singapore’s Cacao Truffles Are Now 40% OFF, With Hazelnut, Salt Caramel and More - Great Deals Singapore",
-      "store": "Muji",
-      "categories": [
-        "home"
-      ],
-      "icon": "🏠",
-      "badges": [
-        {
-          "type": "new",
-          "label": "MUJI"
-        },
-        {
-          "type": "discount",
-          "label": "40% OFF"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "See source for how to redeem"
-      },
-      "desc": "MUJI Singapore’s Cacao Truffles Are Now 40% OFF, With Hazelnut, Salt Caramel and More Great Deals Singapore",
-      "expiry": "Check link for dates",
-      "heat": 90,
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZUlDc3MyS1VPU2NGQlVWZXMxQWRZcVVrNGxGLTZDOGJvSXZYZk5NVVZhNW1LS1dCcFNaOVZEblMwMjM4NUFPY3lDVkhqRGJ3MXNqazE2WFNYUnRDSTBsQlZMXzA1aERROThabzNyT3pCcG5xMGNtVEtTWHNkdUI3bW5Yal8?oc=5",
-      "source": {
-        "name": "Great Deals Singapore",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZUlDc3MyS1VPU2NGQlVWZXMxQWRZcVVrNGxGLTZDOGJvSXZYZk5NVVZhNW1LS1dCcFNaOVZEblMwMjM4NUFPY3lDVkhqRGJ3MXNqazE2WFNYUnRDSTBsQlZMXzA1aERROThabzNyT3pCcG5xMGNtVEtTWHNkdUI3bW5Yal8?oc=5"
-      },
-      "brand": "Muji",
-      "expires_at": "",
-      "upcoming": false,
-      "starts_at": "",
-      "first_seen": "2026-11-18"
-    },
-    {
       "id": "uniqlo-singapore-giving-away-free-mini-fleece-jacket-charms-",
       "title": "UNIQLO Singapore Giving Away FREE Mini Fleece Jacket Charms and Travel Bags From Nov 20 - Great Deals Singapore",
       "store": "Uniqlo",
@@ -724,9 +722,9 @@
       "first_seen": "2026-11-17"
     },
     {
-      "id": "8-best-bubble-tea-deals-promotions-in-singapore-2026-beutea-",
-      "title": "8 Best Bubble Tea Deals & Promotions in Singapore (2026): Beutea's 50% Off Plus 1-for-1 Sign-Up Pack, CHAGEE's 15% Off E",
-      "store": "Chagee",
+      "id": "up-to-70-off-selected-items-at-don-don-donki-till-19-jul-set",
+      "title": "Up to 70% off selected items at Don Don Donki till 19 Jul - SETHLUI.com",
+      "store": "Don Don Donki",
       "categories": [
         "food"
       ],
@@ -734,34 +732,30 @@
       "badges": [
         {
           "type": "new",
-          "label": "CHAGEE"
+          "label": "DON DON DONKI"
         },
         {
           "type": "discount",
-          "label": "1-FOR-1"
-        },
-        {
-          "type": "discount",
-          "label": "50% OFF"
+          "label": "70% OFF"
         }
       ],
       "access": {
         "type": "easy",
         "label": "See source for how to redeem"
       },
-      "desc": "8 Best Bubble Tea Deals & Promotions in Singapore (2026): Beutea's 50% Off Plus 1-for-1 Sign-Up Pack, CHAGEE's 15% Off Every Wednesday, and the Cheapest Walk-In Cup at S$1.50 www.misslobang.com",
-      "expiry": "Check link for dates",
+      "desc": "Up to 70% off selected items at Don Don Donki till 19 Jul SETHLUI.com",
+      "expiry": "Ends 19 Jul",
       "heat": 90,
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1QS1o2YXhzZW8taVo2dDFtR2d3WGNtNHlIMUJ1RDhZNWdJenNfcEtCSzRhVGZ2MkhKZXpYNXM3aUlYcFZrTm00OGRQZm81cmVtWUpqRDVoYmJHZElhLXRYSWRhSXBKNDJKZ092bWJRdEYwSEUwUm1ocDVTQQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWWpDTG1lbHVncC1TRkl6RkpvU2JBY2hmZjlqQ0R0RmFhLUNjOXFZUm16QVd4Vklnc3JJOEdzS1RWRk9TWWt3Y3I3TWhxSEkzbmlaV2xBaVhCSUdFTklyVkt4ZU5oTVZSa3hWWF9zMlVNd3dXclBrMVJpSTBtMmVpU3ZDOHBSaU0?oc=5",
       "source": {
-        "name": "www.misslobang.com",
-        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1QS1o2YXhzZW8taVo2dDFtR2d3WGNtNHlIMUJ1RDhZNWdJenNfcEtCSzRhVGZ2MkhKZXpYNXM3aUlYcFZrTm00OGRQZm81cmVtWUpqRDVoYmJHZElhLXRYSWRhSXBKNDJKZ092bWJRdEYwSEUwUm1ocDVTQQ?oc=5"
+        "name": "SETHLUI.com",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWWpDTG1lbHVncC1TRkl6RkpvU2JBY2hmZjlqQ0R0RmFhLUNjOXFZUm16QVd4Vklnc3JJOEdzS1RWRk9TWWt3Y3I3TWhxSEkzbmlaV2xBaVhCSUdFTklyVkt4ZU5oTVZSa3hWWF9zMlVNd3dXclBrMVJpSTBtMmVpU3ZDOHBSaU0?oc=5"
       },
-      "brand": "Chagee",
-      "expires_at": "",
+      "brand": "Don Don Donki",
+      "expires_at": "2027-07-19",
       "upcoming": false,
       "starts_at": "",
-      "first_seen": "2026-11-13"
+      "first_seen": "2026-11-14"
     },
     {
       "id": "pelago-day-flash-sale-has-1-for-1-singapore-oceanarium-ticke",
@@ -1288,7 +1282,7 @@
       },
       "desc": "Mix and match handcrafted favourites, with Trust cards on Apple Pay and Google Pay accepted",
       "expiry": "Ends 29 Nov",
-      "heat": 150,
+      "heat": 145,
       "url": "https://singpromos.com/dining-restaurants-food/starbucks-spore-1-for-1-tall-drinks-with-trust-bank-cards-until-29-nov-2026-310402/",
       "source": {
         "name": "SINGPromos",
@@ -1300,42 +1294,6 @@
       "starts_at": "",
       "first_seen": "2026-10-30",
       "image": "images/deals/starbucks-s-pore-1-for-1-tall-drinks-with-trust-bank-cards-u.jpg"
-    },
-    {
-      "id": "gain-city-s-go-green-campaign-offers-up-to-1k-off-on-applian",
-      "title": "Gain City’s Go Green campaign offers up to $1k off on appliances with trade-ins, free weekend repairs - The Straits Time",
-      "store": "Gain City",
-      "categories": [
-        "home"
-      ],
-      "icon": "🏠",
-      "badges": [
-        {
-          "type": "new",
-          "label": "GAIN CITY"
-        },
-        {
-          "type": "free",
-          "label": "FREE"
-        }
-      ],
-      "access": {
-        "type": "app",
-        "label": "App or membership may be needed"
-      },
-      "desc": "Gain City’s Go Green campaign offers up to $1k off on appliances with trade-ins, free weekend repairs The Straits Times",
-      "expiry": "Check link for dates",
-      "heat": 90,
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNeWJUYlNxeWI3SmRabHZ4Nk54R21GTER6LW8zZU80SlZfcXd1V2d1SXFJWVpmV200QThibTZxUThqRVRpRklWVDdlczBUNUdLQktWQlRsSVZRbEstSkJQNDF3aWM4ZEVhLUFLMExJOS0yUjhTZmdGUjVMdC1CTjdtMEE3Zkp3LS1oTVdIR0QxbU8tQmNGS2lPRXhPNEY4V3RzdFVzNUtIWVg4ZnBsejdjU2dONGhpLURXekFiTFRjckg3amhpQTFOdXV1TXU?oc=5",
-      "source": {
-        "name": "The Straits Times",
-        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNeWJUYlNxeWI3SmRabHZ4Nk54R21GTER6LW8zZU80SlZfcXd1V2d1SXFJWVpmV200QThibTZxUThqRVRpRklWVDdlczBUNUdLQktWQlRsSVZRbEstSkJQNDF3aWM4ZEVhLUFLMExJOS0yUjhTZmdGUjVMdC1CTjdtMEE3Zkp3LS1oTVdIR0QxbU8tQmNGS2lPRXhPNEY4V3RzdFVzNUtIWVg4ZnBsejdjU2dONGhpLURXekFiTFRjckg3amhpQTFOdXV1TXU?oc=5"
-      },
-      "brand": "Gain City",
-      "expires_at": "",
-      "upcoming": false,
-      "starts_at": "",
-      "first_seen": "2026-10-23"
     },
     {
       "id": "decathlon-singapore-hosting-second-hand-bike-festival-with-r",
@@ -1439,8 +1397,7 @@
       "first_seen": "2026-07-05",
       "expires_at": "2027-07-10",
       "upcoming": false,
-      "starts_at": "",
-      "status": "claimed"
+      "starts_at": ""
     },
     {
       "id": "gaincity-jul-voucher",
@@ -1506,8 +1463,7 @@
       "expires_at": "2027-07-31",
       "upcoming": false,
       "starts_at": "",
-      "image": "images/deals/challenger-ms365.jpg",
-      "status": "claimed"
+      "image": "images/deals/challenger-ms365.jpg"
     },
     {
       "id": "courts-get7",
