@@ -142,8 +142,8 @@ Disallow: /
 # - LinkupBot
 # - magpie-crawler
 # - Manus-User
-# - Meta-ExternalAgent
 # - meta-externalagent
+# - Meta-ExternalAgent
 # - meta-externalfetcher
 # - Meta-ExternalFetcher
 # - meta-webindexer
