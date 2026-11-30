@@ -114,6 +114,7 @@
   ],
   "brands_today": [
     "4Fingers",
+    "Amazon",
     "BEST Denki",
     "Best Denki",
     "BreadTalk",
@@ -125,7 +126,6 @@
     "Decathlon",
     "Don Don Donki",
     "Eu Yan Sang",
-    "FairPrice",
     "GOLDLION",
     "Gain City",
     "Giant",
@@ -134,6 +134,7 @@
     "KFC",
     "Kei Kaisendon",
     "Kenny Rogers Roasters",
+    "McDonald's",
     "Michael Kors",
     "Moley Apparels",
     "Muji",
@@ -146,6 +147,7 @@
     "SUKIYA",
     "SUSHIRO",
     "Shihlin",
+    "Singapore Zoo",
     "Sothys",
     "Swensen's",
     "TANGS",
@@ -159,46 +161,148 @@
   ],
   "deals": [
     {
-      "id": "hl-bank-s-pore-up-to-2-35-p-a-fixed-deposit-promo-rates-from",
-      "title": "HL Bank S’pore Up to 2.35% p.a. Fixed Deposit Promo Rates from 27 Nov 2026",
-      "store": "HL Bank",
+      "id": "mcdonald-s-s-pore-free-mini-cones-for-kids-till-31-dec-2026",
+      "title": "McDonald’s S’pore Free Mini Cones for Kids till 31 Dec 2026",
+      "store": "McDonald's",
       "categories": [
-        "finance"
+        "food"
       ],
-      "icon": "💳",
+      "icon": "🍜",
       "badges": [
         {
           "type": "new",
-          "label": "NEW"
+          "label": "MCDONALD'S"
+        },
+        {
+          "type": "free",
+          "label": "FREE"
         }
       ],
       "access": {
         "type": "easy",
         "label": "See source for how to redeem"
       },
-      "desc": "No fresh funds requirement",
-      "expiry": "Ongoing",
-      "heat": 110,
-      "url": "https://singpromos.com/banks-credit-cards/hl-bank-spore-up-to-2-35-p-a-fixed-deposit-promo-rates-from-27-nov-2026-310475/",
+      "desc": "A sweet little treat to make the year-end school holidays extra special, while stocks last",
+      "expiry": "Ends 31 Dec",
+      "heat": 155,
+      "url": "https://singpromos.com/dining-restaurants-food/mcdonalds-spore-free-mini-cones-for-kids-till-31-dec-2026-310507/",
       "source": {
         "name": "SINGPromos",
-        "url": "https://singpromos.com/banks-credit-cards/hl-bank-spore-up-to-2-35-p-a-fixed-deposit-promo-rates-from-27-nov-2026-310475/"
+        "url": "https://singpromos.com/dining-restaurants-food/mcdonalds-spore-free-mini-cones-for-kids-till-31-dec-2026-310507/"
       },
-      "expires_at": "",
+      "brand": "McDonald's",
+      "expires_at": "2026-12-31",
       "upcoming": false,
-      "starts_at": "2026-11-27",
-      "first_seen": "2026-11-28",
-      "image": "images/deals/hl-bank-s-pore-up-to-2-35-p-a-fixed-deposit-promo-rates-from.jpg",
-      "spotlight": true
+      "starts_at": "",
+      "first_seen": "2026-11-30",
+      "spotlight": true,
+      "image": "images/deals/mcdonald-s-s-pore-free-mini-cones-for-kids-till-31-dec-2026.jpg"
     },
     {
-      "id": "uob-s-pore-fixed-deposit-offers-1-70-p-a-across-all-three-te",
-      "title": "UOB S’pore fixed deposit offers 1.70% p.a. across all three tenors from 27 Nov 2026",
-      "store": "UOB",
+      "id": "kfc-s-pore-6-50-original-recipe-burger-meal-app-deal-on-30-n",
+      "title": "KFC S’pore $6.50 Original Recipe Burger Meal App Deal on 30 Nov 2026",
+      "store": "KFC",
       "categories": [
-        "finance"
+        "food"
       ],
-      "icon": "💳",
+      "icon": "🍜",
+      "badges": [
+        {
+          "type": "new",
+          "label": "KFC"
+        }
+      ],
+      "access": {
+        "type": "app",
+        "label": "App or membership may be needed"
+      },
+      "desc": "Save over 22% and enjoy medium fries and a refreshing Coca-Cola Zero Sugar",
+      "expiry": "Ends 30 Nov",
+      "heat": 140,
+      "url": "https://singpromos.com/dining-restaurants-food/kfc-spore-6-50-original-recipe-burger-meal-app-deal-on-30-nov-2026-310499/",
+      "source": {
+        "name": "SINGPromos",
+        "url": "https://singpromos.com/dining-restaurants-food/kfc-spore-6-50-original-recipe-burger-meal-app-deal-on-30-nov-2026-310499/"
+      },
+      "brand": "KFC",
+      "expires_at": "2026-11-30",
+      "upcoming": false,
+      "starts_at": "",
+      "first_seen": "2026-11-30",
+      "image": "images/deals/kfc-s-pore-6-50-original-recipe-burger-meal-app-deal-on-30-n.jpg"
+    },
+    {
+      "id": "airasia-s-pore-birthday-sale-25-off-all-seats-on-all-flights",
+      "title": "AirAsia S’pore Birthday Sale 25% OFF All Seats on All Flights till 8 Dec 2026",
+      "store": "AirAsia",
+      "categories": [
+        "travel"
+      ],
+      "icon": "✈️",
+      "badges": [
+        {
+          "type": "discount",
+          "label": "25% OFF"
+        }
+      ],
+      "access": {
+        "type": "easy",
+        "label": "See source for how to redeem"
+      },
+      "desc": "Daily noon flash sales, discounted seat selection and a one-time change fee waiver",
+      "expiry": "Ends 8 Dec",
+      "heat": 135,
+      "url": "https://singpromos.com/airlines-flights/airasia-spore-birthday-sale-25-off-all-seats-on-all-flights-till-8-dec-2026-310530/",
+      "source": {
+        "name": "SINGPromos",
+        "url": "https://singpromos.com/airlines-flights/airasia-spore-birthday-sale-25-off-all-seats-on-all-flights-till-8-dec-2026-310530/"
+      },
+      "expires_at": "2026-12-08",
+      "upcoming": false,
+      "starts_at": "",
+      "first_seen": "2026-11-30",
+      "image": "images/deals/airasia-s-pore-birthday-sale-25-off-all-seats-on-all-flights.jpg"
+    },
+    {
+      "id": "autodesk-s-pore-cyber-week-sale-up-to-20-off-autocad-maya-fu",
+      "title": "Autodesk S’pore Cyber Week Sale Up to 20% Off AutoCAD, Maya, Fusion & More till 4 Dec 2026",
+      "store": "Autodesk",
+      "categories": [
+        "electronics"
+      ],
+      "icon": "💻",
+      "badges": [
+        {
+          "type": "discount",
+          "label": "20% OFF"
+        }
+      ],
+      "access": {
+        "type": "easy",
+        "label": "See source for how to redeem"
+      },
+      "desc": "Save as much as S$575 on a new annual software subscription, with plans from S$585",
+      "expiry": "Ends 4 Dec",
+      "heat": 125,
+      "url": "https://singpromos.com/computers-pc/autodesk-spore-cyber-week-sale-up-to-20-off-autocad-maya-fusion-more-till-4-dec-2026-310513/",
+      "source": {
+        "name": "SINGPromos",
+        "url": "https://singpromos.com/computers-pc/autodesk-spore-cyber-week-sale-up-to-20-off-autocad-maya-fusion-more-till-4-dec-2026-310513/"
+      },
+      "expires_at": "2026-12-04",
+      "upcoming": false,
+      "starts_at": "",
+      "first_seen": "2026-11-30",
+      "image": "images/deals/autodesk-s-pore-cyber-week-sale-up-to-20-off-autocad-maya-fu.jpg"
+    },
+    {
+      "id": "coffee-bean-s-pore-2-for-10-tiramisu-ice-blended-sml-until-4",
+      "title": "Coffee Bean S’pore 2 for $10 Tiramisu Ice Blended® (SML) until 4 Dec, 2pm-8pm daily",
+      "store": "Coffee Bean",
+      "categories": [
+        "food"
+      ],
+      "icon": "🍜",
       "badges": [
         {
           "type": "new",
@@ -209,19 +313,120 @@
         "type": "easy",
         "label": "See source for how to redeem"
       },
-      "desc": "Fresh-fund placements from S$10,000, with improved 6- and 10-month rates",
-      "expiry": "Ongoing",
-      "heat": 105,
-      "url": "https://singpromos.com/banks-credit-cards/uob-spore-fixed-deposit-offers-1-70-p-a-across-all-three-tenors-from-27-nov-2026-310458/",
+      "desc": "Rich, creamy tiramisu goodness with a festive twist, perfect for sharing",
+      "expiry": "Ends 4 Dec",
+      "heat": 110,
+      "url": "https://singpromos.com/dining-restaurants-food/coffee-bean-spore-2-for-10-tiramisu-ice-blended-sml-until-4-dec-2pm-8pm-daily-310522/",
       "source": {
         "name": "SINGPromos",
-        "url": "https://singpromos.com/banks-credit-cards/uob-spore-fixed-deposit-offers-1-70-p-a-across-all-three-tenors-from-27-nov-2026-310458/"
+        "url": "https://singpromos.com/dining-restaurants-food/coffee-bean-spore-2-for-10-tiramisu-ice-blended-sml-until-4-dec-2pm-8pm-daily-310522/"
+      },
+      "expires_at": "2026-12-04",
+      "upcoming": false,
+      "starts_at": "",
+      "first_seen": "2026-11-30",
+      "image": "images/deals/coffee-bean-s-pore-2-for-10-tiramisu-ice-blended-sml-until-4.jpg"
+    },
+    {
+      "id": "amazon-singapore-black-friday-10-home-lifestyle-deals-under-",
+      "title": "Amazon Singapore Black Friday: 10 Home & Lifestyle Deals Under S$50 With Savings of Up to 77%",
+      "store": "Amazon",
+      "categories": [
+        "home"
+      ],
+      "icon": "🏠",
+      "badges": [
+        {
+          "type": "new",
+          "label": "AMAZON"
+        }
+      ],
+      "access": {
+        "type": "easy",
+        "label": "See source for how to redeem"
+      },
+      "desc": "Practical finds that double as thoughtful Christmas gifts.",
+      "expiry": "Check link for dates",
+      "heat": 105,
+      "url": "https://www.greatdeals.com.sg/2026/11/24/amazon-black-friday-home-lifestyle-deals-nov-2026",
+      "source": {
+        "name": "Great Deals Singapore",
+        "url": "https://www.greatdeals.com.sg/2026/11/24/amazon-black-friday-home-lifestyle-deals-nov-2026"
+      },
+      "brand": "Amazon",
+      "expires_at": "",
+      "upcoming": false,
+      "starts_at": "",
+      "first_seen": "2026-11-30",
+      "image": "images/deals/amazon-singapore-black-friday-10-home-lifestyle-deals-under-.jpg"
+    },
+    {
+      "id": "equatorial-sleep-s-tampines-grand-opening-sale-extended-with",
+      "title": "Equatorial Sleep’s Tampines Grand Opening Sale Extended With Up to 80% OFF and $500 Trade-In Rebates",
+      "store": "Equatorial Sleep’s Tampines Grand",
+      "categories": [
+        "entertainment"
+      ],
+      "icon": "🎮",
+      "badges": [
+        {
+          "type": "discount",
+          "label": "80% OFF"
+        }
+      ],
+      "access": {
+        "type": "easy",
+        "label": "See source for how to redeem"
+      },
+      "desc": "More reasons to head down to Tampines this weekend.",
+      "expiry": "Check link for dates",
+      "heat": 90,
+      "url": "https://www.greatdeals.com.sg/2026/11/25/equatorial-sleeps-tampines-grand-opening-sale-extended-nov-2026",
+      "source": {
+        "name": "Great Deals Singapore",
+        "url": "https://www.greatdeals.com.sg/2026/11/25/equatorial-sleeps-tampines-grand-opening-sale-extended-nov-2026"
       },
       "expires_at": "",
       "upcoming": false,
-      "starts_at": "2026-11-27",
-      "first_seen": "2026-11-28",
-      "image": "images/deals/uob-s-pore-fixed-deposit-offers-1-70-p-a-across-all-three-te.jpg"
+      "starts_at": "",
+      "first_seen": "2026-11-30",
+      "image": "images/deals/equatorial-sleep-s-tampines-grand-opening-sale-extended-with.jpg"
+    },
+    {
+      "id": "1-for-1-brewerkz-draft-beers-at-the-singapore-zoo-entrance-7",
+      "title": "1-for-1 Brewerkz Draft Beers at the Singapore Zoo Entrance (7 Aug – 30 Sep) — Weekdays 5–8pm at Owa Bistro, and You Do N",
+      "store": "Singapore Zoo",
+      "categories": [
+        "entertainment"
+      ],
+      "icon": "🎮",
+      "badges": [
+        {
+          "type": "new",
+          "label": "SINGAPORE ZOO"
+        },
+        {
+          "type": "discount",
+          "label": "1-FOR-1"
+        }
+      ],
+      "access": {
+        "type": "easy",
+        "label": "See source for how to redeem"
+      },
+      "desc": "1-for-1 Brewerkz Draft Beers at the Singapore Zoo Entrance (7 Aug – 30 Sep) — Weekdays 5–8pm at Owa Bistro, and You Do Not Need a Zoo Ticket to Get In www.misslobang.com",
+      "expiry": "Ends 30 Sep",
+      "heat": 90,
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPaVJKaDdNRnZvYWdkV2xUQVRELTJ6Q3hQVDZYTWNwRzMtWlEzZUNVM0VkM1VUYWxKNmV5aWtid09iWWlqYWpjSUUwSjNlYzZWN1hGaU13Z3ZqYVlmZ1NVWWtkcEJDczllM3FBWDk3TzJ0TnlqM0N2RTZ3NURla240ZGxhV1h3NjF2RENVWk9oWVhDUQ?oc=5",
+      "source": {
+        "name": "www.misslobang.com",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPaVJKaDdNRnZvYWdkV2xUQVRELTJ6Q3hQVDZYTWNwRzMtWlEzZUNVM0VkM1VUYWxKNmV5aWtid09iWWlqYWpjSUUwSjNlYzZWN1hGaU13Z3ZqYVlmZ1NVWWtkcEJDczllM3FBWDk3TzJ0TnlqM0N2RTZ3NURla240ZGxhV1h3NjF2RENVWk9oWVhDUQ?oc=5"
+      },
+      "brand": "Singapore Zoo",
+      "expires_at": "2027-09-30",
+      "upcoming": false,
+      "starts_at": "",
+      "first_seen": "2026-11-30"
     },
     {
       "id": "chagee-now-has-geelato-tea-lattes-topped-with-scoops-of-ice-",
@@ -243,7 +448,7 @@
       },
       "desc": "CHAGEE gives its tea lattes a delicious dessert-inspired makeover.",
       "expiry": "Check link for dates",
-      "heat": 90,
+      "heat": 115,
       "url": "https://www.greatdeals.com.sg/2026/11/27/chagee-geelato-tea-lattes-launch",
       "source": {
         "name": "Great Deals Singapore",
@@ -255,6 +460,38 @@
       "starts_at": "",
       "first_seen": "2026-11-28",
       "image": "images/deals/chagee-now-has-geelato-tea-lattes-topped-with-scoops-of-ice-.jpg"
+    },
+    {
+      "id": "hl-bank-s-pore-up-to-2-35-p-a-fixed-deposit-promo-rates-from",
+      "title": "HL Bank S’pore Up to 2.35% p.a. Fixed Deposit Promo Rates from 27 Nov 2026",
+      "store": "HL Bank",
+      "categories": [
+        "finance"
+      ],
+      "icon": "💳",
+      "badges": [
+        {
+          "type": "new",
+          "label": "NEW"
+        }
+      ],
+      "access": {
+        "type": "easy",
+        "label": "See source for how to redeem"
+      },
+      "desc": "No fresh funds requirement",
+      "expiry": "Ongoing",
+      "heat": 90,
+      "url": "https://singpromos.com/banks-credit-cards/hl-bank-spore-up-to-2-35-p-a-fixed-deposit-promo-rates-from-27-nov-2026-310475/",
+      "source": {
+        "name": "SINGPromos",
+        "url": "https://singpromos.com/banks-credit-cards/hl-bank-spore-up-to-2-35-p-a-fixed-deposit-promo-rates-from-27-nov-2026-310475/"
+      },
+      "expires_at": "",
+      "upcoming": false,
+      "starts_at": "2026-11-27",
+      "first_seen": "2026-11-28",
+      "image": "images/deals/hl-bank-s-pore-up-to-2-35-p-a-fixed-deposit-promo-rates-from.jpg"
     },
     {
       "id": "don-don-donki-orchard-central-is-offering-a-1-day-only-buy-1",
@@ -297,43 +534,6 @@
       "first_seen": "2026-11-28"
     },
     {
-      "id": "fairprice-has-50-off-the-ice-cream-cookie-co-at-6-98-for-lin",
-      "title": "FairPrice has 50% OFF The Ice Cream & Cookie Co. at $6.98 for Link Members and more till 2 Dec",
-      "store": "FairPrice",
-      "categories": [
-        "food"
-      ],
-      "icon": "🍜",
-      "badges": [
-        {
-          "type": "new",
-          "label": "FAIRPRICE"
-        },
-        {
-          "type": "discount",
-          "label": "50% OFF"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "Online — see source link to claim"
-      },
-      "desc": "Eight flavours available online when checked, plus half-price blueberries and frozen favourites",
-      "expiry": "Ends 2 Dec",
-      "heat": 135,
-      "url": "https://singpromos.com/dining-restaurants-food/fairprice-has-50-off-the-ice-cream-cookie-co-at-6-98-for-link-members-and-more-till-2-dec-310359/",
-      "source": {
-        "name": "SINGPromos",
-        "url": "https://singpromos.com/dining-restaurants-food/fairprice-has-50-off-the-ice-cream-cookie-co-at-6-98-for-link-members-and-more-till-2-dec-310359/"
-      },
-      "brand": "FairPrice",
-      "expires_at": "2026-12-02",
-      "upcoming": false,
-      "starts_at": "",
-      "first_seen": "2026-11-27",
-      "image": "images/deals/fairprice-has-50-off-the-ice-cream-cookie-co-at-6-98-for-lin.jpg"
-    },
-    {
       "id": "shell-s-pore-offers-23-off-fuel-with-all-bank-cards-for-go-m",
       "title": "Shell S’pore Offers 23% Off Fuel with All Bank Cards for GO+ Members from 27-30 Nov 2026",
       "store": "Shell",
@@ -364,42 +564,6 @@
       "starts_at": "2026-11-27",
       "first_seen": "2026-11-27",
       "image": "images/deals/shell-s-pore-offers-23-off-fuel-with-all-bank-cards-for-go-m.jpg"
-    },
-    {
-      "id": "converse-s-pore-buy-1-get-1-free-black-friday-promo-till-30-",
-      "title": "Converse S’pore Buy 1 Get 1 FREE Black Friday promo till 30 Nov 2026",
-      "store": "Converse",
-      "categories": [
-        "fashion"
-      ],
-      "icon": "👗",
-      "badges": [
-        {
-          "type": "discount",
-          "label": "1-FOR-1"
-        },
-        {
-          "type": "free",
-          "label": "FREE"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "Online — see source link to claim"
-      },
-      "desc": "Over 250 online listings, including Chuck 70, limited-edition sneakers and more",
-      "expiry": "Ends 30 Nov",
-      "heat": 90,
-      "url": "https://singpromos.com/footwear/converse-spore-buy-1-get-1-free-black-friday-promo-till-30-nov-2026-310342/",
-      "source": {
-        "name": "SINGPromos",
-        "url": "https://singpromos.com/footwear/converse-spore-buy-1-get-1-free-black-friday-promo-till-30-nov-2026-310342/"
-      },
-      "expires_at": "2026-11-30",
-      "upcoming": false,
-      "starts_at": "",
-      "first_seen": "2026-11-26",
-      "image": "images/deals/converse-s-pore-buy-1-get-1-free-black-friday-promo-till-30-.jpg"
     },
     {
       "id": "agoda-november-mega-sale-up-to-60-off-hotels-flights-up-to-3",
@@ -616,6 +780,42 @@
       "upcoming": false,
       "starts_at": "",
       "first_seen": "2026-11-11"
+    },
+    {
+      "id": "cotton-on-reaffirms-singapore-presence-with-free-matcha-trea",
+      "title": "Cotton On Reaffirms Singapore Presence With FREE Matcha Treat at 5 Stores on April 4–5 - Great Deals Singapore",
+      "store": "Cotton On",
+      "categories": [
+        "food"
+      ],
+      "icon": "🍜",
+      "badges": [
+        {
+          "type": "new",
+          "label": "COTTON ON"
+        },
+        {
+          "type": "free",
+          "label": "FREE"
+        }
+      ],
+      "access": {
+        "type": "easy",
+        "label": "See source for how to redeem"
+      },
+      "desc": "Cotton On Reaffirms Singapore Presence With FREE Matcha Treat at 5 Stores on April 4–5 Great Deals Singapore",
+      "expiry": "Check link for dates",
+      "heat": 90,
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcWpFOXlUZ2lGSV9EOW9vekNCQkYwOEU5Z3M5Q24zc2EyLWhxeGY3SzVCYlNUSTVqZXJsOXJBcGhqVHhmdDhoaC0wZ25Mb0NLSUpXd19OZU1mNkpyeTdsWjJRR1g5OHFhMmJnd3RMcExzZ0x6TDIzOFB0WU1EWmFWWlFwZFFPUQ?oc=5",
+      "source": {
+        "name": "Great Deals Singapore",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcWpFOXlUZ2lGSV9EOW9vekNCQkYwOEU5Z3M5Q24zc2EyLWhxeGY3SzVCYlNUSTVqZXJsOXJBcGhqVHhmdDhoaC0wZ25Mb0NLSUpXd19OZU1mNkpyeTdsWjJRR1g5OHFhMmJnd3RMcExzZ0x6TDIzOFB0WU1EWmFWWlFwZFFPUQ?oc=5"
+      },
+      "brand": "Cotton On",
+      "expires_at": "",
+      "upcoming": false,
+      "starts_at": "",
+      "first_seen": "2026-11-09"
     },
     {
       "id": "muji-jewel-changi-airport-has-an-ongoing-clearance-sale-of-u",
@@ -1083,6 +1283,42 @@
       "first_seen": "2026-10-31"
     },
     {
+      "id": "gain-city-s-go-green-campaign-offers-up-to-1k-off-on-applian",
+      "title": "Gain City’s Go Green campaign offers up to $1k off on appliances with trade-ins, free weekend repairs - The Straits Time",
+      "store": "Gain City",
+      "categories": [
+        "home"
+      ],
+      "icon": "🏠",
+      "badges": [
+        {
+          "type": "new",
+          "label": "GAIN CITY"
+        },
+        {
+          "type": "free",
+          "label": "FREE"
+        }
+      ],
+      "access": {
+        "type": "app",
+        "label": "App or membership may be needed"
+      },
+      "desc": "Gain City’s Go Green campaign offers up to $1k off on appliances with trade-ins, free weekend repairs The Straits Times",
+      "expiry": "Check link for dates",
+      "heat": 90,
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNeWJUYlNxeWI3SmRabHZ4Nk54R21GTER6LW8zZU80SlZfcXd1V2d1SXFJWVpmV200QThibTZxUThqRVRpRklWVDdlczBUNUdLQktWQlRsSVZRbEstSkJQNDF3aWM4ZEVhLUFLMExJOS0yUjhTZmdGUjVMdC1CTjdtMEE3Zkp3LS1oTVdIR0QxbU8tQmNGS2lPRXhPNEY4V3RzdFVzNUtIWVg4ZnBsejdjU2dONGhpLURXekFiTFRjckg3amhpQTFOdXV1TXU?oc=5",
+      "source": {
+        "name": "The Straits Times",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNeWJUYlNxeWI3SmRabHZ4Nk54R21GTER6LW8zZU80SlZfcXd1V2d1SXFJWVpmV200QThibTZxUThqRVRpRklWVDdlczBUNUdLQktWQlRsSVZRbEstSkJQNDF3aWM4ZEVhLUFLMExJOS0yUjhTZmdGUjVMdC1CTjdtMEE3Zkp3LS1oTVdIR0QxbU8tQmNGS2lPRXhPNEY4V3RzdFVzNUtIWVg4ZnBsejdjU2dONGhpLURXekFiTFRjckg3amhpQTFOdXV1TXU?oc=5"
+      },
+      "brand": "Gain City",
+      "expires_at": "",
+      "upcoming": false,
+      "starts_at": "",
+      "first_seen": "2026-10-23"
+    },
+    {
       "id": "decathlon-singapore-hosting-second-hand-bike-festival-with-r",
       "title": "Decathlon Singapore hosting second-hand bike festival with refurbished bikes up to 80% off - CNA Lifestyle",
       "store": "Decathlon",
@@ -1184,8 +1420,7 @@
       "first_seen": "2026-07-05",
       "expires_at": "2027-07-10",
       "upcoming": false,
-      "starts_at": "",
-      "status": "claimed"
+      "starts_at": ""
     },
     {
       "id": "gaincity-jul-voucher",
@@ -1251,8 +1486,7 @@
       "expires_at": "2027-07-31",
       "upcoming": false,
       "starts_at": "",
-      "image": "images/deals/challenger-ms365.jpg",
-      "status": "claimed"
+      "image": "images/deals/challenger-ms365.jpg"
     },
     {
       "id": "courts-get7",
