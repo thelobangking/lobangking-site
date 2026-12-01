@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "categories": [
     {
       "id": "all",
@@ -114,11 +114,9 @@
   ],
   "brands_today": [
     "4Fingers",
-    "Amazon",
     "BEST Denki",
     "Best Denki",
     "BreadTalk",
-    "Chagee",
     "Challenger",
     "Coach",
     "Cotton On",
@@ -197,39 +195,6 @@
       "first_seen": "2026-11-30",
       "image": "images/deals/mcdonald-s-s-pore-free-mini-cones-for-kids-till-31-dec-2026.jpg",
       "spotlight": true
-    },
-    {
-      "id": "kfc-s-pore-6-50-original-recipe-burger-meal-app-deal-on-30-n",
-      "title": "KFC S’pore $6.50 Original Recipe Burger Meal App Deal on 30 Nov 2026",
-      "store": "KFC",
-      "categories": [
-        "food"
-      ],
-      "icon": "🍜",
-      "badges": [
-        {
-          "type": "new",
-          "label": "KFC"
-        }
-      ],
-      "access": {
-        "type": "app",
-        "label": "App or membership may be needed"
-      },
-      "desc": "Save over 22% and enjoy medium fries and a refreshing Coca-Cola Zero Sugar",
-      "expiry": "Ends 30 Nov",
-      "heat": 140,
-      "url": "https://singpromos.com/dining-restaurants-food/kfc-spore-6-50-original-recipe-burger-meal-app-deal-on-30-nov-2026-310499/",
-      "source": {
-        "name": "SINGPromos",
-        "url": "https://singpromos.com/dining-restaurants-food/kfc-spore-6-50-original-recipe-burger-meal-app-deal-on-30-nov-2026-310499/"
-      },
-      "brand": "KFC",
-      "expires_at": "2026-11-30",
-      "upcoming": false,
-      "starts_at": "",
-      "first_seen": "2026-11-30",
-      "image": "images/deals/kfc-s-pore-6-50-original-recipe-burger-meal-app-deal-on-30-n.jpg"
     },
     {
       "id": "airasia-s-pore-birthday-sale-25-off-all-seats-on-all-flights",
@@ -328,71 +293,6 @@
       "image": "images/deals/coffee-bean-s-pore-2-for-10-tiramisu-ice-blended-sml-until-4.jpg"
     },
     {
-      "id": "amazon-singapore-black-friday-10-home-lifestyle-deals-under-",
-      "title": "Amazon Singapore Black Friday: 10 Home & Lifestyle Deals Under S$50 With Savings of Up to 77%",
-      "store": "Amazon",
-      "categories": [
-        "home"
-      ],
-      "icon": "🏠",
-      "badges": [
-        {
-          "type": "new",
-          "label": "AMAZON"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "See source for how to redeem"
-      },
-      "desc": "Practical finds that double as thoughtful Christmas gifts.",
-      "expiry": "Check link for dates",
-      "heat": 105,
-      "url": "https://www.greatdeals.com.sg/2026/11/24/amazon-black-friday-home-lifestyle-deals-nov-2026",
-      "source": {
-        "name": "Great Deals Singapore",
-        "url": "https://www.greatdeals.com.sg/2026/11/24/amazon-black-friday-home-lifestyle-deals-nov-2026"
-      },
-      "brand": "Amazon",
-      "expires_at": "",
-      "upcoming": false,
-      "starts_at": "",
-      "first_seen": "2026-11-30",
-      "image": "images/deals/amazon-singapore-black-friday-10-home-lifestyle-deals-under-.jpg"
-    },
-    {
-      "id": "equatorial-sleep-s-tampines-grand-opening-sale-extended-with",
-      "title": "Equatorial Sleep’s Tampines Grand Opening Sale Extended With Up to 80% OFF and $500 Trade-In Rebates",
-      "store": "Equatorial Sleep’s Tampines Grand",
-      "categories": [
-        "entertainment"
-      ],
-      "icon": "🎮",
-      "badges": [
-        {
-          "type": "discount",
-          "label": "80% OFF"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "See source for how to redeem"
-      },
-      "desc": "More reasons to head down to Tampines this weekend.",
-      "expiry": "Check link for dates",
-      "heat": 90,
-      "url": "https://www.greatdeals.com.sg/2026/11/25/equatorial-sleeps-tampines-grand-opening-sale-extended-nov-2026",
-      "source": {
-        "name": "Great Deals Singapore",
-        "url": "https://www.greatdeals.com.sg/2026/11/25/equatorial-sleeps-tampines-grand-opening-sale-extended-nov-2026"
-      },
-      "expires_at": "",
-      "upcoming": false,
-      "starts_at": "",
-      "first_seen": "2026-11-30",
-      "image": "images/deals/equatorial-sleep-s-tampines-grand-opening-sale-extended-with.jpg"
-    },
-    {
       "id": "1-for-1-brewerkz-draft-beers-at-the-singapore-zoo-entrance-7",
       "title": "1-for-1 Brewerkz Draft Beers at the Singapore Zoo Entrance (7 Aug – 30 Sep) — Weekdays 5–8pm at Owa Bistro, and You Do N",
       "store": "Singapore Zoo",
@@ -427,71 +327,6 @@
       "upcoming": false,
       "starts_at": "",
       "first_seen": "2026-11-30"
-    },
-    {
-      "id": "chagee-now-has-geelato-tea-lattes-topped-with-scoops-of-ice-",
-      "title": "CHAGEE Now Has Geelato Tea Lattes Topped With Scoops of Ice Cream at 3 Singapore Outlets",
-      "store": "Chagee",
-      "categories": [
-        "food"
-      ],
-      "icon": "🍜",
-      "badges": [
-        {
-          "type": "new",
-          "label": "CHAGEE"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "See source for how to redeem"
-      },
-      "desc": "CHAGEE gives its tea lattes a delicious dessert-inspired makeover.",
-      "expiry": "Check link for dates",
-      "heat": 115,
-      "url": "https://www.greatdeals.com.sg/2026/11/27/chagee-geelato-tea-lattes-launch",
-      "source": {
-        "name": "Great Deals Singapore",
-        "url": "https://www.greatdeals.com.sg/2026/11/27/chagee-geelato-tea-lattes-launch"
-      },
-      "brand": "Chagee",
-      "expires_at": "",
-      "upcoming": false,
-      "starts_at": "",
-      "first_seen": "2026-11-28",
-      "image": "images/deals/chagee-now-has-geelato-tea-lattes-topped-with-scoops-of-ice-.jpg"
-    },
-    {
-      "id": "hl-bank-s-pore-up-to-2-35-p-a-fixed-deposit-promo-rates-from",
-      "title": "HL Bank S’pore Up to 2.35% p.a. Fixed Deposit Promo Rates from 27 Nov 2026",
-      "store": "HL Bank",
-      "categories": [
-        "finance"
-      ],
-      "icon": "💳",
-      "badges": [
-        {
-          "type": "new",
-          "label": "NEW"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "See source for how to redeem"
-      },
-      "desc": "No fresh funds requirement",
-      "expiry": "Ongoing",
-      "heat": 90,
-      "url": "https://singpromos.com/banks-credit-cards/hl-bank-spore-up-to-2-35-p-a-fixed-deposit-promo-rates-from-27-nov-2026-310475/",
-      "source": {
-        "name": "SINGPromos",
-        "url": "https://singpromos.com/banks-credit-cards/hl-bank-spore-up-to-2-35-p-a-fixed-deposit-promo-rates-from-27-nov-2026-310475/"
-      },
-      "expires_at": "",
-      "upcoming": false,
-      "starts_at": "2026-11-27",
-      "first_seen": "2026-11-28",
-      "image": "images/deals/hl-bank-s-pore-up-to-2-35-p-a-fixed-deposit-promo-rates-from.jpg"
     },
     {
       "id": "don-don-donki-orchard-central-is-offering-a-1-day-only-buy-1",
@@ -532,74 +367,6 @@
       "upcoming": false,
       "starts_at": "",
       "first_seen": "2026-11-28"
-    },
-    {
-      "id": "shell-s-pore-offers-23-off-fuel-with-all-bank-cards-for-go-m",
-      "title": "Shell S’pore Offers 23% Off Fuel with All Bank Cards for GO+ Members from 27-30 Nov 2026",
-      "store": "Shell",
-      "categories": [
-        "transport"
-      ],
-      "icon": "🚗",
-      "badges": [
-        {
-          "type": "discount",
-          "label": "23% OFF"
-        }
-      ],
-      "access": {
-        "type": "app",
-        "label": "App or membership may be needed"
-      },
-      "desc": "72 hours of instant savings with no specific bank card required",
-      "expiry": "Ends 30 Nov",
-      "heat": 100,
-      "url": "https://singpromos.com/motor-vehicles/shell-spore-offers-23-off-fuel-with-all-bank-cards-for-go-members-from-27-30-nov-2026-310377/",
-      "source": {
-        "name": "SINGPromos",
-        "url": "https://singpromos.com/motor-vehicles/shell-spore-offers-23-off-fuel-with-all-bank-cards-for-go-members-from-27-30-nov-2026-310377/"
-      },
-      "expires_at": "2026-11-30",
-      "upcoming": false,
-      "starts_at": "2026-11-27",
-      "first_seen": "2026-11-27",
-      "image": "images/deals/shell-s-pore-offers-23-off-fuel-with-all-bank-cards-for-go-m.jpg"
-    },
-    {
-      "id": "agoda-november-mega-sale-up-to-60-off-hotels-flights-up-to-3",
-      "title": "Agoda November Mega Sale: Up to 60% Off Hotels, Flights Up to 30% Off, Plus an Extra 15% With DBS/POSB (16-30 Nov 2026) ",
-      "store": "Universal Studios Singapore",
-      "categories": [
-        "finance"
-      ],
-      "icon": "💳",
-      "badges": [
-        {
-          "type": "new",
-          "label": "AGODA"
-        },
-        {
-          "type": "discount",
-          "label": "60% OFF"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "See source for how to redeem"
-      },
-      "desc": "Agoda November Mega Sale: Up to 60% Off Hotels, Flights Up to 30% Off, Plus an Extra 15% With DBS/POSB (16-30 Nov 2026) misslobang.com",
-      "expiry": "Ends 30 Nov",
-      "heat": 90,
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQLVFrVXVQVU12cTBpYlpJNUJQRUJfQUxYNzVlVmZiZUhaOTdyelFBUnJDb0k1d09ydFU3RnM0SlBiVGpneVhHMkdXSl8xZDRhU25OYjZVTklUT256THkwblJad3VlYjYtVzhWYjF6ZTlwSE5adTBxT3JzeXJaZTdUZ3UtRFlzcDB4WWcyUkFTcGw1aU0?oc=5",
-      "source": {
-        "name": "misslobang.com",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQLVFrVXVQVU12cTBpYlpJNUJQRUJfQUxYNzVlVmZiZUhaOTdyelFBUnJDb0k1d09ydFU3RnM0SlBiVGpneVhHMkdXSl8xZDRhU25OYjZVTklUT256THkwblJad3VlYjYtVzhWYjF6ZTlwSE5adTBxT3JzeXJaZTdUZ3UtRFlzcDB4WWcyUkFTcGw1aU0?oc=5"
-      },
-      "brand": "Universal Studios Singapore",
-      "expires_at": "2026-11-30",
-      "upcoming": false,
-      "starts_at": "2026-11-16",
-      "first_seen": "2026-11-25"
     },
     {
       "id": "muji-online-exclusive-sale-just-dropped-with-up-to-40-off-ho",
