@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "categories": [
     {
       "id": "all",
@@ -201,8 +201,8 @@
       "upcoming": false,
       "starts_at": "",
       "first_seen": "2026-12-02",
-      "spotlight": true,
-      "image": "images/deals/starbucks-s-pore-12-12-shopee-1-for-1-drinks-from-6-90-up-to.jpg"
+      "image": "images/deals/starbucks-s-pore-12-12-shopee-1-for-1-drinks-from-6-90-up-to.jpg",
+      "spotlight": true
     },
     {
       "id": "cold-storage-h-agen-dazs-tubs-any-3-for-25-more-deals-till-9",
