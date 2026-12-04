@@ -574,7 +574,8 @@
       "upcoming": false,
       "starts_at": "",
       "first_seen": "2026-12-02",
-      "image": "images/deals/amazon-sg-offering-s-5-off-s-80-spend-with-mastercard-till-3.jpg"
+      "image": "images/deals/amazon-sg-offering-s-5-off-s-80-spend-with-mastercard-till-3.jpg",
+      "status": "claimed"
     },
     {
       "id": "burger-king-singapore-drops-6-free-snoopy-toys-with-king-jr-",
@@ -1004,38 +1005,6 @@
       },
       "brand": "Michael Kors",
       "heat": 375,
-      "first_seen": "2026-11-03",
-      "starts_at": "",
-      "upcoming": false
-    },
-    {
-      "id": "coach-bags-sale",
-      "title": "Designer leather bags on sale + free shipping",
-      "store": "Coach · Official online store",
-      "categories": [
-        "fashion"
-      ],
-      "icon": "👜",
-      "badges": [
-        {
-          "type": "discount",
-          "label": "SALE + FREE SHIP"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "Online — free shipping for a limited time"
-      },
-      "desc": "Coach Singapore's official leather bag sale — exclusive deals on handbags and signature styles, with free shipping for a limited time. New customers get 10% off their first order with code HELLO10.",
-      "expiry": "While stocks last",
-      "expires_at": "",
-      "url": "https://singapore.coach.com/sales/bags.html",
-      "source": {
-        "name": "Coach Singapore",
-        "url": "https://singapore.coach.com/sales/bags.html"
-      },
-      "brand": "Coach",
-      "heat": 370,
       "first_seen": "2026-11-03",
       "starts_at": "",
       "upcoming": false
@@ -1507,7 +1476,8 @@
       "first_seen": "2026-07-05",
       "expires_at": "2027-07-10",
       "upcoming": false,
-      "starts_at": ""
+      "starts_at": "",
+      "status": "claimed"
     },
     {
       "id": "gaincity-jul-voucher",
@@ -1573,7 +1543,8 @@
       "expires_at": "2027-07-31",
       "upcoming": false,
       "starts_at": "",
-      "image": "images/deals/challenger-ms365.jpg"
+      "image": "images/deals/challenger-ms365.jpg",
+      "status": "claimed"
     },
     {
       "id": "courts-get7",
