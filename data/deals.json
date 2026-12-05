@@ -195,8 +195,8 @@
       "upcoming": true,
       "starts_at": "2026-12-08",
       "first_seen": "2026-12-05",
-      "spotlight": true,
-      "image": "images/deals/starbucks-s-pore-bringing-back-any-2-tall-drinks-for-9-90-fr.jpg"
+      "image": "images/deals/starbucks-s-pore-bringing-back-any-2-tall-drinks-for-9-90-fr.jpg",
+      "spotlight": true
     },
     {
       "id": "subway-s-pore-brings-back-3-all-day-snack-deals-with-two-tas",
