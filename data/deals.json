@@ -117,13 +117,14 @@
     "BEST Denki",
     "Best Denki",
     "BreadTalk",
+    "Chagee",
     "Challenger",
     "Charles & Keith",
+    "Coach",
     "Cold Storage",
     "Cotton On",
     "Courts",
     "Decathlon",
-    "Don Don Donki",
     "Eu Yan Sang",
     "FairPrice",
     "GOLDLION",
@@ -140,10 +141,10 @@
     "Nike",
     "Orchard Hotel",
     "Panasonic",
+    "Pedro",
     "Popeyes",
     "Punggol GRC",
     "REFASH",
-    "Razer",
     "SUKIYA",
     "SUSHIRO",
     "Shihlin",
@@ -163,6 +164,79 @@
     "Zenyum"
   ],
   "deals": [
+    {
+      "id": "muji-festive-promotion-9-90-jersey-tees-beads-sofa-149-90-an",
+      "title": "MUJI Festive Promotion: $9.90 Jersey Tees, Beads Sofa $149.90 and 30% Off Skincare (4-13 Dec 2026) - https://www.misslob",
+      "store": "Muji",
+      "categories": [
+        "fashion"
+      ],
+      "icon": "👗",
+      "badges": [
+        {
+          "type": "new",
+          "label": "MUJI"
+        },
+        {
+          "type": "discount",
+          "label": "30% OFF"
+        }
+      ],
+      "access": {
+        "type": "easy",
+        "label": "See source for how to redeem"
+      },
+      "desc": "MUJI Festive Promotion: $9.90 Jersey Tees, Beads Sofa $149.90 and 30% Off Skincare (4-13 Dec 2026) https://www.misslobang.com/",
+      "expiry": "Ends 13 Dec",
+      "heat": 90,
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB3YTFfOGpoczFIN2kyZWhONVRBLWhNOGNIS29aTXNqY1FSTVFPbTZCQVlSM0ZySi1VU2stZ3JjQ1VRRFVKZXQyVDM0Mm5VWmJ2SldFX2tPYTM2RnU0cUhuaUtEclJHVDZOMURyZm1Wb3Q5bC1wbTI4Y3M5MA?oc=5",
+      "source": {
+        "name": "https://www.misslobang.com/",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB3YTFfOGpoczFIN2kyZWhONVRBLWhNOGNIS29aTXNqY1FSTVFPbTZCQVlSM0ZySi1VU2stZ3JjQ1VRRFVKZXQyVDM0Mm5VWmJ2SldFX2tPYTM2RnU0cUhuaUtEclJHVDZOMURyZm1Wb3Q5bC1wbTI4Y3M5MA?oc=5"
+      },
+      "brand": "Muji",
+      "expires_at": "2026-12-13",
+      "upcoming": false,
+      "starts_at": "2026-12-04",
+      "first_seen": "2026-12-06",
+      "spotlight": true
+    },
+    {
+      "id": "starbucks-singapore-celebrates-30th-anniversary-with-free-cl",
+      "title": "Starbucks Singapore Celebrates 30th Anniversary with FREE Clicker Keychain with $25 Spend - MoneyDigest",
+      "store": "Starbucks",
+      "categories": [
+        "food"
+      ],
+      "icon": "🍜",
+      "badges": [
+        {
+          "type": "new",
+          "label": "STARBUCKS"
+        },
+        {
+          "type": "free",
+          "label": "FREE"
+        }
+      ],
+      "access": {
+        "type": "easy",
+        "label": "See source for how to redeem"
+      },
+      "desc": "Starbucks Singapore Celebrates 30th Anniversary with FREE Clicker Keychain with $25 Spend MoneyDigest",
+      "expiry": "Check link for dates",
+      "heat": 90,
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOWVreHMzZVB5MjVNQkVCMmJmNENaQzhEOUZpTEtWYi1UczZMeHpiN19HWExYWWluSVZRWDhMV05HQ0VWUG9NMmxhMUlCY3FxMUJ0TEF2aHhkTWUwLVk2QkZlT0VXY04xT2t2YWx3dUE2aTFKX2NIX2JHMHJZR0lSVUttYXZqdlBhYjlXTFVON0xLbTRtejFKTTVwdTllZWFXSjdON3ozTGM1MnpNMHNVdjRXMGkwdTg?oc=5",
+      "source": {
+        "name": "MoneyDigest",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOWVreHMzZVB5MjVNQkVCMmJmNENaQzhEOUZpTEtWYi1UczZMeHpiN19HWExYWWluSVZRWDhMV05HQ0VWUG9NMmxhMUlCY3FxMUJ0TEF2aHhkTWUwLVk2QkZlT0VXY04xT2t2YWx3dUE2aTFKX2NIX2JHMHJZR0lSVUttYXZqdlBhYjlXTFVON0xLbTRtejFKTTVwdTllZWFXSjdON3ozTGM1MnpNMHNVdjRXMGkwdTg?oc=5"
+      },
+      "brand": "Starbucks",
+      "expires_at": "",
+      "upcoming": false,
+      "starts_at": "",
+      "first_seen": "2026-12-06"
+    },
     {
       "id": "starbucks-s-pore-bringing-back-any-2-tall-drinks-for-9-90-fr",
       "title": "Starbucks S’pore Bringing Back Any 2 Tall Drinks for $9.90 from 8-10 Dec 2026",
@@ -194,8 +268,7 @@
       "upcoming": true,
       "starts_at": "2026-12-08",
       "first_seen": "2026-12-05",
-      "image": "images/deals/starbucks-s-pore-bringing-back-any-2-tall-drinks-for-9-90-fr.jpg",
-      "spotlight": true
+      "image": "images/deals/starbucks-s-pore-bringing-back-any-2-tall-drinks-for-9-90-fr.jpg"
     },
     {
       "id": "subway-s-pore-brings-back-3-all-day-snack-deals-with-two-tas",
@@ -365,42 +438,6 @@
       "image": "images/deals/icbc-s-pore-fresh-funds-fixed-deposit-rates-offers-up-to-1-9.jpg"
     },
     {
-      "id": "kfc-purple-hour-at-kfc-kallang-wed-16-dec-2026-29-90-pre-con",
-      "title": "KFC Purple Hour at KFC Kallang, Wed 16 Dec 2026: $29.90 Pre-Concert Party Ticket With a Purple Meal, 10-20% Off With DBS",
-      "store": "KFC",
-      "categories": [
-        "finance"
-      ],
-      "icon": "💳",
-      "badges": [
-        {
-          "type": "new",
-          "label": "KFC"
-        },
-        {
-          "type": "discount",
-          "label": "20% OFF"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "See source for how to redeem"
-      },
-      "desc": "KFC Purple Hour at KFC Kallang, Wed 16 Dec 2026: $29.90 Pre-Concert Party Ticket With a Purple Meal, 10-20% Off With DBS/POSB misslobang.com",
-      "expiry": "Ends 16 Dec",
-      "heat": 90,
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPc0NLZzY5bmdHcXB5M0FpOG5qaVlRZU0yTFRvU0xHMTBrSFptbXZvTERodWtCSzh4LWlTVHlZUFRBVmdQVTZMbl9aMGN4Y3lla3dpM3FjQlRNZUNmMW9Cbl9BZHhrSm9PX0pVNzNOUlB6Mjh0VUFqYlhjNXZGRDVPMkY5b2g4T29xTmxyQWFIMlFRNjJWVExNWQ?oc=5",
-      "source": {
-        "name": "misslobang.com",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPc0NLZzY5bmdHcXB5M0FpOG5qaVlRZU0yTFRvU0xHMTBrSFptbXZvTERodWtCSzh4LWlTVHlZUFRBVmdQVTZMbl9aMGN4Y3lla3dpM3FjQlRNZUNmMW9Cbl9BZHhrSm9PX0pVNzNOUlB6Mjh0VUFqYlhjNXZGRDVPMkY5b2g4T29xTmxyQWFIMlFRNjJWVExNWQ?oc=5"
-      },
-      "brand": "KFC",
-      "expires_at": "2026-12-16",
-      "upcoming": false,
-      "starts_at": "",
-      "first_seen": "2026-12-05"
-    },
-    {
       "id": "expressvpn-s-pore-holiday-season-sale-offers-up-to-80-off-vp",
       "title": "ExpressVPN S’pore Holiday Season Sale Offers Up to 80% Off VPN Plans Till 15 Dec 2026",
       "store": "ExpressVPN",
@@ -484,7 +521,7 @@
       },
       "desc": "Save 43.5% on premium ice cream, with assorted flavours and festive grocery bargains.",
       "expiry": "Ends 9 Dec",
-      "heat": 90,
+      "heat": 95,
       "url": "https://singpromos.com/dining-restaurants-food/cold-storage-haagen-dazs-tubs-any-3-for-25-more-deals-till-9-dec-2026-310687/",
       "source": {
         "name": "SINGPromos",
@@ -496,6 +533,39 @@
       "starts_at": "",
       "first_seen": "2026-12-02",
       "image": "images/deals/cold-storage-h-agen-dazs-tubs-any-3-for-25-more-deals-till-9.jpg"
+    },
+    {
+      "id": "chagee-singapore-launching-new-tea-ramisu-series-from-5-50-t",
+      "title": "CHAGEE Singapore Launching New Tea’ramisu Series From $5.50, Teams Up With TXT’s SOOBIN",
+      "store": "Chagee",
+      "categories": [
+        "food"
+      ],
+      "icon": "🍜",
+      "badges": [
+        {
+          "type": "new",
+          "label": "CHAGEE"
+        }
+      ],
+      "access": {
+        "type": "easy",
+        "label": "See source for how to redeem"
+      },
+      "desc": "SOOBIN brings a little extra sweetness to CHAGEE this December.",
+      "expiry": "Check link for dates",
+      "heat": 90,
+      "url": "https://www.greatdeals.com.sg/2026/12/01/chagee-new-tearamisu-series-txt-soobin-collectibles",
+      "source": {
+        "name": "Great Deals Singapore",
+        "url": "https://www.greatdeals.com.sg/2026/12/01/chagee-new-tearamisu-series-txt-soobin-collectibles"
+      },
+      "brand": "Chagee",
+      "expires_at": "",
+      "upcoming": false,
+      "starts_at": "",
+      "first_seen": "2026-12-01",
+      "image": "images/deals/chagee-singapore-launching-new-tea-ramisu-series-from-5-50-t.jpg"
     },
     {
       "id": "1-for-1-brewerkz-draft-beers-at-the-singapore-zoo-entrance-7",
@@ -570,6 +640,42 @@
       "first_seen": "2026-11-24"
     },
     {
+      "id": "rextrix-launches-the-world-s-first-free-ai-native-mini-game-",
+      "title": "REXTRIX LAUNCHES THE WORLD'S FIRST FREE AI-NATIVE MINI-GAME PLATFORM AT SUPER AI 2026, NAMES JOÃO PEDRO BRAND AMBASSADOR",
+      "store": "Pedro",
+      "categories": [
+        "fashion"
+      ],
+      "icon": "👗",
+      "badges": [
+        {
+          "type": "new",
+          "label": "PEDRO"
+        },
+        {
+          "type": "free",
+          "label": "FREE"
+        }
+      ],
+      "access": {
+        "type": "easy",
+        "label": "See source for how to redeem"
+      },
+      "desc": "REXTRIX LAUNCHES THE WORLD'S FIRST FREE AI-NATIVE MINI-GAME PLATFORM AT SUPER AI 2026, NAMES JOÃO PEDRO BRAND AMBASSADOR The Des Moines Register",
+      "expiry": "Check link for dates",
+      "heat": 90,
+      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOSVMwc2I4RDBZT0FuTUJkX3VWWVdFRnF2VEh0bHRKZ3RMZ0gzOEJlZTJTLS1MQlMzZ0d2TmlIbVBBREl1NjdXUWQ2NTV2QnBJN0lHd1VNMGtSbU41Qy1HM09PWERaRktCQkJYX2dkaXBIbkMzOXJMcG4yZGJsNDhjYkJHVVhQajVLMzZBckpEY0xHVllIcnNjdXd1dDZsczdQOHdZaFNBeGxjUy1MNmFPbmJtSnJuSjg0Z3VDSnpyZmdQMlk2Z0JkcFc1eDh6aWtNOW11enhEeEZnWUFGNjUxR01NNDRleFFBeFVvbVdFWEgzT3hvWk80LUdwWmhtX2E2ZDJUN0FkY3FuNUU?oc=5",
+      "source": {
+        "name": "The Des Moines Register",
+        "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOSVMwc2I4RDBZT0FuTUJkX3VWWVdFRnF2VEh0bHRKZ3RMZ0gzOEJlZTJTLS1MQlMzZ0d2TmlIbVBBREl1NjdXUWQ2NTV2QnBJN0lHd1VNMGtSbU41Qy1HM09PWERaRktCQkJYX2dkaXBIbkMzOXJMcG4yZGJsNDhjYkJHVVhQajVLMzZBckpEY0xHVllIcnNjdXd1dDZsczdQOHdZaFNBeGxjUy1MNmFPbmJtSnJuSjg0Z3VDSnpyZmdQMlk2Z0JkcFc1eDh6aWtNOW11enhEeEZnWUFGNjUxR01NNDRleFFBeFVvbVdFWEgzT3hvWk80LUdwWmhtX2E2ZDJUN0FkY3FuNUU?oc=5"
+      },
+      "brand": "Pedro",
+      "expires_at": "",
+      "upcoming": false,
+      "starts_at": "",
+      "first_seen": "2026-11-24"
+    },
+    {
       "id": "xiaomi-18-pro-at-singtel-is-the-free-redmi-pad-2-worth-it-da",
       "title": "Xiaomi 18 Pro at Singtel: Is the Free REDMI Pad 2 Worth It? - DANAMIC",
       "store": "Xiaomi",
@@ -606,40 +712,40 @@
       "first_seen": "2026-11-23"
     },
     {
-      "id": "muji-singapore-s-cacao-truffles-are-now-40-off-with-hazelnut",
-      "title": "MUJI Singapore’s Cacao Truffles Are Now 40% OFF, With Hazelnut, Salt Caramel and More - Great Deals Singapore",
-      "store": "Muji",
+      "id": "uniqlo-free-mini-fluffy-fleece-charm-spend-s-120-with-a-dbs-",
+      "title": "UNIQLO Free Mini Fluffy Fleece Charm: Spend S$120 With a DBS/POSB Card at 4 Stores, to 3 Jan 2027 - https://www.missloba",
+      "store": "Uniqlo",
       "categories": [
-        "home"
+        "finance"
       ],
-      "icon": "🏠",
+      "icon": "💳",
       "badges": [
         {
           "type": "new",
-          "label": "MUJI"
+          "label": "UNIQLO"
         },
         {
-          "type": "discount",
-          "label": "40% OFF"
+          "type": "free",
+          "label": "FREE"
         }
       ],
       "access": {
         "type": "easy",
         "label": "See source for how to redeem"
       },
-      "desc": "MUJI Singapore’s Cacao Truffles Are Now 40% OFF, With Hazelnut, Salt Caramel and More Great Deals Singapore",
-      "expiry": "Check link for dates",
+      "desc": "UNIQLO Free Mini Fluffy Fleece Charm: Spend S$120 With a DBS/POSB Card at 4 Stores, to 3 Jan 2027 https://www.misslobang.com/",
+      "expiry": "Ends 3 Jan",
       "heat": 90,
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZUlDc3MyS1VPU2NGQlVWZXMxQWRZcVVrNGxGLTZDOGJvSXZYZk5NVVZhNW1LS1dCcFNaOVZEblMwMjM4NUFPY3lDVkhqRGJ3MXNqazE2WFNYUnRDSTBsQlZMXzA1aERROThabzNyT3pCcG5xMGNtVEtTWHNkdUI3bW5Yal8?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOclI4X1dGUi1DQUNjb1YzejVKTlRZLUxtUmZKdXFTbWxlWDJjWTVRMkhDVlMtQjNPcnVwVjVKa18yaUJLVUI1cExmSmhaOFo4a0pBX1ZYZ2YtMUszVDZ4MHVnZHN0TXZROVYtSWJNLUUybUVZd1BDMHhnSnFlb3Bmak1JczN2bGRHT2Y0TnRsUTJiWC1GT0JLZnlYRnFNelk?oc=5",
       "source": {
-        "name": "Great Deals Singapore",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZUlDc3MyS1VPU2NGQlVWZXMxQWRZcVVrNGxGLTZDOGJvSXZYZk5NVVZhNW1LS1dCcFNaOVZEblMwMjM4NUFPY3lDVkhqRGJ3MXNqazE2WFNYUnRDSTBsQlZMXzA1aERROThabzNyT3pCcG5xMGNtVEtTWHNkdUI3bW5Yal8?oc=5"
+        "name": "https://www.misslobang.com/",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOclI4X1dGUi1DQUNjb1YzejVKTlRZLUxtUmZKdXFTbWxlWDJjWTVRMkhDVlMtQjNPcnVwVjVKa18yaUJLVUI1cExmSmhaOFo4a0pBX1ZYZ2YtMUszVDZ4MHVnZHN0TXZROVYtSWJNLUUybUVZd1BDMHhnSnFlb3Bmak1JczN2bGRHT2Y0TnRsUTJiWC1GT0JLZnlYRnFNelk?oc=5"
       },
-      "brand": "Muji",
-      "expires_at": "",
+      "brand": "Uniqlo",
+      "expires_at": "2027-01-03",
       "upcoming": false,
       "starts_at": "",
-      "first_seen": "2026-11-18"
+      "first_seen": "2026-11-19"
     },
     {
       "id": "uniqlo-singapore-giving-away-free-mini-fleece-jacket-charms-",
@@ -676,78 +782,6 @@
       "upcoming": false,
       "starts_at": "",
       "first_seen": "2026-11-17"
-    },
-    {
-      "id": "up-to-70-off-selected-items-at-don-don-donki-till-19-jul-set",
-      "title": "Up to 70% off selected items at Don Don Donki till 19 Jul - SETHLUI.com",
-      "store": "Don Don Donki",
-      "categories": [
-        "food"
-      ],
-      "icon": "🍜",
-      "badges": [
-        {
-          "type": "new",
-          "label": "DON DON DONKI"
-        },
-        {
-          "type": "discount",
-          "label": "70% OFF"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "See source for how to redeem"
-      },
-      "desc": "Up to 70% off selected items at Don Don Donki till 19 Jul SETHLUI.com",
-      "expiry": "Ends 19 Jul",
-      "heat": 90,
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWWpDTG1lbHVncC1TRkl6RkpvU2JBY2hmZjlqQ0R0RmFhLUNjOXFZUm16QVd4Vklnc3JJOEdzS1RWRk9TWWt3Y3I3TWhxSEkzbmlaV2xBaVhCSUdFTklyVkt4ZU5oTVZSa3hWWF9zMlVNd3dXclBrMVJpSTBtMmVpU3ZDOHBSaU0?oc=5",
-      "source": {
-        "name": "SETHLUI.com",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWWpDTG1lbHVncC1TRkl6RkpvU2JBY2hmZjlqQ0R0RmFhLUNjOXFZUm16QVd4Vklnc3JJOEdzS1RWRk9TWWt3Y3I3TWhxSEkzbmlaV2xBaVhCSUdFTklyVkt4ZU5oTVZSa3hWWF9zMlVNd3dXclBrMVJpSTBtMmVpU3ZDOHBSaU0?oc=5"
-      },
-      "brand": "Don Don Donki",
-      "expires_at": "2027-07-19",
-      "upcoming": false,
-      "starts_at": "",
-      "first_seen": "2026-11-14"
-    },
-    {
-      "id": "razer-gaming-headphones-now-31-off-hardwarezone",
-      "title": "Razer Gaming Headphones Now 31% Off - HardwareZone",
-      "store": "Razer",
-      "categories": [
-        "entertainment"
-      ],
-      "icon": "🎮",
-      "badges": [
-        {
-          "type": "new",
-          "label": "RAZER"
-        },
-        {
-          "type": "discount",
-          "label": "31% OFF"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "See source for how to redeem"
-      },
-      "desc": "Razer Gaming Headphones Now 31% Off HardwareZone",
-      "expiry": "Check link for dates",
-      "heat": 90,
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBWYUt4SVcxX0VXX1BPR2NFaGFVTV81ODZ3VE83VWdPSE5yM1hVaW83ZDRtcnJJemFLWVUxOXRJaXI3WlE1UEsxcDUxdWNaMFQ1cVJSRVFheFFOVmJTY1dpM081MWhDZmNidVNEUHZVcVRCVHZKbWZaN2Jn?oc=5",
-      "source": {
-        "name": "HardwareZone",
-        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBWYUt4SVcxX0VXX1BPR2NFaGFVTV81ODZ3VE83VWdPSE5yM1hVaW83ZDRtcnJJemFLWVUxOXRJaXI3WlE1UEsxcDUxdWNaMFQ1cVJSRVFheFFOVmJTY1dpM081MWhDZmNidVNEUHZVcVRCVHZKbWZaN2Jn?oc=5"
-      },
-      "brand": "Razer",
-      "expires_at": "",
-      "upcoming": false,
-      "starts_at": "",
-      "first_seen": "2026-11-13"
     },
     {
       "id": "pelago-day-flash-sale-has-1-for-1-singapore-oceanarium-ticke",
@@ -921,6 +955,38 @@
       },
       "brand": "Michael Kors",
       "heat": 375,
+      "first_seen": "2026-11-03",
+      "starts_at": "",
+      "upcoming": false
+    },
+    {
+      "id": "coach-bags-sale",
+      "title": "Designer leather bags on sale + free shipping",
+      "store": "Coach · Official online store",
+      "categories": [
+        "fashion"
+      ],
+      "icon": "👜",
+      "badges": [
+        {
+          "type": "discount",
+          "label": "SALE + FREE SHIP"
+        }
+      ],
+      "access": {
+        "type": "easy",
+        "label": "Online — free shipping for a limited time"
+      },
+      "desc": "Coach Singapore's official leather bag sale — exclusive deals on handbags and signature styles, with free shipping for a limited time. New customers get 10% off their first order with code HELLO10.",
+      "expiry": "While stocks last",
+      "expires_at": "",
+      "url": "https://singapore.coach.com/sales/bags.html",
+      "source": {
+        "name": "Coach Singapore",
+        "url": "https://singapore.coach.com/sales/bags.html"
+      },
+      "brand": "Coach",
+      "heat": 370,
       "first_seen": "2026-11-03",
       "starts_at": "",
       "upcoming": false
@@ -1392,8 +1458,7 @@
       "first_seen": "2026-07-05",
       "expires_at": "2027-07-10",
       "upcoming": false,
-      "starts_at": "",
-      "status": "claimed"
+      "starts_at": ""
     },
     {
       "id": "gaincity-jul-voucher",
@@ -1459,8 +1524,7 @@
       "expires_at": "2027-07-31",
       "upcoming": false,
       "starts_at": "",
-      "image": "images/deals/challenger-ms365.jpg",
-      "status": "claimed"
+      "image": "images/deals/challenger-ms365.jpg"
     },
     {
       "id": "courts-get7",
