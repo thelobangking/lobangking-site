@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "categories": [
     {
       "id": "all",
@@ -399,43 +399,6 @@
       "upcoming": false,
       "starts_at": "",
       "first_seen": "2026-12-05"
-    },
-    {
-      "id": "fairprice-share-a-textbook-free-textbooks-giveaway-from-4-to",
-      "title": "FairPrice Share-A-Textbook FREE Textbooks Giveaway from 4 to 5 Dec 2026",
-      "store": "FairPrice",
-      "categories": [
-        "food"
-      ],
-      "icon": "🍜",
-      "badges": [
-        {
-          "type": "new",
-          "label": "FAIRPRICE"
-        },
-        {
-          "type": "free",
-          "label": "FREE"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "See source for how to redeem"
-      },
-      "desc": "Walk-in collection with on-site queue numbers. Bring along bags or trolleys.",
-      "expiry": "Ends 5 Dec",
-      "heat": 125,
-      "url": "https://singpromos.com/books/fairprice-share-a-textbook-free-textbooks-giveaway-from-4-to-5-dec-2026-310714/",
-      "source": {
-        "name": "SINGPromos",
-        "url": "https://singpromos.com/books/fairprice-share-a-textbook-free-textbooks-giveaway-from-4-to-5-dec-2026-310714/"
-      },
-      "brand": "FairPrice",
-      "expires_at": "2026-12-05",
-      "upcoming": false,
-      "starts_at": "",
-      "first_seen": "2026-12-04",
-      "image": "images/deals/fairprice-share-a-textbook-free-textbooks-giveaway-from-4-to.jpg"
     },
     {
       "id": "expressvpn-s-pore-holiday-season-sale-offers-up-to-80-off-vp",
