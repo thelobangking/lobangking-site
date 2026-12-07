@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "categories": [
     {
       "id": "all",
@@ -125,7 +125,6 @@
     "Courts",
     "Decathlon",
     "Eu Yan Sang",
-    "FairPrice",
     "GOLDLION",
     "Gain City",
     "Giant",
@@ -338,39 +337,6 @@
       "starts_at": "",
       "first_seen": "2026-12-05",
       "image": "images/deals/charles-keith-s-pore-end-of-season-sale-up-to-50-off-ends-3-.jpg"
-    },
-    {
-      "id": "fairprice-3-day-specials-till-6-dec-features-kinder-bueno-ni",
-      "title": "FairPrice 3-Day Specials Till 6 Dec Features Kinder Bueno, Niseko Ice Bar, Chicken Buffalo Wings & More",
-      "store": "FairPrice",
-      "categories": [
-        "food"
-      ],
-      "icon": "🍜",
-      "badges": [
-        {
-          "type": "new",
-          "label": "FAIRPRICE"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "See source for how to redeem"
-      },
-      "desc": "Save on festive treats, juicy Australian peaches and household essentials",
-      "expiry": "Ends 6 Dec",
-      "heat": 135,
-      "url": "https://singpromos.com/dining-restaurants-food/fairprice-3-day-specials-till-6-dec-features-kinder-bueno-niseko-ice-bar-chicken-buffalo-wings-more-310762/",
-      "source": {
-        "name": "SINGPromos",
-        "url": "https://singpromos.com/dining-restaurants-food/fairprice-3-day-specials-till-6-dec-features-kinder-bueno-niseko-ice-bar-chicken-buffalo-wings-more-310762/"
-      },
-      "brand": "FairPrice",
-      "expires_at": "2026-12-06",
-      "upcoming": false,
-      "starts_at": "",
-      "first_seen": "2026-12-05",
-      "image": "images/deals/fairprice-3-day-specials-till-6-dec-features-kinder-bueno-ni.jpg"
     },
     {
       "id": "home-planner-furniture-and-renovation-expo-with-free-admissi",
