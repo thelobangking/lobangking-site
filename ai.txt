@@ -89,6 +89,7 @@ Disallow: /
 # - facebookexternalhit
 # - Factset_spyderbot
 # - FirecrawlAgent
+# - FreeSerpAIBot
 # - FriendlyCrawler
 # - GeistHaus-PageFetcher
 # - Gemini-Deep-Research
@@ -144,8 +145,8 @@ Disallow: /
 # - Manus-User
 # - meta-externalagent
 # - Meta-ExternalAgent
-# - meta-externalfetcher
 # - Meta-ExternalFetcher
+# - meta-externalfetcher
 # - meta-webindexer
 # - MiniMaxAgent
 # - MistralAI-Index
@@ -195,6 +196,8 @@ Disallow: /
 # - Shap-User
 # - ShapBot
 # - Sidetrade indexer bot
+# - Sofya-User
+# - SofyaBot
 # - Spider
 # - TavilyBot
 # - Terra Cotta
