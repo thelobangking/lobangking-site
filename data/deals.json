@@ -120,22 +120,24 @@
     "Burger King",
     "Chagee",
     "Challenger",
-    "Charles & Keith",
+    "Coach",
+    "Cotton On",
     "Courts",
     "Decathlon",
-    "Don Don Donki",
     "Eu Yan Sang",
     "GOLDLION",
     "Gain City",
     "Giant",
     "HP",
     "HarbourFront Centre",
+    "Harvey Norman",
     "KFC",
     "Kei Kaisendon",
     "Kenny Rogers Roasters",
     "Michael Kors",
     "Moley Apparels",
     "Muji",
+    "Nike",
     "Orchard Hotel",
     "Panasonic",
     "Pedro",
@@ -144,6 +146,7 @@
     "REFASH",
     "SUKIYA",
     "SUSHIRO",
+    "Scoot",
     "Shihlin",
     "Singapore Airlines",
     "Singapore Zoo",
@@ -157,11 +160,116 @@
     "Uniqlo",
     "Universal Studios Singapore",
     "Welcia",
-    "Xiaomi",
     "Yellow Ribbon",
     "Zenyum"
   ],
   "deals": [
+    {
+      "id": "scoot-s-pore-one-day-sale-has-fares-from-s-81-on-8-dec-26-tr",
+      "title": "Scoot S’pore One-Day Sale Has Fares from S$81 on 8 Dec 26, Travel up to March 2027",
+      "store": "Scoot",
+      "categories": [
+        "travel"
+      ],
+      "icon": "✈️",
+      "badges": [
+        {
+          "type": "new",
+          "label": "SCOOT"
+        }
+      ],
+      "access": {
+        "type": "easy",
+        "label": "See source for how to redeem"
+      },
+      "desc": "Explore 53 destinations across Asia, Australia and Europe, with ScootPlus fares from S$180.",
+      "expiry": "Ends 8 Dec",
+      "heat": 155,
+      "url": "https://singpromos.com/airlines-flights/scoot-spore-one-day-sale-has-fares-from-s81-on-8-dec-26-travel-up-to-march-2027-310858/",
+      "source": {
+        "name": "SINGPromos",
+        "url": "https://singpromos.com/airlines-flights/scoot-spore-one-day-sale-has-fares-from-s81-on-8-dec-26-travel-up-to-march-2027-310858/"
+      },
+      "brand": "Scoot",
+      "expires_at": "2026-12-08",
+      "upcoming": false,
+      "starts_at": "",
+      "first_seen": "2026-12-08",
+      "spotlight": true,
+      "image": "images/deals/scoot-s-pore-one-day-sale-has-fares-from-s-81-on-8-dec-26-tr.jpg"
+    },
+    {
+      "id": "crocs-s-pore-12-12-sale-buy-2-pairs-for-40-off-or-1-pair-for",
+      "title": "Crocs S’pore 12.12 Sale Buy 2+ Pairs for 40% Off or 1 Pair for 30% Off till 13 Dec",
+      "store": "Crocs",
+      "categories": [
+        "online"
+      ],
+      "icon": "🛒",
+      "badges": [
+        {
+          "type": "free",
+          "label": "FREE"
+        },
+        {
+          "type": "discount",
+          "label": "40% OFF"
+        }
+      ],
+      "access": {
+        "type": "easy",
+        "label": "See source for how to redeem"
+      },
+      "desc": "Extra 30% off Outlet items, sandals at 2 for S$75 and 3 free Jibbitz™",
+      "expiry": "Ends 13 Dec",
+      "heat": 130,
+      "url": "https://singpromos.com/footwear/crocs-spore-12-12-sale-buy-2-pairs-for-40-off-or-1-pair-for-30-off-till-13-dec-310851/",
+      "source": {
+        "name": "SINGPromos",
+        "url": "https://singpromos.com/footwear/crocs-spore-12-12-sale-buy-2-pairs-for-40-off-or-1-pair-for-30-off-till-13-dec-310851/"
+      },
+      "expires_at": "2026-12-13",
+      "upcoming": false,
+      "starts_at": "",
+      "first_seen": "2026-12-08",
+      "image": "images/deals/crocs-s-pore-12-12-sale-buy-2-pairs-for-40-off-or-1-pair-for.jpg"
+    },
+    {
+      "id": "nike-singapore-end-of-season-sale-adds-further-markdowns-wit",
+      "title": "Nike Singapore End of Season Sale Adds Further Markdowns with Extra 30% OFF Till April 26 - Great Deals Singapore",
+      "store": "Nike",
+      "categories": [
+        "fashion"
+      ],
+      "icon": "👗",
+      "badges": [
+        {
+          "type": "new",
+          "label": "NIKE"
+        },
+        {
+          "type": "discount",
+          "label": "30% OFF"
+        }
+      ],
+      "access": {
+        "type": "easy",
+        "label": "See source for how to redeem"
+      },
+      "desc": "Nike Singapore End of Season Sale Adds Further Markdowns with Extra 30% OFF Till April 26 Great Deals Singapore",
+      "expiry": "Check link for dates",
+      "heat": 90,
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbWY1UDZQaUdLdkhIZkJLZ2pKa2N0VHdMOEVGa0ZJRlZqWUwzZFFNLWhIcDB3LUNvcmdMcEQ3RDlYbjQ4SXdKSFRueGRUbzJlVGlydkE3bkd4RG5FX04zbnp6bUJPMWRSM2g0bnREZjRsX0hhY0lIZVVkSlVYXzBqdHUxblVKZ1JvMGNNa2RJdm5ScGZL?oc=5",
+      "source": {
+        "name": "Great Deals Singapore",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbWY1UDZQaUdLdkhIZkJLZ2pKa2N0VHdMOEVGa0ZJRlZqWUwzZFFNLWhIcDB3LUNvcmdMcEQ3RDlYbjQ4SXdKSFRueGRUbzJlVGlydkE3bkd4RG5FX04zbnp6bUJPMWRSM2g0bnREZjRsX0hhY0lIZVVkSlVYXzBqdHUxblVKZ1JvMGNNa2RJdm5ScGZL?oc=5"
+      },
+      "brand": "Nike",
+      "expires_at": "",
+      "upcoming": false,
+      "starts_at": "",
+      "first_seen": "2026-12-08"
+    },
     {
       "id": "burger-king-s-pore-5-cheesy-gouda-ham-croissan-wich-till-8-d",
       "title": "Burger King S’pore $5 Cheesy Gouda Ham Croissan’wich® till 8 Dec 2026",
@@ -182,7 +290,7 @@
       },
       "desc": "Kick off the festive countdown with a hearty breakfast treat",
       "expiry": "Ends 8 Dec",
-      "heat": 130,
+      "heat": 125,
       "url": "https://singpromos.com/dining-restaurants-food/burger-king-spore-5-cheesy-gouda-ham-croissanwich-till-8-dec-2026-310811/",
       "source": {
         "name": "SINGPromos",
@@ -193,40 +301,7 @@
       "upcoming": false,
       "starts_at": "",
       "first_seen": "2026-12-07",
-      "image": "images/deals/burger-king-s-pore-5-cheesy-gouda-ham-croissan-wich-till-8-d.jpg",
-      "spotlight": true
-    },
-    {
-      "id": "cathay-pacific-s-pore-s-60-off-flights-promo-code-valid-till",
-      "title": "Cathay Pacific S’pore S$60 Off Flights Promo Code valid till 20 Dec 2026",
-      "store": "Cathay Pacific",
-      "categories": [
-        "travel"
-      ],
-      "icon": "✈️",
-      "badges": [
-        {
-          "type": "code",
-          "label": "PROMO CODE"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "Online — see source link to claim"
-      },
-      "desc": "Hong Kong return flights at S$376.60 all-in in a sample booking, with travel till July 2027",
-      "expiry": "Ends 20 Dec",
-      "heat": 115,
-      "url": "https://singpromos.com/airlines-flights/cathay-pacific-spore-s60-off-flights-promo-code-valid-till-20-dec-2026-310838/",
-      "source": {
-        "name": "SINGPromos",
-        "url": "https://singpromos.com/airlines-flights/cathay-pacific-spore-s60-off-flights-promo-code-valid-till-20-dec-2026-310838/"
-      },
-      "expires_at": "2026-12-20",
-      "upcoming": false,
-      "starts_at": "",
-      "first_seen": "2026-12-07",
-      "image": "images/deals/cathay-pacific-s-pore-s-60-off-flights-promo-code-valid-till.jpg"
+      "image": "images/deals/burger-king-s-pore-5-cheesy-gouda-ham-croissan-wich-till-8-d.jpg"
     },
     {
       "id": "coffee-bean-s-pore-1-for-1-tiramisu-ice-blended-app-deal-and",
@@ -248,7 +323,7 @@
       },
       "desc": "App members get the bigger savings, with a $10 deal for non-app users too",
       "expiry": "Ongoing",
-      "heat": 115,
+      "heat": 110,
       "url": "https://singpromos.com/dining-restaurants-food/coffee-bean-spore-1-for-1-tiramisu-ice-blended-until-9-dec-310822/",
       "source": {
         "name": "SINGPromos",
@@ -259,6 +334,38 @@
       "starts_at": "2026-12-07",
       "first_seen": "2026-12-07",
       "image": "images/deals/coffee-bean-s-pore-1-for-1-tiramisu-ice-blended-app-deal-and.jpg"
+    },
+    {
+      "id": "cathay-pacific-s-pore-s-60-off-flights-promo-code-valid-till",
+      "title": "Cathay Pacific S’pore S$60 Off Flights Promo Code valid till 20 Dec 2026",
+      "store": "Cathay Pacific",
+      "categories": [
+        "travel"
+      ],
+      "icon": "✈️",
+      "badges": [
+        {
+          "type": "code",
+          "label": "PROMO CODE"
+        }
+      ],
+      "access": {
+        "type": "easy",
+        "label": "Online — see source link to claim"
+      },
+      "desc": "Hong Kong return flights at S$376.60 all-in in a sample booking, with travel till July 2027",
+      "expiry": "Ends 20 Dec",
+      "heat": 105,
+      "url": "https://singpromos.com/airlines-flights/cathay-pacific-spore-s60-off-flights-promo-code-valid-till-20-dec-2026-310838/",
+      "source": {
+        "name": "SINGPromos",
+        "url": "https://singpromos.com/airlines-flights/cathay-pacific-spore-s60-off-flights-promo-code-valid-till-20-dec-2026-310838/"
+      },
+      "expires_at": "2026-12-20",
+      "upcoming": false,
+      "starts_at": "",
+      "first_seen": "2026-12-07",
+      "image": "images/deals/cathay-pacific-s-pore-s-60-off-flights-promo-code-valid-till.jpg"
     },
     {
       "id": "sushi-plus-brings-back-all-you-can-eat-sushi-from-30-nett-pe",
@@ -280,7 +387,7 @@
       },
       "desc": "Feast on over 100 varieties of sushi, mains and sides with complimentary treats",
       "expiry": "Check link for dates",
-      "heat": 110,
+      "heat": 100,
       "url": "https://singpromos.com/dining-restaurants-food/sushi-plus-brings-back-all-you-can-eat-sushi-from-30-nett-per-person-this-dec-2026-310833/",
       "source": {
         "name": "SINGPromos",
@@ -329,42 +436,6 @@
       "first_seen": "2026-12-06"
     },
     {
-      "id": "starbucks-singapore-celebrates-30th-anniversary-with-free-cl",
-      "title": "Starbucks Singapore Celebrates 30th Anniversary with FREE Clicker Keychain with $25 Spend - MoneyDigest",
-      "store": "Starbucks",
-      "categories": [
-        "food"
-      ],
-      "icon": "🍜",
-      "badges": [
-        {
-          "type": "new",
-          "label": "STARBUCKS"
-        },
-        {
-          "type": "free",
-          "label": "FREE"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "See source for how to redeem"
-      },
-      "desc": "Starbucks Singapore Celebrates 30th Anniversary with FREE Clicker Keychain with $25 Spend MoneyDigest",
-      "expiry": "Check link for dates",
-      "heat": 90,
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOWVreHMzZVB5MjVNQkVCMmJmNENaQzhEOUZpTEtWYi1UczZMeHpiN19HWExYWWluSVZRWDhMV05HQ0VWUG9NMmxhMUlCY3FxMUJ0TEF2aHhkTWUwLVk2QkZlT0VXY04xT2t2YWx3dUE2aTFKX2NIX2JHMHJZR0lSVUttYXZqdlBhYjlXTFVON0xLbTRtejFKTTVwdTllZWFXSjdON3ozTGM1MnpNMHNVdjRXMGkwdTg?oc=5",
-      "source": {
-        "name": "MoneyDigest",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOWVreHMzZVB5MjVNQkVCMmJmNENaQzhEOUZpTEtWYi1UczZMeHpiN19HWExYWWluSVZRWDhMV05HQ0VWUG9NMmxhMUlCY3FxMUJ0TEF2aHhkTWUwLVk2QkZlT0VXY04xT2t2YWx3dUE2aTFKX2NIX2JHMHJZR0lSVUttYXZqdlBhYjlXTFVON0xLbTRtejFKTTVwdTllZWFXSjdON3ozTGM1MnpNMHNVdjRXMGkwdTg?oc=5"
-      },
-      "brand": "Starbucks",
-      "expires_at": "",
-      "upcoming": false,
-      "starts_at": "",
-      "first_seen": "2026-12-06"
-    },
-    {
       "id": "starbucks-s-pore-bringing-back-any-2-tall-drinks-for-9-90-fr",
       "title": "Starbucks S’pore Bringing Back Any 2 Tall Drinks for $9.90 from 8-10 Dec 2026",
       "store": "Starbucks",
@@ -384,7 +455,7 @@
       },
       "desc": "Redeem up to three vouchers and enjoy festive sips from 2pm to 8pm daily",
       "expiry": "Ends 10 Dec",
-      "heat": 125,
+      "heat": 120,
       "url": "https://singpromos.com/dining-restaurants-food/starbucks-spore-bringing-back-any-2-tall-drinks-for-9-90-from-8-10-dec-2026-310802/",
       "source": {
         "name": "SINGPromos",
@@ -392,47 +463,10 @@
       },
       "brand": "Starbucks",
       "expires_at": "2026-12-10",
-      "upcoming": true,
+      "upcoming": false,
       "starts_at": "2026-12-08",
       "first_seen": "2026-12-05",
       "image": "images/deals/starbucks-s-pore-bringing-back-any-2-tall-drinks-for-9-90-fr.jpg"
-    },
-    {
-      "id": "charles-keith-s-pore-end-of-season-sale-up-to-50-off-ends-3-",
-      "title": "Charles & Keith S’pore End-of-Season Sale Up to 50% Off Ends 3 Jan 2027",
-      "store": "Charles & Keith",
-      "categories": [
-        "fashion"
-      ],
-      "icon": "👗",
-      "badges": [
-        {
-          "type": "new",
-          "label": "CHARLES & KEITH"
-        },
-        {
-          "type": "discount",
-          "label": "50% OFF"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "See source for how to redeem"
-      },
-      "desc": "Over 800 sale listings, including stylish bags, shoes, wallets and more",
-      "expiry": "Ends 3 Jan",
-      "heat": 125,
-      "url": "https://singpromos.com/fashion-accessories/charles-keith-spore-end-of-season-sale-up-to-50-off-ends-3-jan-2027-310756/",
-      "source": {
-        "name": "SINGPromos",
-        "url": "https://singpromos.com/fashion-accessories/charles-keith-spore-end-of-season-sale-up-to-50-off-ends-3-jan-2027-310756/"
-      },
-      "brand": "Charles & Keith",
-      "expires_at": "2027-01-03",
-      "upcoming": false,
-      "starts_at": "",
-      "first_seen": "2026-12-05",
-      "image": "images/deals/charles-keith-s-pore-end-of-season-sale-up-to-50-off-ends-3-.jpg"
     },
     {
       "id": "subway-s-pore-brings-back-3-all-day-snack-deals-with-two-tas",
@@ -454,7 +488,7 @@
       },
       "desc": "Baked-to-order favourites with a choice of 12 sauces!",
       "expiry": "Ends 31 Dec",
-      "heat": 120,
+      "heat": 115,
       "url": "https://singpromos.com/dining-restaurants-food/subway-spore-brings-back-3-all-day-snack-deals-with-two-tasty-options-till-31-dec-2026-310792/",
       "source": {
         "name": "SINGPromos",
@@ -466,38 +500,6 @@
       "starts_at": "",
       "first_seen": "2026-12-05",
       "image": "images/deals/subway-s-pore-brings-back-3-all-day-snack-deals-with-two-tas.jpg"
-    },
-    {
-      "id": "home-planner-furniture-and-renovation-expo-with-free-admissi",
-      "title": "Home Planner Furniture and Renovation Expo with Free Admission from 5 to 13 Dec at EXPO Hall 6A",
-      "store": "Home Planner Furniture and",
-      "categories": [
-        "home"
-      ],
-      "icon": "🏠",
-      "badges": [
-        {
-          "type": "free",
-          "label": "FREE"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "See source for how to redeem"
-      },
-      "desc": "Explore furniture, renovation solutions and special exhibition offers with free admission",
-      "expiry": "Ends 13 Dec",
-      "heat": 90,
-      "url": "https://singpromos.com/happenings/home-planner-furniture-and-renovation-expo-with-free-admission-from-5-to-13-dec-at-expo-hall-6a-310776/",
-      "source": {
-        "name": "SINGPromos",
-        "url": "https://singpromos.com/happenings/home-planner-furniture-and-renovation-expo-with-free-admission-from-5-to-13-dec-at-expo-hall-6a-310776/"
-      },
-      "expires_at": "2026-12-13",
-      "upcoming": false,
-      "starts_at": "",
-      "first_seen": "2026-12-05",
-      "image": "images/deals/home-planner-furniture-and-renovation-expo-with-free-admissi.jpg"
     },
     {
       "id": "chagee-singapore-launching-new-tea-ramisu-series-from-5-50-t",
@@ -519,7 +521,7 @@
       },
       "desc": "SOOBIN brings a little extra sweetness to CHAGEE this December.",
       "expiry": "Check link for dates",
-      "heat": 90,
+      "heat": 100,
       "url": "https://www.greatdeals.com.sg/2026/12/01/chagee-new-tearamisu-series-txt-soobin-collectibles",
       "source": {
         "name": "Great Deals Singapore",
@@ -531,6 +533,39 @@
       "starts_at": "",
       "first_seen": "2026-12-01",
       "image": "images/deals/chagee-singapore-launching-new-tea-ramisu-series-from-5-50-t.jpg"
+    },
+    {
+      "id": "starbucks-to-launch-bts-themed-strawberry-frappuccino-with-e",
+      "title": "Starbucks To Launch BTS-Themed Strawberry Frappuccino With Exclusive Collectibles From Dec 1",
+      "store": "Starbucks",
+      "categories": [
+        "entertainment"
+      ],
+      "icon": "🎮",
+      "badges": [
+        {
+          "type": "new",
+          "label": "STARBUCKS"
+        }
+      ],
+      "access": {
+        "type": "app",
+        "label": "App or membership may be needed"
+      },
+      "desc": "Even your Frappuccino is getting concert-ready.",
+      "expiry": "Check link for dates",
+      "heat": 90,
+      "url": "https://www.greatdeals.com.sg/2026/11/30/starbucks-bts-strawberry-frappuccino-collectibles-dec-2026",
+      "source": {
+        "name": "Great Deals Singapore",
+        "url": "https://www.greatdeals.com.sg/2026/11/30/starbucks-bts-strawberry-frappuccino-collectibles-dec-2026"
+      },
+      "brand": "Starbucks",
+      "expires_at": "",
+      "upcoming": false,
+      "starts_at": "",
+      "first_seen": "2026-12-01",
+      "image": "images/deals/starbucks-to-launch-bts-themed-strawberry-frappuccino-with-e.jpg"
     },
     {
       "id": "1-for-1-brewerkz-draft-beers-at-the-singapore-zoo-entrance-7",
@@ -567,6 +602,42 @@
       "upcoming": false,
       "starts_at": "",
       "first_seen": "2026-11-30"
+    },
+    {
+      "id": "mcdonald-s-singapore-launching-new-spicy-chicken-tenders-wit",
+      "title": "McDonald’s Singapore Launching New Spicy Chicken Tenders with FREE Sampling on Feb 12 & 13 - Great Deals Singapore",
+      "store": "Cotton On",
+      "categories": [
+        "food"
+      ],
+      "icon": "🍜",
+      "badges": [
+        {
+          "type": "new",
+          "label": "MCDONALD'S"
+        },
+        {
+          "type": "free",
+          "label": "FREE"
+        }
+      ],
+      "access": {
+        "type": "easy",
+        "label": "See source for how to redeem"
+      },
+      "desc": "McDonald’s Singapore Launching New Spicy Chicken Tenders with FREE Sampling on Feb 12 & 13 Great Deals Singapore",
+      "expiry": "Check link for dates",
+      "heat": 90,
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTzN1bXpqWjhWWDJzdng2cnNiRGRvSl9TTkd5Y2xiQVNTTGdDWGZzeGdpcWlBVmp5VXJHdlo3X1JoVDVZVm0zdTM3SFFNcDBObFVnY3ZfYV95TXlQQjk1dkk4Y25CbzM5bWpRTTBaaGQta1F0ejN4QlhWMDhDU2o0VjlCRjQxWUlPQXlpN1VhRUZQcmNXUWU3YmhVNA?oc=5",
+      "source": {
+        "name": "Great Deals Singapore",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTzN1bXpqWjhWWDJzdng2cnNiRGRvSl9TTkd5Y2xiQVNTTGdDWGZzeGdpcWlBVmp5VXJHdlo3X1JoVDVZVm0zdTM3SFFNcDBObFVnY3ZfYV95TXlQQjk1dkk4Y25CbzM5bWpRTTBaaGQta1F0ejN4QlhWMDhDU2o0VjlCRjQxWUlPQXlpN1VhRUZQcmNXUWU3YmhVNA?oc=5"
+      },
+      "brand": "Cotton On",
+      "expires_at": "",
+      "upcoming": false,
+      "starts_at": "",
+      "first_seen": "2026-11-24"
     },
     {
       "id": "rextrix-launches-the-world-s-first-free-ai-native-mini-game-",
@@ -641,78 +712,6 @@
       "first_seen": "2026-11-23"
     },
     {
-      "id": "xiaomi-18-pro-at-singtel-is-the-free-redmi-pad-2-worth-it-da",
-      "title": "Xiaomi 18 Pro at Singtel: Is the Free REDMI Pad 2 Worth It? - DANAMIC",
-      "store": "Xiaomi",
-      "categories": [
-        "electronics"
-      ],
-      "icon": "💻",
-      "badges": [
-        {
-          "type": "new",
-          "label": "XIAOMI"
-        },
-        {
-          "type": "free",
-          "label": "FREE"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "See source for how to redeem"
-      },
-      "desc": "Xiaomi 18 Pro at Singtel: Is the Free REDMI Pad 2 Worth It? DANAMIC",
-      "expiry": "Check link for dates",
-      "heat": 90,
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUTAzSGJKZTd6MXE0UEVHRjZSTE5rV1NNamdlSEdjUXhlY3VsUkUzU2tmTUl6Ti02UE42NWVkNTJ2Rmk4MVFOTWtmbmVYYnByMXcxZ3FQZ2NGUXlOcm5HMWpfdG1zMDN5eU5kRXpibkZGUi10YzN0Q0FpbDhHZ3ZfdllBaXFZejFnaDEzNmNIOW5hTkU?oc=5",
-      "source": {
-        "name": "DANAMIC",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUTAzSGJKZTd6MXE0UEVHRjZSTE5rV1NNamdlSEdjUXhlY3VsUkUzU2tmTUl6Ti02UE42NWVkNTJ2Rmk4MVFOTWtmbmVYYnByMXcxZ3FQZ2NGUXlOcm5HMWpfdG1zMDN5eU5kRXpibkZGUi10YzN0Q0FpbDhHZ3ZfdllBaXFZejFnaDEzNmNIOW5hTkU?oc=5"
-      },
-      "brand": "Xiaomi",
-      "expires_at": "",
-      "upcoming": false,
-      "starts_at": "",
-      "first_seen": "2026-11-23"
-    },
-    {
-      "id": "uniqlo-free-mini-fluffy-fleece-charm-spend-s-120-with-a-dbs-",
-      "title": "UNIQLO Free Mini Fluffy Fleece Charm: Spend S$120 With a DBS/POSB Card at 4 Stores, to 3 Jan 2027 - https://www.missloba",
-      "store": "Uniqlo",
-      "categories": [
-        "finance"
-      ],
-      "icon": "💳",
-      "badges": [
-        {
-          "type": "new",
-          "label": "UNIQLO"
-        },
-        {
-          "type": "free",
-          "label": "FREE"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "See source for how to redeem"
-      },
-      "desc": "UNIQLO Free Mini Fluffy Fleece Charm: Spend S$120 With a DBS/POSB Card at 4 Stores, to 3 Jan 2027 https://www.misslobang.com/",
-      "expiry": "Ends 3 Jan",
-      "heat": 90,
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOclI4X1dGUi1DQUNjb1YzejVKTlRZLUxtUmZKdXFTbWxlWDJjWTVRMkhDVlMtQjNPcnVwVjVKa18yaUJLVUI1cExmSmhaOFo4a0pBX1ZYZ2YtMUszVDZ4MHVnZHN0TXZROVYtSWJNLUUybUVZd1BDMHhnSnFlb3Bmak1JczN2bGRHT2Y0TnRsUTJiWC1GT0JLZnlYRnFNelk?oc=5",
-      "source": {
-        "name": "https://www.misslobang.com/",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOclI4X1dGUi1DQUNjb1YzejVKTlRZLUxtUmZKdXFTbWxlWDJjWTVRMkhDVlMtQjNPcnVwVjVKa18yaUJLVUI1cExmSmhaOFo4a0pBX1ZYZ2YtMUszVDZ4MHVnZHN0TXZROVYtSWJNLUUybUVZd1BDMHhnSnFlb3Bmak1JczN2bGRHT2Y0TnRsUTJiWC1GT0JLZnlYRnFNelk?oc=5"
-      },
-      "brand": "Uniqlo",
-      "expires_at": "2027-01-03",
-      "upcoming": false,
-      "starts_at": "",
-      "first_seen": "2026-11-19"
-    },
-    {
       "id": "uniqlo-singapore-giving-away-free-mini-fleece-jacket-charms-",
       "title": "UNIQLO Singapore Giving Away FREE Mini Fleece Jacket Charms and Travel Bags From Nov 20 - Great Deals Singapore",
       "store": "Uniqlo",
@@ -747,42 +746,6 @@
       "upcoming": false,
       "starts_at": "",
       "first_seen": "2026-11-17"
-    },
-    {
-      "id": "up-to-70-off-selected-items-at-don-don-donki-till-19-jul-set",
-      "title": "Up to 70% off selected items at Don Don Donki till 19 Jul - SETHLUI.com",
-      "store": "Don Don Donki",
-      "categories": [
-        "food"
-      ],
-      "icon": "🍜",
-      "badges": [
-        {
-          "type": "new",
-          "label": "DON DON DONKI"
-        },
-        {
-          "type": "discount",
-          "label": "70% OFF"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "See source for how to redeem"
-      },
-      "desc": "Up to 70% off selected items at Don Don Donki till 19 Jul SETHLUI.com",
-      "expiry": "Ends 19 Jul",
-      "heat": 90,
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWWpDTG1lbHVncC1TRkl6RkpvU2JBY2hmZjlqQ0R0RmFhLUNjOXFZUm16QVd4Vklnc3JJOEdzS1RWRk9TWWt3Y3I3TWhxSEkzbmlaV2xBaVhCSUdFTklyVkt4ZU5oTVZSa3hWWF9zMlVNd3dXclBrMVJpSTBtMmVpU3ZDOHBSaU0?oc=5",
-      "source": {
-        "name": "SETHLUI.com",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWWpDTG1lbHVncC1TRkl6RkpvU2JBY2hmZjlqQ0R0RmFhLUNjOXFZUm16QVd4Vklnc3JJOEdzS1RWRk9TWWt3Y3I3TWhxSEkzbmlaV2xBaVhCSUdFTklyVkt4ZU5oTVZSa3hWWF9zMlVNd3dXclBrMVJpSTBtMmVpU3ZDOHBSaU0?oc=5"
-      },
-      "brand": "Don Don Donki",
-      "expires_at": "2027-07-19",
-      "upcoming": false,
-      "starts_at": "",
-      "first_seen": "2026-11-14"
     },
     {
       "id": "pelago-day-flash-sale-has-1-for-1-singapore-oceanarium-ticke",
@@ -840,7 +803,7 @@
       },
       "desc": "Travel till 31 May 2027, with savings across all cabin classes",
       "expiry": "Ends 14 Dec",
-      "heat": 145,
+      "heat": 135,
       "url": "https://singpromos.com/airlines-flights/singapore-airlines-s50-off-return-flights-with-dbs-posb-cards-from-8-14-dec-2026-310780/",
       "source": {
         "name": "SINGPromos",
@@ -848,11 +811,46 @@
       },
       "brand": "Singapore Airlines",
       "expires_at": "2026-12-14",
-      "upcoming": true,
+      "upcoming": false,
       "starts_at": "2026-12-08",
       "first_seen": "2026-11-10",
-      "image": "images/deals/singapore-airlines-s-50-off-return-flights-with-dbs-posb-car.jpg",
-      "status": "claimed"
+      "image": "images/deals/singapore-airlines-s-50-off-return-flights-with-dbs-posb-car.jpg"
+    },
+    {
+      "id": "cotton-on-reaffirms-singapore-presence-with-free-matcha-trea",
+      "title": "Cotton On Reaffirms Singapore Presence With FREE Matcha Treat at 5 Stores on April 4–5 - Great Deals Singapore",
+      "store": "Cotton On",
+      "categories": [
+        "food"
+      ],
+      "icon": "🍜",
+      "badges": [
+        {
+          "type": "new",
+          "label": "COTTON ON"
+        },
+        {
+          "type": "free",
+          "label": "FREE"
+        }
+      ],
+      "access": {
+        "type": "easy",
+        "label": "See source for how to redeem"
+      },
+      "desc": "Cotton On Reaffirms Singapore Presence With FREE Matcha Treat at 5 Stores on April 4–5 Great Deals Singapore",
+      "expiry": "Check link for dates",
+      "heat": 90,
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcWpFOXlUZ2lGSV9EOW9vekNCQkYwOEU5Z3M5Q24zc2EyLWhxeGY3SzVCYlNUSTVqZXJsOXJBcGhqVHhmdDhoaC0wZ25Mb0NLSUpXd19OZU1mNkpyeTdsWjJRR1g5OHFhMmJnd3RMcExzZ0x6TDIzOFB0WU1EWmFWWlFwZFFPUQ?oc=5",
+      "source": {
+        "name": "Great Deals Singapore",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcWpFOXlUZ2lGSV9EOW9vekNCQkYwOEU5Z3M5Q24zc2EyLWhxeGY3SzVCYlNUSTVqZXJsOXJBcGhqVHhmdDhoaC0wZ25Mb0NLSUpXd19OZU1mNkpyeTdsWjJRR1g5OHFhMmJnd3RMcExzZ0x6TDIzOFB0WU1EWmFWWlFwZFFPUQ?oc=5"
+      },
+      "brand": "Cotton On",
+      "expires_at": "",
+      "upcoming": false,
+      "starts_at": "",
+      "first_seen": "2026-11-09"
     },
     {
       "id": "muji-jewel-changi-airport-has-an-ongoing-clearance-sale-of-u",
@@ -891,6 +889,42 @@
       "first_seen": "2026-11-04"
     },
     {
+      "id": "cotton-on-isn-t-leaving-sg-anytime-soon-you-can-swing-by-thi",
+      "title": "Cotton On Isn’t Leaving SG Anytime Soon & You Can Swing By This Weekend For Free Matcha To Celebrate - TheSmartLocal",
+      "store": "Cotton On",
+      "categories": [
+        "fashion"
+      ],
+      "icon": "👗",
+      "badges": [
+        {
+          "type": "new",
+          "label": "COTTON ON"
+        },
+        {
+          "type": "free",
+          "label": "FREE"
+        }
+      ],
+      "access": {
+        "type": "easy",
+        "label": "See source for how to redeem"
+      },
+      "desc": "Cotton On Isn’t Leaving SG Anytime Soon & You Can Swing By This Weekend For Free Matcha To Celebrate TheSmartLocal",
+      "expiry": "Check link for dates",
+      "heat": 90,
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5YWEsyejk0dlJiTF9jNjJkX3o4RThhXy1zSWlBLXUtc3UyU0ZCMGlBNTRMSEd1QWw4aFZ0YUI2NTRjeXlQbENkZGprZUtOTmJKSFVyOWJuSGxudm9uc1N1ZmxWbndPaTExLTI3WU5IVUzSAXZBVV95cUxOblM4S3NweGJMVnBTNktLSl8tanpYWFlMc3RhNHVBU2k2clBFUmFoNk5hbmZhZC14NmlwNEtJTFdOODdxSl8xSDJ0MVJoMmlKcFMtVTNlY1N5T0ROQ3d4cG5oZ296U0lWNmtBaW96QWdlVGZZc2xB?oc=5",
+      "source": {
+        "name": "TheSmartLocal",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5YWEsyejk0dlJiTF9jNjJkX3o4RThhXy1zSWlBLXUtc3UyU0ZCMGlBNTRMSEd1QWw4aFZ0YUI2NTRjeXlQbENkZGprZUtOTmJKSFVyOWJuSGxudm9uc1N1ZmxWbndPaTExLTI3WU5IVUzSAXZBVV95cUxOblM4S3NweGJMVnBTNktLSl8tanpYWFlMc3RhNHVBU2k2clBFUmFoNk5hbmZhZC14NmlwNEtJTFdOODdxSl8xSDJ0MVJoMmlKcFMtVTNlY1N5T0ROQ3d4cG5oZ296U0lWNmtBaW96QWdlVGZZc2xB?oc=5"
+      },
+      "brand": "Cotton On",
+      "expires_at": "",
+      "upcoming": false,
+      "starts_at": "",
+      "first_seen": "2026-11-04"
+    },
+    {
       "id": "michael-kors-sale",
       "title": "Up to 55% off designer handbags, shoes & watches",
       "store": "Michael Kors · Online & boutiques",
@@ -918,6 +952,38 @@
       },
       "brand": "Michael Kors",
       "heat": 375,
+      "first_seen": "2026-11-03",
+      "starts_at": "",
+      "upcoming": false
+    },
+    {
+      "id": "coach-bags-sale",
+      "title": "Designer leather bags on sale + free shipping",
+      "store": "Coach · Official online store",
+      "categories": [
+        "fashion"
+      ],
+      "icon": "👜",
+      "badges": [
+        {
+          "type": "discount",
+          "label": "SALE + FREE SHIP"
+        }
+      ],
+      "access": {
+        "type": "easy",
+        "label": "Online — free shipping for a limited time"
+      },
+      "desc": "Coach Singapore's official leather bag sale — exclusive deals on handbags and signature styles, with free shipping for a limited time. New customers get 10% off their first order with code HELLO10.",
+      "expiry": "While stocks last",
+      "expires_at": "",
+      "url": "https://singapore.coach.com/sales/bags.html",
+      "source": {
+        "name": "Coach Singapore",
+        "url": "https://singapore.coach.com/sales/bags.html"
+      },
+      "brand": "Coach",
+      "heat": 370,
       "first_seen": "2026-11-03",
       "starts_at": "",
       "upcoming": false
@@ -1252,6 +1318,42 @@
       "first_seen": "2026-10-31"
     },
     {
+      "id": "smeg-appliances-are-going-at-up-to-50-off-at-harvey-norman-s",
+      "title": "SMEG Appliances Are Going At Up To 50% Off At Harvey Norman’s Carpark Sale From 18–20 September - MoneyDigest",
+      "store": "Harvey Norman",
+      "categories": [
+        "home"
+      ],
+      "icon": "🏠",
+      "badges": [
+        {
+          "type": "new",
+          "label": "HARVEY NORMAN"
+        },
+        {
+          "type": "discount",
+          "label": "50% OFF"
+        }
+      ],
+      "access": {
+        "type": "app",
+        "label": "App or membership may be needed"
+      },
+      "desc": "SMEG Appliances Are Going At Up To 50% Off At Harvey Norman’s Carpark Sale From 18–20 September MoneyDigest",
+      "expiry": "Ends 20 Sep",
+      "heat": 90,
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMC1Oa3V6NFJndVdHRkxIQXdKdGRIMWNlQk4tOVBOY1RBOWpyazA2amxyZzk5WGw1bzNRbTc4UmRIQnd2OWJqRG93RDRoRUQ2Z1VTeGM0TUo0ZEkySjZyVUN3RE1GcEdVLVc5ajBsUU1FcUhnOXh6ZkYxR0dKNTZXWVo0VGlBZUl6alF0SEt3V21hek5vNzJlc1hMYXl2T0NHeEozZlY2OXoyMFA0MlJSOWs0aktyV0R6ZDBsa1hR?oc=5",
+      "source": {
+        "name": "MoneyDigest",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMC1Oa3V6NFJndVdHRkxIQXdKdGRIMWNlQk4tOVBOY1RBOWpyazA2amxyZzk5WGw1bzNRbTc4UmRIQnd2OWJqRG93RDRoRUQ2Z1VTeGM0TUo0ZEkySjZyVUN3RE1GcEdVLVc5ajBsUU1FcUhnOXh6ZkYxR0dKNTZXWVo0VGlBZUl6alF0SEt3V21hek5vNzJlc1hMYXl2T0NHeEozZlY2OXoyMFA0MlJSOWs0aktyV0R6ZDBsa1hR?oc=5"
+      },
+      "brand": "Harvey Norman",
+      "expires_at": "2027-09-20",
+      "upcoming": true,
+      "starts_at": "2027-09-18",
+      "first_seen": "2026-09-17"
+    },
+    {
       "id": "decathlon-singapore-hosting-second-hand-bike-festival-with-r",
       "title": "Decathlon Singapore hosting second-hand bike festival with refurbished bikes up to 80% off - CNA Lifestyle",
       "store": "Decathlon",
@@ -1317,8 +1419,7 @@
       "first_seen": "2026-07-05",
       "expires_at": "2027-07-10",
       "upcoming": false,
-      "starts_at": "",
-      "status": "claimed"
+      "starts_at": ""
     },
     {
       "id": "gaincity-jul-voucher",
@@ -1384,8 +1485,7 @@
       "expires_at": "2027-07-31",
       "upcoming": false,
       "starts_at": "",
-      "image": "images/deals/challenger-ms365.jpg",
-      "status": "claimed"
+      "image": "images/deals/challenger-ms365.jpg"
     },
     {
       "id": "courts-get7",
