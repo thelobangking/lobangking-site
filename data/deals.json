@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "categories": [
     {
       "id": "all",
@@ -121,7 +121,6 @@
     "Chagee",
     "Challenger",
     "Charles & Keith",
-    "Coach",
     "Courts",
     "Decathlon",
     "Don Don Donki",
@@ -164,40 +163,6 @@
   ],
   "deals": [
     {
-      "id": "kfc-s-pore-6-50-2pc-chicken-meal-monday-app-deal-on-7-dec-20",
-      "title": "KFC S’pore $6.50 2pc Chicken Meal Monday App Deal on 7 Dec 2026",
-      "store": "KFC",
-      "categories": [
-        "food"
-      ],
-      "icon": "🍜",
-      "badges": [
-        {
-          "type": "new",
-          "label": "KFC"
-        }
-      ],
-      "access": {
-        "type": "app",
-        "label": "App or membership may be needed"
-      },
-      "desc": "Save $3.30 on a complete fried chicken meal with two classic sides and a refreshing drink.",
-      "expiry": "Ends 7 Dec",
-      "heat": 140,
-      "url": "https://singpromos.com/dining-restaurants-food/kfc-spore-6-50-2pc-chicken-meal-monday-app-deal-on-7-dec-2026-310819/",
-      "source": {
-        "name": "SINGPromos",
-        "url": "https://singpromos.com/dining-restaurants-food/kfc-spore-6-50-2pc-chicken-meal-monday-app-deal-on-7-dec-2026-310819/"
-      },
-      "brand": "KFC",
-      "expires_at": "2026-12-07",
-      "upcoming": false,
-      "starts_at": "",
-      "first_seen": "2026-12-07",
-      "image": "images/deals/kfc-s-pore-6-50-2pc-chicken-meal-monday-app-deal-on-7-dec-20.jpg",
-      "spotlight": true
-    },
-    {
       "id": "burger-king-s-pore-5-cheesy-gouda-ham-croissan-wich-till-8-d",
       "title": "Burger King S’pore $5 Cheesy Gouda Ham Croissan’wich® till 8 Dec 2026",
       "store": "Burger King",
@@ -228,7 +193,8 @@
       "upcoming": false,
       "starts_at": "",
       "first_seen": "2026-12-07",
-      "image": "images/deals/burger-king-s-pore-5-cheesy-gouda-ham-croissan-wich-till-8-d.jpg"
+      "image": "images/deals/burger-king-s-pore-5-cheesy-gouda-ham-croissan-wich-till-8-d.jpg",
+      "spotlight": true
     },
     {
       "id": "cathay-pacific-s-pore-s-60-off-flights-promo-code-valid-till",
@@ -1284,42 +1250,6 @@
       "upcoming": false,
       "starts_at": "",
       "first_seen": "2026-10-31"
-    },
-    {
-      "id": "gain-city-s-go-green-campaign-offers-up-to-1k-off-on-applian",
-      "title": "Gain City’s Go Green campaign offers up to $1k off on appliances with trade-ins, free weekend repairs - The Straits Time",
-      "store": "Gain City",
-      "categories": [
-        "home"
-      ],
-      "icon": "🏠",
-      "badges": [
-        {
-          "type": "new",
-          "label": "GAIN CITY"
-        },
-        {
-          "type": "free",
-          "label": "FREE"
-        }
-      ],
-      "access": {
-        "type": "app",
-        "label": "App or membership may be needed"
-      },
-      "desc": "Gain City’s Go Green campaign offers up to $1k off on appliances with trade-ins, free weekend repairs The Straits Times",
-      "expiry": "Check link for dates",
-      "heat": 90,
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNeWJUYlNxeWI3SmRabHZ4Nk54R21GTER6LW8zZU80SlZfcXd1V2d1SXFJWVpmV200QThibTZxUThqRVRpRklWVDdlczBUNUdLQktWQlRsSVZRbEstSkJQNDF3aWM4ZEVhLUFLMExJOS0yUjhTZmdGUjVMdC1CTjdtMEE3Zkp3LS1oTVdIR0QxbU8tQmNGS2lPRXhPNEY4V3RzdFVzNUtIWVg4ZnBsejdjU2dONGhpLURXekFiTFRjckg3amhpQTFOdXV1TXU?oc=5",
-      "source": {
-        "name": "The Straits Times",
-        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNeWJUYlNxeWI3SmRabHZ4Nk54R21GTER6LW8zZU80SlZfcXd1V2d1SXFJWVpmV200QThibTZxUThqRVRpRklWVDdlczBUNUdLQktWQlRsSVZRbEstSkJQNDF3aWM4ZEVhLUFLMExJOS0yUjhTZmdGUjVMdC1CTjdtMEE3Zkp3LS1oTVdIR0QxbU8tQmNGS2lPRXhPNEY4V3RzdFVzNUtIWVg4ZnBsejdjU2dONGhpLURXekFiTFRjckg3amhpQTFOdXV1TXU?oc=5"
-      },
-      "brand": "Gain City",
-      "expires_at": "",
-      "upcoming": false,
-      "starts_at": "",
-      "first_seen": "2026-10-23"
     },
     {
       "id": "decathlon-singapore-hosting-second-hand-bike-festival-with-r",
