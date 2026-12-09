@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "categories": [
     {
       "id": "all",
@@ -117,7 +117,6 @@
     "BEST Denki",
     "Best Denki",
     "BreadTalk",
-    "Burger King",
     "Chagee",
     "Challenger",
     "Cotton On",
@@ -145,7 +144,6 @@
     "REFASH",
     "SUKIYA",
     "SUSHIRO",
-    "Scoot",
     "Shihlin",
     "Singapore Airlines",
     "Singapore Zoo",
@@ -163,40 +161,6 @@
     "Zenyum"
   ],
   "deals": [
-    {
-      "id": "scoot-s-pore-one-day-sale-has-fares-from-s-81-on-8-dec-26-tr",
-      "title": "Scoot S’pore One-Day Sale Has Fares from S$81 on 8 Dec 26, Travel up to March 2027",
-      "store": "Scoot",
-      "categories": [
-        "travel"
-      ],
-      "icon": "✈️",
-      "badges": [
-        {
-          "type": "new",
-          "label": "SCOOT"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "See source for how to redeem"
-      },
-      "desc": "Explore 53 destinations across Asia, Australia and Europe, with ScootPlus fares from S$180.",
-      "expiry": "Ends 8 Dec",
-      "heat": 155,
-      "url": "https://singpromos.com/airlines-flights/scoot-spore-one-day-sale-has-fares-from-s81-on-8-dec-26-travel-up-to-march-2027-310858/",
-      "source": {
-        "name": "SINGPromos",
-        "url": "https://singpromos.com/airlines-flights/scoot-spore-one-day-sale-has-fares-from-s81-on-8-dec-26-travel-up-to-march-2027-310858/"
-      },
-      "brand": "Scoot",
-      "expires_at": "2026-12-08",
-      "upcoming": false,
-      "starts_at": "",
-      "first_seen": "2026-12-08",
-      "image": "images/deals/scoot-s-pore-one-day-sale-has-fares-from-s-81-on-8-dec-26-tr.jpg",
-      "spotlight": true
-    },
     {
       "id": "crocs-s-pore-12-12-sale-buy-2-pairs-for-40-off-or-1-pair-for",
       "title": "Crocs S’pore 12.12 Sale Buy 2+ Pairs for 40% Off or 1 Pair for 30% Off till 13 Dec",
@@ -231,7 +195,8 @@
       "upcoming": false,
       "starts_at": "",
       "first_seen": "2026-12-08",
-      "image": "images/deals/crocs-s-pore-12-12-sale-buy-2-pairs-for-40-off-or-1-pair-for.jpg"
+      "image": "images/deals/crocs-s-pore-12-12-sale-buy-2-pairs-for-40-off-or-1-pair-for.jpg",
+      "spotlight": true
     },
     {
       "id": "nike-singapore-end-of-season-sale-adds-further-markdowns-wit",
@@ -268,39 +233,6 @@
       "upcoming": false,
       "starts_at": "",
       "first_seen": "2026-12-08"
-    },
-    {
-      "id": "burger-king-s-pore-5-cheesy-gouda-ham-croissan-wich-till-8-d",
-      "title": "Burger King S’pore $5 Cheesy Gouda Ham Croissan’wich® till 8 Dec 2026",
-      "store": "Burger King",
-      "categories": [
-        "food"
-      ],
-      "icon": "🍜",
-      "badges": [
-        {
-          "type": "new",
-          "label": "BURGER KING"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "See source for how to redeem"
-      },
-      "desc": "Kick off the festive countdown with a hearty breakfast treat",
-      "expiry": "Ends 8 Dec",
-      "heat": 125,
-      "url": "https://singpromos.com/dining-restaurants-food/burger-king-spore-5-cheesy-gouda-ham-croissanwich-till-8-dec-2026-310811/",
-      "source": {
-        "name": "SINGPromos",
-        "url": "https://singpromos.com/dining-restaurants-food/burger-king-spore-5-cheesy-gouda-ham-croissanwich-till-8-dec-2026-310811/"
-      },
-      "brand": "Burger King",
-      "expires_at": "2026-12-08",
-      "upcoming": false,
-      "starts_at": "",
-      "first_seen": "2026-12-07",
-      "image": "images/deals/burger-king-s-pore-5-cheesy-gouda-ham-croissan-wich-till-8-d.jpg"
     },
     {
       "id": "coffee-bean-s-pore-1-for-1-tiramisu-ice-blended-app-deal-and",
