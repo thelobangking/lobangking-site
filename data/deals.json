@@ -118,6 +118,7 @@
     "Best Denki",
     "BreadTalk",
     "Challenger",
+    "Coach",
     "Cold Storage",
     "Cotton On",
     "Courts",
@@ -142,13 +143,15 @@
     "Popeyes",
     "Punggol GRC",
     "REFASH",
-    "Razer",
     "SUKIYA",
     "SUSHIRO",
+    "Samsung",
+    "Sephora",
     "Shihlin",
     "Singapore Airlines",
     "Singapore Zoo",
     "Sothys",
+    "Starbucks",
     "Swensen's",
     "TANGS",
     "Takagi Ramen",
@@ -161,6 +164,176 @@
     "Zenyum"
   ],
   "deals": [
+    {
+      "id": "starbucks-s-pore-launches-adorable-s-35-90-mini-store-set-fo",
+      "title": "Starbucks S’pore launches adorable S$35.90 Mini Store Set for 30th anniversary from 14 Dec 2026",
+      "store": "Starbucks",
+      "categories": [
+        "food"
+      ],
+      "icon": "🍜",
+      "badges": [
+        {
+          "type": "new",
+          "label": "STARBUCKS"
+        }
+      ],
+      "access": {
+        "type": "easy",
+        "label": "See source for how to redeem"
+      },
+      "desc": "Build a 74-piece miniature coffeehouse with a Bearista, tiny coffee cups and a display case",
+      "expiry": "Ongoing",
+      "heat": 155,
+      "url": "https://singpromos.com/household/starbucks-spore-launches-adorable-s35-90-mini-store-set-for-30th-anniversary-from-14-dec-2026-311019/",
+      "source": {
+        "name": "SINGPromos",
+        "url": "https://singpromos.com/household/starbucks-spore-launches-adorable-s35-90-mini-store-set-for-30th-anniversary-from-14-dec-2026-311019/"
+      },
+      "brand": "Starbucks",
+      "expires_at": "",
+      "upcoming": true,
+      "starts_at": "2026-12-14",
+      "first_seen": "2026-12-12",
+      "spotlight": true,
+      "image": "images/deals/starbucks-s-pore-launches-adorable-s-35-90-mini-store-set-fo.jpg"
+    },
+    {
+      "id": "gog-com-winter-sale-drm-free-game-deals-end-3-jan-2027",
+      "title": "GOG.com Winter Sale DRM-Free Game Deals End 3 Jan 2027",
+      "store": "GOG.com Winter Sale DRM-Free",
+      "categories": [
+        "entertainment"
+      ],
+      "icon": "🎮",
+      "badges": [
+        {
+          "type": "free",
+          "label": "FREE"
+        }
+      ],
+      "access": {
+        "type": "easy",
+        "label": "See source for how to redeem"
+      },
+      "desc": "Over 9,000 discounts, including savings of up to 80% on selected Square Enix favourites",
+      "expiry": "Ends 3 Jan",
+      "heat": 125,
+      "url": "https://singpromos.com/video-games/gog-com-winter-sale-drm-free-game-deals-end-3-jan-2027-311011/",
+      "source": {
+        "name": "SINGPromos",
+        "url": "https://singpromos.com/video-games/gog-com-winter-sale-drm-free-game-deals-end-3-jan-2027-311011/"
+      },
+      "expires_at": "2027-01-03",
+      "upcoming": false,
+      "starts_at": "",
+      "first_seen": "2026-12-12",
+      "image": "images/deals/gog-com-winter-sale-drm-free-game-deals-end-3-jan-2027.jpg"
+    },
+    {
+      "id": "saizeriya-s-pore-launches-two-new-s-9-lunch-sets-and-seasona",
+      "title": "Saizeriya S’pore launches two new S$9 lunch sets and seasonal dishes from S$7.90 on 14 Dec 2026",
+      "store": "Saizeriya",
+      "categories": [
+        "food"
+      ],
+      "icon": "🍜",
+      "badges": [
+        {
+          "type": "new",
+          "label": "NEW"
+        }
+      ],
+      "access": {
+        "type": "easy",
+        "label": "See source for how to redeem"
+      },
+      "desc": "Pumpkin pizza, creamy gnocchi and tender porchetta available for a limited time",
+      "expiry": "Ends 14 Dec",
+      "heat": 110,
+      "url": "https://singpromos.com/dining-restaurants-food/saizeriya-spore-launches-two-new-s9-lunch-sets-and-seasonal-dishes-from-s7-90-on-14-dec-2026-311017/",
+      "source": {
+        "name": "SINGPromos",
+        "url": "https://singpromos.com/dining-restaurants-food/saizeriya-spore-launches-two-new-s9-lunch-sets-and-seasonal-dishes-from-s7-90-on-14-dec-2026-311017/"
+      },
+      "expires_at": "2026-12-14",
+      "upcoming": false,
+      "starts_at": "",
+      "first_seen": "2026-12-12",
+      "image": "images/deals/saizeriya-s-pore-launches-two-new-s-9-lunch-sets-and-seasona.jpg"
+    },
+    {
+      "id": "sephora-mega-brand-sale-20-off-nars-est-e-lauder-drunk-eleph",
+      "title": "Sephora Mega Brand Sale: 20% Off NARS, Estée Lauder, Drunk Elephant and More for Beauty Pass Members, 9 to 13 Dec 2026 -",
+      "store": "Sephora",
+      "categories": [
+        "fashion"
+      ],
+      "icon": "👗",
+      "badges": [
+        {
+          "type": "new",
+          "label": "SEPHORA"
+        },
+        {
+          "type": "discount",
+          "label": "20% OFF"
+        }
+      ],
+      "access": {
+        "type": "app",
+        "label": "App or membership may be needed"
+      },
+      "desc": "Sephora Mega Brand Sale: 20% Off NARS, Estée Lauder, Drunk Elephant and More for Beauty Pass Members, 9 to 13 Dec 2026 https://www.misslobang.com/",
+      "expiry": "Ends 13 Dec",
+      "heat": 90,
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbUdna0kyMkI4QzBxcXlzMDNOV2RWNEFDRVBBejJodFAxN2Z5V2JoM0dpSFlZdnVDanAyTFdCWFpRbVJRSnhheWdTM3RUQnZnYkViOUY2RFVJckVidXlrbHExQjNsNlNwN3RlUTg0S3FFcDZWQ0VfZHRGVVVXQ2RtVjRfTEdLUVAwdHJZOGw2ZEMxRkEyeXc?oc=5",
+      "source": {
+        "name": "https://www.misslobang.com/",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbUdna0kyMkI4QzBxcXlzMDNOV2RWNEFDRVBBejJodFAxN2Z5V2JoM0dpSFlZdnVDanAyTFdCWFpRbVJRSnhheWdTM3RUQnZnYkViOUY2RFVJckVidXlrbHExQjNsNlNwN3RlUTg0S3FFcDZWQ0VfZHRGVVVXQ2RtVjRfTEdLUVAwdHJZOGw2ZEMxRkEyeXc?oc=5"
+      },
+      "brand": "Sephora",
+      "expires_at": "2026-12-13",
+      "upcoming": false,
+      "starts_at": "",
+      "first_seen": "2026-12-12"
+    },
+    {
+      "id": "samsung-tv-plus-upgrades-to-offer-over-100-free-tv-channels-",
+      "title": "Samsung TV Plus upgrades to offer over 100 free TV channels and popular shows - HardwareZone",
+      "store": "Samsung",
+      "categories": [
+        "electronics"
+      ],
+      "icon": "💻",
+      "badges": [
+        {
+          "type": "new",
+          "label": "SAMSUNG"
+        },
+        {
+          "type": "free",
+          "label": "FREE"
+        }
+      ],
+      "access": {
+        "type": "easy",
+        "label": "See source for how to redeem"
+      },
+      "desc": "Samsung TV Plus upgrades to offer over 100 free TV channels and popular shows HardwareZone",
+      "expiry": "Check link for dates",
+      "heat": 90,
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcUJ0RURHdU82NUhEbldvSEQyZzlCQ1RuWEVGOGhhZGtUZlROVjNrRXcxa0JvdnBNNFVoQ3FMNzJsVHFSS0FPLVl0OWcycHphT1J4MjdUWUl3Vjh6YmtwQ3JIcXdyREhYb3RtVE5MamRvdkFZbUgxeWJNeFU0ZUcxMHRjT096eXh1N1pKRlo5YkFJMEZ5bFp0S3paQmZfeFdESXUwS0RGYjBKQmN2MUt6a2lJeUpWZ3IwZHc?oc=5",
+      "source": {
+        "name": "HardwareZone",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcUJ0RURHdU82NUhEbldvSEQyZzlCQ1RuWEVGOGhhZGtUZlROVjNrRXcxa0JvdnBNNFVoQ3FMNzJsVHFSS0FPLVl0OWcycHphT1J4MjdUWUl3Vjh6YmtwQ3JIcXdyREhYb3RtVE5MamRvdkFZbUgxeWJNeFU0ZUcxMHRjT096eXh1N1pKRlo5YkFJMEZ5bFp0S3paQmZfeFdESXUwS0RGYjBKQmN2MUt6a2lJeUpWZ3IwZHc?oc=5"
+      },
+      "brand": "Samsung",
+      "expires_at": "",
+      "upcoming": false,
+      "starts_at": "",
+      "first_seen": "2026-12-12"
+    },
     {
       "id": "fairprice-3-day-specials-till-13-dec-feature-11-95-ferrero-r",
       "title": "FairPrice 3-Day Specials Till 13 Dec Feature $11.95 Ferrero Rocher, 1-for-1 Chicken Essence & More",
@@ -185,7 +358,7 @@
       },
       "desc": "Blueberries 3 for $5.95, butter cookies at $10.95 and extra Vinda savings",
       "expiry": "Ends 13 Dec",
-      "heat": 165,
+      "heat": 150,
       "url": "https://singpromos.com/dining-restaurants-food/fairprice-3-day-specials-till-13-dec-feature-11-95-ferrero-rocher-1-for-1-chicken-essence-more-310970/",
       "source": {
         "name": "SINGPromos",
@@ -196,8 +369,7 @@
       "upcoming": false,
       "starts_at": "",
       "first_seen": "2026-12-11",
-      "image": "images/deals/fairprice-3-day-specials-till-13-dec-feature-11-95-ferrero-r.jpg",
-      "spotlight": true
+      "image": "images/deals/fairprice-3-day-specials-till-13-dec-feature-11-95-ferrero-r.jpg"
     },
     {
       "id": "singapore-airlines-offers-economy-sale-fares-from-s-188-book",
@@ -219,7 +391,7 @@
       },
       "desc": "36 destinations to explore, with outbound travel from January to May 2027",
       "expiry": "Ends 24 Dec",
-      "heat": 140,
+      "heat": 125,
       "url": "https://singpromos.com/airlines-flights/singapore-airlines-offers-economy-sale-fares-from-s188-book-by-24-dec-2026-travel-jan-may-2027-310955/",
       "source": {
         "name": "SINGPromos",
@@ -252,7 +424,7 @@
       },
       "desc": "Extra 5% off for SAFRA members, plus bargains on fragrances, toiletries and household essentials",
       "expiry": "Ends 13 Dec",
-      "heat": 135,
+      "heat": 120,
       "url": "https://singpromos.com/warehouse-sales/wipro-spore-warehouse-sale-at-safra-toa-payoh-until-13-dec-2026-310998/",
       "source": {
         "name": "SINGPromos",
@@ -284,7 +456,7 @@
       },
       "desc": "Extra savings on selected sale items",
       "expiry": "Ends 13 Dec",
-      "heat": 115,
+      "heat": 100,
       "url": "https://singpromos.com/fashion-accessories/crocodile-spore-12-12-sale-30-off-1-pc-or-40-off-2-or-more-till-13-dec-2026-310947/",
       "source": {
         "name": "SINGPromos",
@@ -316,7 +488,7 @@
       },
       "desc": "Plan includes 600GB of 5G data, unlimited talktime and access to a wide range of premium AI tools",
       "expiry": "Check link for dates",
-      "heat": 110,
+      "heat": 95,
       "url": "https://singpromos.com/telecoms/cheapest-5g-premium-ai-plan-in-singapore-circles-life-data-plan-just-4-month-forever-310978/",
       "source": {
         "name": "SINGPromos",
@@ -356,7 +528,7 @@
       },
       "desc": "Save $16.80 on a crispy feast perfect for sharing with family and friends",
       "expiry": "Ends 13 Dec",
-      "heat": 135,
+      "heat": 120,
       "url": "https://singpromos.com/dining-restaurants-food/jollibee-spore-12-pcs-of-chickenjoy-and-4-free-medium-drinks-for-just-36-from-11-13-dec-310912/",
       "source": {
         "name": "SINGPromos",
@@ -389,7 +561,7 @@
       },
       "desc": "Save over 45% on assorted ice cream flavours and enjoy more festive grocery bargains",
       "expiry": "Ends 16 Dec",
-      "heat": 120,
+      "heat": 105,
       "url": "https://singpromos.com/dining-restaurants-food/cold-storage-cs-fresh-selling-ben-jerrys-at-3-for-25-till-16-dec-2026-310922/",
       "source": {
         "name": "SINGPromos",
@@ -400,8 +572,7 @@
       "upcoming": false,
       "starts_at": "",
       "first_seen": "2026-12-10",
-      "image": "images/deals/cold-storage-cs-fresh-selling-ben-jerry-s-at-3-for-25-till-1.jpg",
-      "status": "claimed"
+      "image": "images/deals/cold-storage-cs-fresh-selling-ben-jerry-s-at-3-for-25-till-1.jpg"
     },
     {
       "id": "nike-singapore-end-of-season-sale-adds-further-markdowns-wit",
@@ -535,7 +706,7 @@
       },
       "desc": "72 hours of instant savings with no specific bank card required",
       "expiry": "Ends 14 Dec",
-      "heat": 110,
+      "heat": 95,
       "url": "https://singpromos.com/motor-vehicles/shell-spore-offers-23-off-fuel-with-all-bank-cards-for-go-members-from-11-14-dec-2026-310939/",
       "source": {
         "name": "SINGPromos",
@@ -657,7 +828,7 @@
     },
     {
       "id": "uniqlo-singapore-giving-away-free-mini-fleece-jacket-charms-",
-      "title": "UNIQLO Singapore Giving Away FREE Mini Fleece Jacket Charms and Travel Bags From Nov 20 - Great Deals Singapore",
+      "title": "UNIQLO Singapore Giving Away FREE Mini Fleece Jacket Charms and Travel Bags From Nov 20 - Greatdeals",
       "store": "Uniqlo",
       "categories": [
         "fashion"
@@ -677,12 +848,12 @@
         "type": "easy",
         "label": "See source for how to redeem"
       },
-      "desc": "UNIQLO Singapore Giving Away FREE Mini Fleece Jacket Charms and Travel Bags From Nov 20 Great Deals Singapore",
+      "desc": "UNIQLO Singapore Giving Away FREE Mini Fleece Jacket Charms and Travel Bags From Nov 20 Greatdeals",
       "expiry": "Check link for dates",
       "heat": 90,
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTWsxd3ctQ04xREFFaUpUY0xxUWJ3YVBiNlZxRVBXUkhfSVJyOVlRczJPMHJ1OTh3eDVjNktjTm90cC1RRkc1Z3ZmOFpRelBENlpSZVhWTENZaFZmS1YtVXRrb1p0bDVwd3JxT1VnZ1V2QmtUY196T3plZWVINFAteUFTUFgtU2xQYVlBcUljaHFUSzBCR0NmYWpOdjRndGdNQ1FSZUw2NA?oc=5",
       "source": {
-        "name": "Great Deals Singapore",
+        "name": "Greatdeals",
         "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTWsxd3ctQ04xREFFaUpUY0xxUWJ3YVBiNlZxRVBXUkhfSVJyOVlRczJPMHJ1OTh3eDVjNktjTm90cC1RRkc1Z3ZmOFpRelBENlpSZVhWTENZaFZmS1YtVXRrb1p0bDVwd3JxT1VnZ1V2QmtUY196T3plZWVINFAteUFTUFgtU2xQYVlBcUljaHFUSzBCR0NmYWpOdjRndGdNQ1FSZUw2NA?oc=5"
       },
       "brand": "Uniqlo",
@@ -690,42 +861,6 @@
       "upcoming": false,
       "starts_at": "",
       "first_seen": "2026-11-17"
-    },
-    {
-      "id": "razer-gaming-headphones-now-31-off-hardwarezone",
-      "title": "Razer Gaming Headphones Now 31% Off - HardwareZone",
-      "store": "Razer",
-      "categories": [
-        "entertainment"
-      ],
-      "icon": "🎮",
-      "badges": [
-        {
-          "type": "new",
-          "label": "RAZER"
-        },
-        {
-          "type": "discount",
-          "label": "31% OFF"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "See source for how to redeem"
-      },
-      "desc": "Razer Gaming Headphones Now 31% Off HardwareZone",
-      "expiry": "Check link for dates",
-      "heat": 90,
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBWYUt4SVcxX0VXX1BPR2NFaGFVTV81ODZ3VE83VWdPSE5yM1hVaW83ZDRtcnJJemFLWVUxOXRJaXI3WlE1UEsxcDUxdWNaMFQ1cVJSRVFheFFOVmJTY1dpM081MWhDZmNidVNEUHZVcVRCVHZKbWZaN2Jn?oc=5",
-      "source": {
-        "name": "HardwareZone",
-        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBWYUt4SVcxX0VXX1BPR2NFaGFVTV81ODZ3VE83VWdPSE5yM1hVaW83ZDRtcnJJemFLWVUxOXRJaXI3WlE1UEsxcDUxdWNaMFQ1cVJSRVFheFFOVmJTY1dpM081MWhDZmNidVNEUHZVcVRCVHZKbWZaN2Jn?oc=5"
-      },
-      "brand": "Razer",
-      "expires_at": "",
-      "upcoming": false,
-      "starts_at": "",
-      "first_seen": "2026-11-13"
     },
     {
       "id": "pelago-day-flash-sale-has-1-for-1-singapore-oceanarium-ticke",
@@ -800,6 +935,42 @@
       "first_seen": "2026-11-09"
     },
     {
+      "id": "muji-jewel-changi-airport-has-an-ongoing-clearance-sale-of-u",
+      "title": "MUJI Jewel Changi Airport Has An Ongoing Clearance Sale of Up To 70% Off Homeware & Clothing - Uchify",
+      "store": "Muji",
+      "categories": [
+        "fashion"
+      ],
+      "icon": "👗",
+      "badges": [
+        {
+          "type": "new",
+          "label": "MUJI"
+        },
+        {
+          "type": "discount",
+          "label": "70% OFF"
+        }
+      ],
+      "access": {
+        "type": "easy",
+        "label": "See source for how to redeem"
+      },
+      "desc": "MUJI Jewel Changi Airport Has An Ongoing Clearance Sale of Up To 70% Off Homeware & Clothing Uchify",
+      "expiry": "Check link for dates",
+      "heat": 90,
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5HLURCYlZFbGdZcTk3X2xyUVkyem9IeDVvMXJCU2lxTzRUSExWWW9wS3JOUVFuazN5VkRJYmdNMHdaR0cybnJnX2dnaU5icXgtZWd0SV9Bdzk?oc=5",
+      "source": {
+        "name": "Uchify",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5HLURCYlZFbGdZcTk3X2xyUVkyem9IeDVvMXJCU2lxTzRUSExWWW9wS3JOUVFuazN5VkRJYmdNMHdaR0cybnJnX2dnaU5icXgtZWd0SV9Bdzk?oc=5"
+      },
+      "brand": "Muji",
+      "expires_at": "",
+      "upcoming": false,
+      "starts_at": "",
+      "first_seen": "2026-11-04"
+    },
+    {
       "id": "cotton-on-isn-t-leaving-sg-anytime-soon-you-can-swing-by-thi",
       "title": "Cotton On Isn’t Leaving SG Anytime Soon & You Can Swing By This Weekend For Free Matcha To Celebrate - TheSmartLocal",
       "store": "Cotton On",
@@ -863,6 +1034,38 @@
       },
       "brand": "Michael Kors",
       "heat": 375,
+      "first_seen": "2026-11-03",
+      "starts_at": "",
+      "upcoming": false
+    },
+    {
+      "id": "coach-bags-sale",
+      "title": "Designer leather bags on sale + free shipping",
+      "store": "Coach · Official online store",
+      "categories": [
+        "fashion"
+      ],
+      "icon": "👜",
+      "badges": [
+        {
+          "type": "discount",
+          "label": "SALE + FREE SHIP"
+        }
+      ],
+      "access": {
+        "type": "easy",
+        "label": "Online — free shipping for a limited time"
+      },
+      "desc": "Coach Singapore's official leather bag sale — exclusive deals on handbags and signature styles, with free shipping for a limited time. New customers get 10% off their first order with code HELLO10.",
+      "expiry": "While stocks last",
+      "expires_at": "",
+      "url": "https://singapore.coach.com/sales/bags.html",
+      "source": {
+        "name": "Coach Singapore",
+        "url": "https://singapore.coach.com/sales/bags.html"
+      },
+      "brand": "Coach",
+      "heat": 370,
       "first_seen": "2026-11-03",
       "starts_at": "",
       "upcoming": false
@@ -1262,8 +1465,7 @@
       "first_seen": "2026-07-05",
       "expires_at": "2027-07-10",
       "upcoming": false,
-      "starts_at": "",
-      "status": "claimed"
+      "starts_at": ""
     },
     {
       "id": "gaincity-jul-voucher",
@@ -1329,8 +1531,7 @@
       "expires_at": "2027-07-31",
       "upcoming": false,
       "starts_at": "",
-      "image": "images/deals/challenger-ms365.jpg",
-      "status": "claimed"
+      "image": "images/deals/challenger-ms365.jpg"
     },
     {
       "id": "courts-get7",
