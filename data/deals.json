@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "categories": [
     {
       "id": "all",
@@ -117,9 +117,7 @@
     "BEST Denki",
     "Best Denki",
     "BreadTalk",
-    "Burger King",
     "Challenger",
-    "Coach",
     "Cold Storage",
     "Cotton On",
     "Courts",
@@ -404,43 +402,6 @@
       "first_seen": "2026-12-10",
       "image": "images/deals/cold-storage-cs-fresh-selling-ben-jerry-s-at-3-for-25-till-1.jpg",
       "status": "claimed"
-    },
-    {
-      "id": "burger-king-s-pore-2-mint-sundae-with-choco-drizzle-until-11",
-      "title": "Burger King S’pore $2 Mint Sundae with Choco Drizzle until 11 Dec",
-      "store": "Burger King",
-      "categories": [
-        "food"
-      ],
-      "icon": "🍜",
-      "badges": [
-        {
-          "type": "new",
-          "label": "BURGER KING"
-        },
-        {
-          "type": "code",
-          "label": "PROMO CODE"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "Online — see source link to claim"
-      },
-      "desc": "Enjoy 28% savings on a festive minty treat with a special redemption code",
-      "expiry": "Ends 11 Dec",
-      "heat": 110,
-      "url": "https://singpromos.com/dining-restaurants-food/burger-king-spore-2-mint-sundae-with-choco-drizzle-until-11-dec-310906/",
-      "source": {
-        "name": "SINGPromos",
-        "url": "https://singpromos.com/dining-restaurants-food/burger-king-spore-2-mint-sundae-with-choco-drizzle-until-11-dec-310906/"
-      },
-      "brand": "Burger King",
-      "expires_at": "2026-12-11",
-      "upcoming": false,
-      "starts_at": "",
-      "first_seen": "2026-12-09",
-      "image": "images/deals/burger-king-s-pore-2-mint-sundae-with-choco-drizzle-until-11.jpg"
     },
     {
       "id": "nike-singapore-end-of-season-sale-adds-further-markdowns-wit",
