@@ -8,7 +8,7 @@ Content-Signal: search=yes, ai-input=no, ai-train=no
 Allow: /
 Disallow: /privacy.html
 
-# --- AI / scraper crawlers (216): full block ---
+# --- AI / scraper crawlers (217): full block ---
 User-agent: __usage_ai-training
 User-agent: AddSearchBot
 User-agent: AgentDataBot
@@ -146,8 +146,8 @@ User-agent: magpie-crawler
 User-agent: Manus-User
 User-agent: meta-externalagent
 User-agent: Meta-ExternalAgent
-User-agent: Meta-ExternalFetcher
 User-agent: meta-externalfetcher
+User-agent: Meta-ExternalFetcher
 User-agent: meta-webindexer
 User-agent: MiniMaxAgent
 User-agent: MistralAI-Index
@@ -200,6 +200,7 @@ User-agent: Sidetrade indexer bot
 User-agent: Sofya-User
 User-agent: SofyaBot
 User-agent: Spider
+User-agent: SunriseTranscriptionReach
 User-agent: TavilyBot
 User-agent: Terra Cotta
 User-agent: TerraCotta
@@ -213,8 +214,8 @@ User-agent: TwinAgent
 User-agent: UseAI
 User-agent: VelenPublicWebCrawler
 User-agent: WARDBot
-User-agent: Webzio-Extended
 User-agent: webzio-extended
+User-agent: Webzio-Extended
 User-agent: wpbot
 User-agent: WRTNBot
 User-agent: xAI-Grok
