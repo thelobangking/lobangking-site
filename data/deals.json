@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "categories": [
     {
       "id": "all",
@@ -118,19 +118,16 @@
     "Best Denki",
     "BreadTalk",
     "Challenger",
-    "Coach",
     "Cold Storage",
     "Cotton On",
     "Courts",
     "Decathlon",
     "Eu Yan Sang",
-    "FairPrice",
     "GOLDLION",
     "Gain City",
     "Giant",
     "HP",
     "HarbourFront Centre",
-    "Jollibee",
     "KFC",
     "Kei Kaisendon",
     "Kenny Rogers Roasters",
@@ -147,7 +144,6 @@
     "SUKIYA",
     "SUSHIRO",
     "Samsung",
-    "Sephora",
     "Shihlin",
     "Singapore Airlines",
     "Singapore Zoo",
@@ -264,42 +260,6 @@
       "image": "images/deals/saizeriya-s-pore-launches-two-new-s-9-lunch-sets-and-seasona.jpg"
     },
     {
-      "id": "sephora-mega-brand-sale-20-off-nars-est-e-lauder-drunk-eleph",
-      "title": "Sephora Mega Brand Sale: 20% Off NARS, Estée Lauder, Drunk Elephant and More for Beauty Pass Members, 9 to 13 Dec 2026 -",
-      "store": "Sephora",
-      "categories": [
-        "fashion"
-      ],
-      "icon": "👗",
-      "badges": [
-        {
-          "type": "new",
-          "label": "SEPHORA"
-        },
-        {
-          "type": "discount",
-          "label": "20% OFF"
-        }
-      ],
-      "access": {
-        "type": "app",
-        "label": "App or membership may be needed"
-      },
-      "desc": "Sephora Mega Brand Sale: 20% Off NARS, Estée Lauder, Drunk Elephant and More for Beauty Pass Members, 9 to 13 Dec 2026 https://www.misslobang.com/",
-      "expiry": "Ends 13 Dec",
-      "heat": 90,
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbUdna0kyMkI4QzBxcXlzMDNOV2RWNEFDRVBBejJodFAxN2Z5V2JoM0dpSFlZdnVDanAyTFdCWFpRbVJRSnhheWdTM3RUQnZnYkViOUY2RFVJckVidXlrbHExQjNsNlNwN3RlUTg0S3FFcDZWQ0VfZHRGVVVXQ2RtVjRfTEdLUVAwdHJZOGw2ZEMxRkEyeXc?oc=5",
-      "source": {
-        "name": "https://www.misslobang.com/",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbUdna0kyMkI4QzBxcXlzMDNOV2RWNEFDRVBBejJodFAxN2Z5V2JoM0dpSFlZdnVDanAyTFdCWFpRbVJRSnhheWdTM3RUQnZnYkViOUY2RFVJckVidXlrbHExQjNsNlNwN3RlUTg0S3FFcDZWQ0VfZHRGVVVXQ2RtVjRfTEdLUVAwdHJZOGw2ZEMxRkEyeXc?oc=5"
-      },
-      "brand": "Sephora",
-      "expires_at": "2026-12-13",
-      "upcoming": false,
-      "starts_at": "",
-      "first_seen": "2026-12-12"
-    },
-    {
       "id": "samsung-tv-plus-upgrades-to-offer-over-100-free-tv-channels-",
       "title": "Samsung TV Plus upgrades to offer over 100 free TV channels and popular shows - HardwareZone",
       "store": "Samsung",
@@ -336,43 +296,6 @@
       "first_seen": "2026-12-12"
     },
     {
-      "id": "fairprice-3-day-specials-till-13-dec-feature-11-95-ferrero-r",
-      "title": "FairPrice 3-Day Specials Till 13 Dec Feature $11.95 Ferrero Rocher, 1-for-1 Chicken Essence & More",
-      "store": "FairPrice",
-      "categories": [
-        "food"
-      ],
-      "icon": "🍜",
-      "badges": [
-        {
-          "type": "new",
-          "label": "FAIRPRICE"
-        },
-        {
-          "type": "discount",
-          "label": "1-FOR-1"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "See source for how to redeem"
-      },
-      "desc": "Blueberries 3 for $5.95, butter cookies at $10.95 and extra Vinda savings",
-      "expiry": "Ends 13 Dec",
-      "heat": 145,
-      "url": "https://singpromos.com/dining-restaurants-food/fairprice-3-day-specials-till-13-dec-feature-11-95-ferrero-rocher-1-for-1-chicken-essence-more-310970/",
-      "source": {
-        "name": "SINGPromos",
-        "url": "https://singpromos.com/dining-restaurants-food/fairprice-3-day-specials-till-13-dec-feature-11-95-ferrero-rocher-1-for-1-chicken-essence-more-310970/"
-      },
-      "brand": "FairPrice",
-      "expires_at": "2026-12-13",
-      "upcoming": false,
-      "starts_at": "",
-      "first_seen": "2026-12-11",
-      "image": "images/deals/fairprice-3-day-specials-till-13-dec-feature-11-95-ferrero-r.jpg"
-    },
-    {
       "id": "singapore-airlines-offers-economy-sale-fares-from-s-188-book",
       "title": "Singapore Airlines Offers Economy Sale Fares from S$188, Book by 24 Dec 2026, Travel Jan-May 2027",
       "store": "Singapore Airlines",
@@ -406,70 +329,6 @@
       "image": "images/deals/singapore-airlines-offers-economy-sale-fares-from-s-188-book.jpg"
     },
     {
-      "id": "wipro-s-pore-warehouse-sale-at-safra-toa-payoh-until-13-dec-",
-      "title": "WIPRO S’pore Warehouse Sale at SAFRA Toa Payoh until 13 Dec 2026",
-      "store": "WIPRO",
-      "categories": [
-        "home"
-      ],
-      "icon": "🏠",
-      "badges": [
-        {
-          "type": "discount",
-          "label": "5% OFF"
-        }
-      ],
-      "access": {
-        "type": "app",
-        "label": "App or membership may be needed"
-      },
-      "desc": "Extra 5% off for SAFRA members, plus bargains on fragrances, toiletries and household essentials",
-      "expiry": "Ends 13 Dec",
-      "heat": 115,
-      "url": "https://singpromos.com/warehouse-sales/wipro-spore-warehouse-sale-at-safra-toa-payoh-until-13-dec-2026-310998/",
-      "source": {
-        "name": "SINGPromos",
-        "url": "https://singpromos.com/warehouse-sales/wipro-spore-warehouse-sale-at-safra-toa-payoh-until-13-dec-2026-310998/"
-      },
-      "expires_at": "2026-12-13",
-      "upcoming": false,
-      "starts_at": "",
-      "first_seen": "2026-12-11",
-      "image": "images/deals/wipro-s-pore-warehouse-sale-at-safra-toa-payoh-until-13-dec-.jpg"
-    },
-    {
-      "id": "crocodile-s-pore-12-12-sale-30-off-1-pc-or-40-off-2-or-more-",
-      "title": "Crocodile S’pore 12.12 Sale 30% Off 1 Pc or 40% Off 2 or More till 13 Dec 2026",
-      "store": "Crocodile",
-      "categories": [
-        "fashion"
-      ],
-      "icon": "👗",
-      "badges": [
-        {
-          "type": "discount",
-          "label": "30% OFF"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "See source for how to redeem"
-      },
-      "desc": "Extra savings on selected sale items",
-      "expiry": "Ends 13 Dec",
-      "heat": 95,
-      "url": "https://singpromos.com/fashion-accessories/crocodile-spore-12-12-sale-30-off-1-pc-or-40-off-2-or-more-till-13-dec-2026-310947/",
-      "source": {
-        "name": "SINGPromos",
-        "url": "https://singpromos.com/fashion-accessories/crocodile-spore-12-12-sale-30-off-1-pc-or-40-off-2-or-more-till-13-dec-2026-310947/"
-      },
-      "expires_at": "2026-12-13",
-      "upcoming": false,
-      "starts_at": "",
-      "first_seen": "2026-12-11",
-      "image": "images/deals/crocodile-s-pore-12-12-sale-30-off-1-pc-or-40-off-2-or-more-.jpg"
-    },
-    {
       "id": "cheapest-5g-premium-ai-plan-in-singapore-circles-life-data-p",
       "title": "CHEAPEST 5G + PREMIUM AI PLAN IN SINGAPORE: Circles.Life Data Plan – Just $4/month FOREVER",
       "store": "CHEAPEST 5G + PREMIUM",
@@ -500,47 +359,6 @@
       "starts_at": "",
       "first_seen": "2026-12-11",
       "image": "images/deals/cheapest-5g-premium-ai-plan-in-singapore-circles-life-data-p.jpg"
-    },
-    {
-      "id": "jollibee-s-pore-12-pcs-of-chickenjoy-and-4-free-medium-drink",
-      "title": "Jollibee S’pore 12 pcs of Chickenjoy and 4 FREE medium drinks for just $36 from 11-13 Dec",
-      "store": "Jollibee",
-      "categories": [
-        "food"
-      ],
-      "icon": "🍜",
-      "badges": [
-        {
-          "type": "new",
-          "label": "JOLLIBEE"
-        },
-        {
-          "type": "discount",
-          "label": "1-FOR-1"
-        },
-        {
-          "type": "free",
-          "label": "FREE"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "See source for how to redeem"
-      },
-      "desc": "Save $16.80 on a crispy feast perfect for sharing with family and friends",
-      "expiry": "Ends 13 Dec",
-      "heat": 115,
-      "url": "https://singpromos.com/dining-restaurants-food/jollibee-spore-12-pcs-of-chickenjoy-and-4-free-medium-drinks-for-just-36-from-11-13-dec-310912/",
-      "source": {
-        "name": "SINGPromos",
-        "url": "https://singpromos.com/dining-restaurants-food/jollibee-spore-12-pcs-of-chickenjoy-and-4-free-medium-drinks-for-just-36-from-11-13-dec-310912/"
-      },
-      "brand": "Jollibee",
-      "expires_at": "2026-12-13",
-      "upcoming": false,
-      "starts_at": "2026-12-11",
-      "first_seen": "2026-12-10",
-      "image": "images/deals/jollibee-s-pore-12-pcs-of-chickenjoy-and-4-free-medium-drink.jpg"
     },
     {
       "id": "cold-storage-cs-fresh-selling-ben-jerry-s-at-3-for-25-till-1",
@@ -613,42 +431,6 @@
       "first_seen": "2026-12-08"
     },
     {
-      "id": "muji-festive-promotion-9-90-jersey-tees-beads-sofa-149-90-an",
-      "title": "MUJI Festive Promotion: $9.90 Jersey Tees, Beads Sofa $149.90 and 30% Off Skincare (4-13 Dec 2026) - misslobang.com",
-      "store": "Muji",
-      "categories": [
-        "fashion"
-      ],
-      "icon": "👗",
-      "badges": [
-        {
-          "type": "new",
-          "label": "MUJI"
-        },
-        {
-          "type": "discount",
-          "label": "30% OFF"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "See source for how to redeem"
-      },
-      "desc": "MUJI Festive Promotion: $9.90 Jersey Tees, Beads Sofa $149.90 and 30% Off Skincare (4-13 Dec 2026) misslobang.com",
-      "expiry": "Ends 13 Dec",
-      "heat": 90,
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB3YTFfOGpoczFIN2kyZWhONVRBLWhNOGNIS29aTXNqY1FSTVFPbTZCQVlSM0ZySi1VU2stZ3JjQ1VRRFVKZXQyVDM0Mm5VWmJ2SldFX2tPYTM2RnU0cUhuaUtEclJHVDZOMURyZm1Wb3Q5bC1wbTI4Y3M5MA?oc=5",
-      "source": {
-        "name": "misslobang.com",
-        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB3YTFfOGpoczFIN2kyZWhONVRBLWhNOGNIS29aTXNqY1FSTVFPbTZCQVlSM0ZySi1VU2stZ3JjQ1VRRFVKZXQyVDM0Mm5VWmJ2SldFX2tPYTM2RnU0cUhuaUtEclJHVDZOMURyZm1Wb3Q5bC1wbTI4Y3M5MA?oc=5"
-      },
-      "brand": "Muji",
-      "expires_at": "2026-12-13",
-      "upcoming": false,
-      "starts_at": "2026-12-04",
-      "first_seen": "2026-12-06"
-    },
-    {
       "id": "1-for-1-brewerkz-draft-beers-at-the-singapore-zoo-entrance-7",
       "title": "1-for-1 Brewerkz Draft Beers at the Singapore Zoo Entrance (7 Aug – 30 Sep) — Weekdays 5–8pm at Owa Bistro, and You Do N",
       "store": "Singapore Zoo",
@@ -683,42 +465,6 @@
       "upcoming": false,
       "starts_at": "",
       "first_seen": "2026-11-30"
-    },
-    {
-      "id": "mr-bean-buy-1-get-1-free-on-almost-all-soy-drinks-on-sunday-",
-      "title": "Mr Bean Buy 1 Get 1 FREE on Almost All Soy Drinks on Sunday, 13 Dec 2026",
-      "store": "Mr Bean Buy 1",
-      "categories": [
-        "food"
-      ],
-      "icon": "🍜",
-      "badges": [
-        {
-          "type": "discount",
-          "label": "1-FOR-1"
-        },
-        {
-          "type": "free",
-          "label": "FREE"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "See source for how to redeem"
-      },
-      "desc": "Treat a loved one to refreshing soya milk without doubling the spending",
-      "expiry": "Ends 13 Dec",
-      "heat": 135,
-      "url": "https://singpromos.com/dining-restaurants-food/mr-bean-buy-1-get-1-free-on-almost-all-soy-drinks-on-sunday-13-dec-2026-311053/",
-      "source": {
-        "name": "SINGPromos",
-        "url": "https://singpromos.com/dining-restaurants-food/mr-bean-buy-1-get-1-free-on-almost-all-soy-drinks-on-sunday-13-dec-2026-311053/"
-      },
-      "expires_at": "2026-12-13",
-      "upcoming": false,
-      "starts_at": "",
-      "first_seen": "2026-11-29",
-      "image": "images/deals/mr-bean-buy-1-get-1-free-on-almost-all-soy-drinks-on-sunday-.jpg"
     },
     {
       "id": "shell-s-pore-offers-23-off-fuel-with-all-bank-cards-for-go-m",
