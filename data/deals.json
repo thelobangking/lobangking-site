@@ -114,11 +114,13 @@
   ],
   "brands_today": [
     "4Fingers",
+    "Adidas",
     "BEST Denki",
     "Best Denki",
     "BreadTalk",
+    "Burger King",
     "Challenger",
-    "Cold Storage",
+    "Coach",
     "Cotton On",
     "Courts",
     "Decathlon",
@@ -137,13 +139,13 @@
     "Nike",
     "Orchard Hotel",
     "Panasonic",
+    "Pedro",
     "Popeyes",
     "Punggol GRC",
     "REFASH",
     "Razer",
     "SUKIYA",
     "SUSHIRO",
-    "Samsung",
     "Shihlin",
     "Singapore Airlines",
     "Singapore Zoo",
@@ -161,6 +163,208 @@
     "Zenyum"
   ],
   "deals": [
+    {
+      "id": "kfc-s-pore-6-50-zinger-meal-app-deal-on-14-dec-2026",
+      "title": "KFC S’pore $6.50 Zinger Meal App Deal on 14 Dec 2026",
+      "store": "KFC",
+      "categories": [
+        "food"
+      ],
+      "icon": "🍜",
+      "badges": [
+        {
+          "type": "new",
+          "label": "KFC"
+        },
+        {
+          "type": "discount",
+          "label": "22% OFF"
+        }
+      ],
+      "access": {
+        "type": "app",
+        "label": "App or membership may be needed"
+      },
+      "desc": "Save 22% off the usual price, with medium fries and Coca-Cola Zero Sugar included",
+      "expiry": "Ends 14 Dec",
+      "heat": 155,
+      "url": "https://singpromos.com/dining-restaurants-food/kfc-spore-6-50-zinger-meal-app-deal-on-14-dec-2026-311065/",
+      "source": {
+        "name": "SINGPromos",
+        "url": "https://singpromos.com/dining-restaurants-food/kfc-spore-6-50-zinger-meal-app-deal-on-14-dec-2026-311065/"
+      },
+      "brand": "KFC",
+      "expires_at": "2026-12-14",
+      "upcoming": false,
+      "starts_at": "",
+      "first_seen": "2026-12-14",
+      "spotlight": true,
+      "image": "images/deals/kfc-s-pore-6-50-zinger-meal-app-deal-on-14-dec-2026.jpg"
+    },
+    {
+      "id": "big-bad-wolf-books-wolf-den-sale-in-jb-malaysia-with-books-f",
+      "title": "Big Bad Wolf Books Wolf Den Sale in JB Malaysia with Books from RM1, 16 – 20 Dec 2026",
+      "store": "Big Bad Wolf Books",
+      "categories": [
+        "online"
+      ],
+      "icon": "🛒",
+      "badges": [
+        {
+          "type": "free",
+          "label": "FREE"
+        }
+      ],
+      "access": {
+        "type": "easy",
+        "label": "See source for how to redeem"
+      },
+      "desc": "Free admission, bestselling fiction at RM5 and extended shopping hours until midnight",
+      "expiry": "Ends 20 Dec",
+      "heat": 125,
+      "url": "https://singpromos.com/warehouse-sales/big-bad-wolf-books-wolf-den-sale-in-jb-malaysia-with-books-from-rm1-16-20-dec-2026-311083/",
+      "source": {
+        "name": "SINGPromos",
+        "url": "https://singpromos.com/warehouse-sales/big-bad-wolf-books-wolf-den-sale-in-jb-malaysia-with-books-from-rm1-16-20-dec-2026-311083/"
+      },
+      "expires_at": "2026-12-20",
+      "upcoming": true,
+      "starts_at": "2026-12-16",
+      "first_seen": "2026-12-14",
+      "image": "images/deals/big-bad-wolf-books-wolf-den-sale-in-jb-malaysia-with-books-f.jpg"
+    },
+    {
+      "id": "pcloud-up-to-61-off-family-lifetime-plans-and-3in1-bundle-ti",
+      "title": "pCloud up to 61% off Family Lifetime plans and 3in1 Bundle till 29 Dec 2026",
+      "store": "pCloud up to 61%",
+      "categories": [
+        "electronics"
+      ],
+      "icon": "💻",
+      "badges": [
+        {
+          "type": "discount",
+          "label": "61% OFF"
+        }
+      ],
+      "access": {
+        "type": "easy",
+        "label": "See source for how to redeem"
+      },
+      "desc": "One payment, private cloud storage for up to five people and no recurring subscription fees.",
+      "expiry": "Ends 29 Dec",
+      "heat": 120,
+      "url": "https://singpromos.com/computers-pc/pcloud-up-to-61-off-family-lifetime-plans-and-3in1-bundle-till-29-dec-2026-311073/",
+      "source": {
+        "name": "SINGPromos",
+        "url": "https://singpromos.com/computers-pc/pcloud-up-to-61-off-family-lifetime-plans-and-3in1-bundle-till-29-dec-2026-311073/"
+      },
+      "expires_at": "2026-12-29",
+      "upcoming": false,
+      "starts_at": "",
+      "first_seen": "2026-12-14",
+      "image": "images/deals/pcloud-up-to-61-off-family-lifetime-plans-and-3in1-bundle-ti.jpg"
+    },
+    {
+      "id": "pizza-hut-s-pore-offers-10-off-christmas-and-nye-advance-ord",
+      "title": "Pizza Hut S’pore offers $10 off Christmas and NYE advance orders with min. $50 spend",
+      "store": "Pizza Hut",
+      "categories": [
+        "food"
+      ],
+      "icon": "🍜",
+      "badges": [
+        {
+          "type": "new",
+          "label": "NEW"
+        }
+      ],
+      "access": {
+        "type": "easy",
+        "label": "See source for how to redeem"
+      },
+      "desc": "Party-ready pizzas, wings and more, with delivery or self-collection available",
+      "expiry": "Check link for dates",
+      "heat": 115,
+      "url": "https://singpromos.com/dining-restaurants-food/pizza-hut-spore-offers-10-off-christmas-and-nye-advance-orders-with-min-50-spend-311097/",
+      "source": {
+        "name": "SINGPromos",
+        "url": "https://singpromos.com/dining-restaurants-food/pizza-hut-spore-offers-10-off-christmas-and-nye-advance-orders-with-min-50-spend-311097/"
+      },
+      "expires_at": "",
+      "upcoming": false,
+      "starts_at": "",
+      "first_seen": "2026-12-14",
+      "image": "images/deals/pizza-hut-s-pore-offers-10-off-christmas-and-nye-advance-ord.jpg"
+    },
+    {
+      "id": "bank-of-china-s-pore-latest-sgd-time-deposit-offers-up-to-2-",
+      "title": "Bank of China S’pore Latest SGD Time Deposit Offers Up To 2.25% p.a. from 14 Dec 2026",
+      "store": "Bank of China",
+      "categories": [
+        "finance"
+      ],
+      "icon": "💳",
+      "badges": [
+        {
+          "type": "new",
+          "label": "NEW"
+        }
+      ],
+      "access": {
+        "type": "easy",
+        "label": "See source for how to redeem"
+      },
+      "desc": "Six-month deposits from S$20,000 continue to earn 2.20% p.a., with placements starting from S$500",
+      "expiry": "Ongoing",
+      "heat": 110,
+      "url": "https://singpromos.com/banks-credit-cards/bank-of-china-spore-latest-sgd-time-deposit-offers-up-to-2-25-p-a-from-14-dec-2026-311091/",
+      "source": {
+        "name": "SINGPromos",
+        "url": "https://singpromos.com/banks-credit-cards/bank-of-china-spore-latest-sgd-time-deposit-offers-up-to-2-25-p-a-from-14-dec-2026-311091/"
+      },
+      "expires_at": "",
+      "upcoming": false,
+      "starts_at": "2026-12-14",
+      "first_seen": "2026-12-14",
+      "image": "images/deals/bank-of-china-s-pore-latest-sgd-time-deposit-offers-up-to-2-.jpg"
+    },
+    {
+      "id": "jd-sports-year-end-sale-further-reductions-up-to-50-off-nike",
+      "title": "JD Sports Year End Sale: Further Reductions, Up to 50% Off Nike, adidas and New Balance, Dec 2026 - https://www.missloba",
+      "store": "Adidas",
+      "categories": [
+        "fashion"
+      ],
+      "icon": "👗",
+      "badges": [
+        {
+          "type": "new",
+          "label": "ADIDAS"
+        },
+        {
+          "type": "discount",
+          "label": "50% OFF"
+        }
+      ],
+      "access": {
+        "type": "easy",
+        "label": "See source for how to redeem"
+      },
+      "desc": "JD Sports Year End Sale: Further Reductions, Up to 50% Off Nike, adidas and New Balance, Dec 2026 https://www.misslobang.com/",
+      "expiry": "Check link for dates",
+      "heat": 90,
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPeWpFUklZTnZhNF91VXNLcjRnazdyLXNwdnhGRTJwVUN0c21HSUdzRFhnNlE1Nk02elR1YXhpaFd3Z2xxM0lBNC1ZdFotVVRWRlItSEhfSFVudldzQjFkMENyOGpvXy1vaXNGdG5NWXkyaVNRcjEySUxzTlhhMElPQUxzTXBhQWtXNC1DQUd3V2trTzQxTVBrTFlIYXR5TndI?oc=5",
+      "source": {
+        "name": "https://www.misslobang.com/",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPeWpFUklZTnZhNF91VXNLcjRnazdyLXNwdnhGRTJwVUN0c21HSUdzRFhnNlE1Nk02elR1YXhpaFd3Z2xxM0lBNC1ZdFotVVRWRlItSEhfSFVudldzQjFkMENyOGpvXy1vaXNGdG5NWXkyaVNRcjEySUxzTlhhMElPQUxzTXBhQWtXNC1DQUd3V2trTzQxTVBrTFlIYXR5TndI?oc=5"
+      },
+      "brand": "Adidas",
+      "expires_at": "",
+      "upcoming": false,
+      "starts_at": "",
+      "first_seen": "2026-12-14"
+    },
     {
       "id": "starbucks-s-pore-launches-adorable-s-35-90-mini-store-set-fo",
       "title": "Starbucks S’pore launches adorable S$35.90 Mini Store Set for 30th anniversary from 14 Dec 2026",
@@ -181,7 +385,7 @@
       },
       "desc": "Build a 74-piece miniature coffeehouse with a Bearista, tiny coffee cups and a display case",
       "expiry": "Ongoing",
-      "heat": 150,
+      "heat": 130,
       "url": "https://singpromos.com/household/starbucks-spore-launches-adorable-s35-90-mini-store-set-for-30th-anniversary-from-14-dec-2026-311019/",
       "source": {
         "name": "SINGPromos",
@@ -189,11 +393,10 @@
       },
       "brand": "Starbucks",
       "expires_at": "",
-      "upcoming": true,
+      "upcoming": false,
       "starts_at": "2026-12-14",
       "first_seen": "2026-12-12",
-      "image": "images/deals/starbucks-s-pore-launches-adorable-s-35-90-mini-store-set-fo.jpg",
-      "spotlight": true
+      "image": "images/deals/starbucks-s-pore-launches-adorable-s-35-90-mini-store-set-fo.jpg"
     },
     {
       "id": "gog-com-winter-sale-drm-free-game-deals-end-3-jan-2027",
@@ -215,7 +418,7 @@
       },
       "desc": "Over 9,000 discounts, including savings of up to 80% on selected Square Enix favourites",
       "expiry": "Ends 3 Jan",
-      "heat": 120,
+      "heat": 100,
       "url": "https://singpromos.com/video-games/gog-com-winter-sale-drm-free-game-deals-end-3-jan-2027-311011/",
       "source": {
         "name": "SINGPromos",
@@ -226,74 +429,6 @@
       "starts_at": "",
       "first_seen": "2026-12-12",
       "image": "images/deals/gog-com-winter-sale-drm-free-game-deals-end-3-jan-2027.jpg"
-    },
-    {
-      "id": "saizeriya-s-pore-launches-two-new-s-9-lunch-sets-and-seasona",
-      "title": "Saizeriya S’pore launches two new S$9 lunch sets and seasonal dishes from S$7.90 on 14 Dec 2026",
-      "store": "Saizeriya",
-      "categories": [
-        "food"
-      ],
-      "icon": "🍜",
-      "badges": [
-        {
-          "type": "new",
-          "label": "NEW"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "See source for how to redeem"
-      },
-      "desc": "Pumpkin pizza, creamy gnocchi and tender porchetta available for a limited time",
-      "expiry": "Ends 14 Dec",
-      "heat": 105,
-      "url": "https://singpromos.com/dining-restaurants-food/saizeriya-spore-launches-two-new-s9-lunch-sets-and-seasonal-dishes-from-s7-90-on-14-dec-2026-311017/",
-      "source": {
-        "name": "SINGPromos",
-        "url": "https://singpromos.com/dining-restaurants-food/saizeriya-spore-launches-two-new-s9-lunch-sets-and-seasonal-dishes-from-s7-90-on-14-dec-2026-311017/"
-      },
-      "expires_at": "2026-12-14",
-      "upcoming": false,
-      "starts_at": "",
-      "first_seen": "2026-12-12",
-      "image": "images/deals/saizeriya-s-pore-launches-two-new-s-9-lunch-sets-and-seasona.jpg"
-    },
-    {
-      "id": "samsung-tv-plus-upgrades-to-offer-over-100-free-tv-channels-",
-      "title": "Samsung TV Plus upgrades to offer over 100 free TV channels and popular shows - HardwareZone",
-      "store": "Samsung",
-      "categories": [
-        "electronics"
-      ],
-      "icon": "💻",
-      "badges": [
-        {
-          "type": "new",
-          "label": "SAMSUNG"
-        },
-        {
-          "type": "free",
-          "label": "FREE"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "See source for how to redeem"
-      },
-      "desc": "Samsung TV Plus upgrades to offer over 100 free TV channels and popular shows HardwareZone",
-      "expiry": "Check link for dates",
-      "heat": 90,
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcUJ0RURHdU82NUhEbldvSEQyZzlCQ1RuWEVGOGhhZGtUZlROVjNrRXcxa0JvdnBNNFVoQ3FMNzJsVHFSS0FPLVl0OWcycHphT1J4MjdUWUl3Vjh6YmtwQ3JIcXdyREhYb3RtVE5MamRvdkFZbUgxeWJNeFU0ZUcxMHRjT096eXh1N1pKRlo5YkFJMEZ5bFp0S3paQmZfeFdESXUwS0RGYjBKQmN2MUt6a2lJeUpWZ3IwZHc?oc=5",
-      "source": {
-        "name": "HardwareZone",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcUJ0RURHdU82NUhEbldvSEQyZzlCQ1RuWEVGOGhhZGtUZlROVjNrRXcxa0JvdnBNNFVoQ3FMNzJsVHFSS0FPLVl0OWcycHphT1J4MjdUWUl3Vjh6YmtwQ3JIcXdyREhYb3RtVE5MamRvdkFZbUgxeWJNeFU0ZUcxMHRjT096eXh1N1pKRlo5YkFJMEZ5bFp0S3paQmZfeFdESXUwS0RGYjBKQmN2MUt6a2lJeUpWZ3IwZHc?oc=5"
-      },
-      "brand": "Samsung",
-      "expires_at": "",
-      "upcoming": false,
-      "starts_at": "",
-      "first_seen": "2026-12-12"
     },
     {
       "id": "singapore-airlines-offers-economy-sale-fares-from-s-188-book",
@@ -315,7 +450,7 @@
       },
       "desc": "36 destinations to explore, with outbound travel from January to May 2027",
       "expiry": "Ends 24 Dec",
-      "heat": 120,
+      "heat": 110,
       "url": "https://singpromos.com/airlines-flights/singapore-airlines-offers-economy-sale-fares-from-s188-book-by-24-dec-2026-travel-jan-may-2027-310955/",
       "source": {
         "name": "SINGPromos",
@@ -327,72 +462,6 @@
       "starts_at": "",
       "first_seen": "2026-12-11",
       "image": "images/deals/singapore-airlines-offers-economy-sale-fares-from-s-188-book.jpg"
-    },
-    {
-      "id": "cheapest-5g-premium-ai-plan-in-singapore-circles-life-data-p",
-      "title": "CHEAPEST 5G + PREMIUM AI PLAN IN SINGAPORE: Circles.Life Data Plan – Just $4/month FOREVER",
-      "store": "CHEAPEST 5G + PREMIUM",
-      "categories": [
-        "online"
-      ],
-      "icon": "🛒",
-      "badges": [
-        {
-          "type": "new",
-          "label": "NEW"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "See source for how to redeem"
-      },
-      "desc": "Plan includes 600GB of 5G data, unlimited talktime and access to a wide range of premium AI tools",
-      "expiry": "Check link for dates",
-      "heat": 90,
-      "url": "https://singpromos.com/telecoms/cheapest-5g-premium-ai-plan-in-singapore-circles-life-data-plan-just-4-month-forever-310978/",
-      "source": {
-        "name": "SINGPromos",
-        "url": "https://singpromos.com/telecoms/cheapest-5g-premium-ai-plan-in-singapore-circles-life-data-plan-just-4-month-forever-310978/"
-      },
-      "expires_at": "",
-      "upcoming": false,
-      "starts_at": "",
-      "first_seen": "2026-12-11",
-      "image": "images/deals/cheapest-5g-premium-ai-plan-in-singapore-circles-life-data-p.jpg"
-    },
-    {
-      "id": "cold-storage-cs-fresh-selling-ben-jerry-s-at-3-for-25-till-1",
-      "title": "Cold Storage & CS Fresh Selling Ben & Jerry’s at 3 for $25 till 16 Dec 2026",
-      "store": "Cold Storage",
-      "categories": [
-        "food"
-      ],
-      "icon": "🍜",
-      "badges": [
-        {
-          "type": "new",
-          "label": "COLD STORAGE"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "See source for how to redeem"
-      },
-      "desc": "Save over 45% on assorted ice cream flavours and enjoy more festive grocery bargains",
-      "expiry": "Ends 16 Dec",
-      "heat": 100,
-      "url": "https://singpromos.com/dining-restaurants-food/cold-storage-cs-fresh-selling-ben-jerrys-at-3-for-25-till-16-dec-2026-310922/",
-      "source": {
-        "name": "SINGPromos",
-        "url": "https://singpromos.com/dining-restaurants-food/cold-storage-cs-fresh-selling-ben-jerrys-at-3-for-25-till-16-dec-2026-310922/"
-      },
-      "brand": "Cold Storage",
-      "expires_at": "2026-12-16",
-      "upcoming": false,
-      "starts_at": "",
-      "first_seen": "2026-12-10",
-      "image": "images/deals/cold-storage-cs-fresh-selling-ben-jerry-s-at-3-for-25-till-1.jpg",
-      "status": "claimed"
     },
     {
       "id": "nike-singapore-end-of-season-sale-adds-further-markdowns-wit",
@@ -431,6 +500,42 @@
       "first_seen": "2026-12-08"
     },
     {
+      "id": "burger-king-singapore-drops-6-free-snoopy-toys-with-king-jr-",
+      "title": "Burger King Singapore Drops 6 FREE Snoopy Toys With King Jr. Meals — Collect a New Design Every Week! - MoneyDigest",
+      "store": "Burger King",
+      "categories": [
+        "food"
+      ],
+      "icon": "🍜",
+      "badges": [
+        {
+          "type": "new",
+          "label": "BURGER KING"
+        },
+        {
+          "type": "free",
+          "label": "FREE"
+        }
+      ],
+      "access": {
+        "type": "easy",
+        "label": "See source for how to redeem"
+      },
+      "desc": "Burger King Singapore Drops 6 FREE Snoopy Toys With King Jr. Meals — Collect a New Design Every Week! MoneyDigest",
+      "expiry": "Check link for dates",
+      "heat": 90,
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWWxPbEQ5a1JDRTZ2U2IwcUN2SUdadnJYLV9aOEVUUDRqTjJOQ1pKY1lPN2lscTBlRDdkRGhRX0d0S3ZITUVoSWhxa1lMbHg4a3RrMTRuTE5ORTk4TDMwcWtET1lFVXU3VWRBcW4xLW44MGhPYlZKWnpLc3c1eTRNbmJYdm9LYVNzd2l4LVlCaWpXb18ycUpVQWVDc1RkN2w3Y3lpVU9vWXdfalY1VU9CUkNuRVZLRlAyVWs3NW9jU043NFU?oc=5",
+      "source": {
+        "name": "MoneyDigest",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWWxPbEQ5a1JDRTZ2U2IwcUN2SUdadnJYLV9aOEVUUDRqTjJOQ1pKY1lPN2lscTBlRDdkRGhRX0d0S3ZITUVoSWhxa1lMbHg4a3RrMTRuTE5ORTk4TDMwcWtET1lFVXU3VWRBcW4xLW44MGhPYlZKWnpLc3c1eTRNbmJYdm9LYVNzd2l4LVlCaWpXb18ycUpVQWVDc1RkN2w3Y3lpVU9vWXdfalY1VU9CUkNuRVZLRlAyVWs3NW9jU043NFU?oc=5"
+      },
+      "brand": "Burger King",
+      "expires_at": "",
+      "upcoming": false,
+      "starts_at": "",
+      "first_seen": "2026-12-01"
+    },
+    {
       "id": "1-for-1-brewerkz-draft-beers-at-the-singapore-zoo-entrance-7",
       "title": "1-for-1 Brewerkz Draft Beers at the Singapore Zoo Entrance (7 Aug – 30 Sep) — Weekdays 5–8pm at Owa Bistro, and You Do N",
       "store": "Singapore Zoo",
@@ -467,42 +572,6 @@
       "first_seen": "2026-11-30"
     },
     {
-      "id": "shell-s-pore-offers-23-off-fuel-with-all-bank-cards-for-go-m",
-      "title": "Shell S’pore Offers 23% Off Fuel with All Bank Cards for GO+ Members from 11-14 Dec 2026",
-      "store": "Shell",
-      "categories": [
-        "transport"
-      ],
-      "icon": "🚗",
-      "badges": [
-        {
-          "type": "discount",
-          "label": "1-FOR-1"
-        },
-        {
-          "type": "discount",
-          "label": "23% OFF"
-        }
-      ],
-      "access": {
-        "type": "app",
-        "label": "App or membership may be needed"
-      },
-      "desc": "72 hours of instant savings with no specific bank card required",
-      "expiry": "Ends 14 Dec",
-      "heat": 90,
-      "url": "https://singpromos.com/motor-vehicles/shell-spore-offers-23-off-fuel-with-all-bank-cards-for-go-members-from-11-14-dec-2026-310939/",
-      "source": {
-        "name": "SINGPromos",
-        "url": "https://singpromos.com/motor-vehicles/shell-spore-offers-23-off-fuel-with-all-bank-cards-for-go-members-from-11-14-dec-2026-310939/"
-      },
-      "expires_at": "2026-12-14",
-      "upcoming": false,
-      "starts_at": "2026-12-11",
-      "first_seen": "2026-11-27",
-      "image": "images/deals/shell-s-pore-offers-23-off-fuel-with-all-bank-cards-for-go-m.jpg"
-    },
-    {
       "id": "mcdonald-s-singapore-launching-new-spicy-chicken-tenders-wit",
       "title": "McDonald’s Singapore Launching New Spicy Chicken Tenders with FREE Sampling on Feb 12 & 13 - Great Deals Singapore",
       "store": "Cotton On",
@@ -533,6 +602,42 @@
         "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTzN1bXpqWjhWWDJzdng2cnNiRGRvSl9TTkd5Y2xiQVNTTGdDWGZzeGdpcWlBVmp5VXJHdlo3X1JoVDVZVm0zdTM3SFFNcDBObFVnY3ZfYV95TXlQQjk1dkk4Y25CbzM5bWpRTTBaaGQta1F0ejN4QlhWMDhDU2o0VjlCRjQxWUlPQXlpN1VhRUZQcmNXUWU3YmhVNA?oc=5"
       },
       "brand": "Cotton On",
+      "expires_at": "",
+      "upcoming": false,
+      "starts_at": "",
+      "first_seen": "2026-11-24"
+    },
+    {
+      "id": "rextrix-launches-the-world-s-first-free-ai-native-mini-game-",
+      "title": "REXTRIX LAUNCHES THE WORLD'S FIRST FREE AI-NATIVE MINI-GAME PLATFORM AT SUPER AI 2026, NAMES JOÃO PEDRO BRAND AMBASSADOR",
+      "store": "Pedro",
+      "categories": [
+        "fashion"
+      ],
+      "icon": "👗",
+      "badges": [
+        {
+          "type": "new",
+          "label": "PEDRO"
+        },
+        {
+          "type": "free",
+          "label": "FREE"
+        }
+      ],
+      "access": {
+        "type": "easy",
+        "label": "See source for how to redeem"
+      },
+      "desc": "REXTRIX LAUNCHES THE WORLD'S FIRST FREE AI-NATIVE MINI-GAME PLATFORM AT SUPER AI 2026, NAMES JOÃO PEDRO BRAND AMBASSADOR The Des Moines Register",
+      "expiry": "Check link for dates",
+      "heat": 90,
+      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOSVMwc2I4RDBZT0FuTUJkX3VWWVdFRnF2VEh0bHRKZ3RMZ0gzOEJlZTJTLS1MQlMzZ0d2TmlIbVBBREl1NjdXUWQ2NTV2QnBJN0lHd1VNMGtSbU41Qy1HM09PWERaRktCQkJYX2dkaXBIbkMzOXJMcG4yZGJsNDhjYkJHVVhQajVLMzZBckpEY0xHVllIcnNjdXd1dDZsczdQOHdZaFNBeGxjUy1MNmFPbmJtSnJuSjg0Z3VDSnpyZmdQMlk2Z0JkcFc1eDh6aWtNOW11enhEeEZnWUFGNjUxR01NNDRleFFBeFVvbVdFWEgzT3hvWk80LUdwWmhtX2E2ZDJUN0FkY3FuNUU?oc=5",
+      "source": {
+        "name": "The Des Moines Register",
+        "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOSVMwc2I4RDBZT0FuTUJkX3VWWVdFRnF2VEh0bHRKZ3RMZ0gzOEJlZTJTLS1MQlMzZ0d2TmlIbVBBREl1NjdXUWQ2NTV2QnBJN0lHd1VNMGtSbU41Qy1HM09PWERaRktCQkJYX2dkaXBIbkMzOXJMcG4yZGJsNDhjYkJHVVhQajVLMzZBckpEY0xHVllIcnNjdXd1dDZsczdQOHdZaFNBeGxjUy1MNmFPbmJtSnJuSjg0Z3VDSnpyZmdQMlk2Z0JkcFc1eDh6aWtNOW11enhEeEZnWUFGNjUxR01NNDRleFFBeFVvbVdFWEgzT3hvWk80LUdwWmhtX2E2ZDJUN0FkY3FuNUU?oc=5"
+      },
+      "brand": "Pedro",
       "expires_at": "",
       "upcoming": false,
       "starts_at": "",
@@ -818,6 +923,38 @@
       },
       "brand": "Michael Kors",
       "heat": 375,
+      "first_seen": "2026-11-03",
+      "starts_at": "",
+      "upcoming": false
+    },
+    {
+      "id": "coach-bags-sale",
+      "title": "Designer leather bags on sale + free shipping",
+      "store": "Coach · Official online store",
+      "categories": [
+        "fashion"
+      ],
+      "icon": "👜",
+      "badges": [
+        {
+          "type": "discount",
+          "label": "SALE + FREE SHIP"
+        }
+      ],
+      "access": {
+        "type": "easy",
+        "label": "Online — free shipping for a limited time"
+      },
+      "desc": "Coach Singapore's official leather bag sale — exclusive deals on handbags and signature styles, with free shipping for a limited time. New customers get 10% off their first order with code HELLO10.",
+      "expiry": "While stocks last",
+      "expires_at": "",
+      "url": "https://singapore.coach.com/sales/bags.html",
+      "source": {
+        "name": "Coach Singapore",
+        "url": "https://singapore.coach.com/sales/bags.html"
+      },
+      "brand": "Coach",
+      "heat": 370,
       "first_seen": "2026-11-03",
       "starts_at": "",
       "upcoming": false
@@ -1217,8 +1354,7 @@
       "first_seen": "2026-07-05",
       "expires_at": "2027-07-10",
       "upcoming": false,
-      "starts_at": "",
-      "status": "claimed"
+      "starts_at": ""
     },
     {
       "id": "gaincity-jul-voucher",
@@ -1284,8 +1420,7 @@
       "expires_at": "2027-07-31",
       "upcoming": false,
       "starts_at": "",
-      "image": "images/deals/challenger-ms365.jpg",
-      "status": "claimed"
+      "image": "images/deals/challenger-ms365.jpg"
     },
     {
       "id": "courts-get7",
