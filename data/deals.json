@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "categories": [
     {
       "id": "all",
@@ -164,44 +164,6 @@
   ],
   "deals": [
     {
-      "id": "kfc-s-pore-6-50-zinger-meal-app-deal-on-14-dec-2026",
-      "title": "KFC S’pore $6.50 Zinger Meal App Deal on 14 Dec 2026",
-      "store": "KFC",
-      "categories": [
-        "food"
-      ],
-      "icon": "🍜",
-      "badges": [
-        {
-          "type": "new",
-          "label": "KFC"
-        },
-        {
-          "type": "discount",
-          "label": "22% OFF"
-        }
-      ],
-      "access": {
-        "type": "app",
-        "label": "App or membership may be needed"
-      },
-      "desc": "Save 22% off the usual price, with medium fries and Coca-Cola Zero Sugar included",
-      "expiry": "Ends 14 Dec",
-      "heat": 155,
-      "url": "https://singpromos.com/dining-restaurants-food/kfc-spore-6-50-zinger-meal-app-deal-on-14-dec-2026-311065/",
-      "source": {
-        "name": "SINGPromos",
-        "url": "https://singpromos.com/dining-restaurants-food/kfc-spore-6-50-zinger-meal-app-deal-on-14-dec-2026-311065/"
-      },
-      "brand": "KFC",
-      "expires_at": "2026-12-14",
-      "upcoming": false,
-      "starts_at": "",
-      "first_seen": "2026-12-14",
-      "spotlight": true,
-      "image": "images/deals/kfc-s-pore-6-50-zinger-meal-app-deal-on-14-dec-2026.jpg"
-    },
-    {
       "id": "big-bad-wolf-books-wolf-den-sale-in-jb-malaysia-with-books-f",
       "title": "Big Bad Wolf Books Wolf Den Sale in JB Malaysia with Books from RM1, 16 – 20 Dec 2026",
       "store": "Big Bad Wolf Books",
@@ -231,7 +193,8 @@
       "upcoming": true,
       "starts_at": "2026-12-16",
       "first_seen": "2026-12-14",
-      "image": "images/deals/big-bad-wolf-books-wolf-den-sale-in-jb-malaysia-with-books-f.jpg"
+      "image": "images/deals/big-bad-wolf-books-wolf-den-sale-in-jb-malaysia-with-books-f.jpg",
+      "spotlight": true
     },
     {
       "id": "pcloud-up-to-61-off-family-lifetime-plans-and-3in1-bundle-ti",
