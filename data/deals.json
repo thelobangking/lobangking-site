@@ -130,6 +130,7 @@
     "Giant",
     "HP",
     "HarbourFront Centre",
+    "Harvey Norman",
     "KFC",
     "Kei Kaisendon",
     "Kenny Rogers Roasters",
@@ -139,7 +140,6 @@
     "Nike",
     "Orchard Hotel",
     "Panasonic",
-    "Pedro",
     "Popeyes",
     "Punggol GRC",
     "REFASH",
@@ -147,7 +147,6 @@
     "SUKIYA",
     "SUSHIRO",
     "Shihlin",
-    "Singapore Airlines",
     "Singapore Zoo",
     "Sothys",
     "Starbucks",
@@ -163,6 +162,188 @@
     "Zenyum"
   ],
   "deals": [
+    {
+      "id": "burger-king-s-pore-buy-1-get-1-free-mint-soft-serve-promo-co",
+      "title": "Burger King S’pore Buy-1-Get-1-Free Mint Soft Serve Promo Code until 17 Dec",
+      "store": "Burger King",
+      "categories": [
+        "food"
+      ],
+      "icon": "🍜",
+      "badges": [
+        {
+          "type": "new",
+          "label": "BURGER KING"
+        },
+        {
+          "type": "free",
+          "label": "FREE"
+        },
+        {
+          "type": "code",
+          "label": "PROMO CODE"
+        }
+      ],
+      "access": {
+        "type": "easy",
+        "label": "Online — see source link to claim"
+      },
+      "desc": "Just 95 cents per cone with a festive promo code redeemable at kiosks or via the BK app",
+      "expiry": "Ends 17 Dec",
+      "heat": 175,
+      "url": "https://singpromos.com/dining-restaurants-food/burger-king-spore-buy-1-get-1-free-mint-soft-serve-promo-code-until-17-dec-311113/",
+      "source": {
+        "name": "SINGPromos",
+        "url": "https://singpromos.com/dining-restaurants-food/burger-king-spore-buy-1-get-1-free-mint-soft-serve-promo-code-until-17-dec-311113/"
+      },
+      "brand": "Burger King",
+      "expires_at": "2026-12-17",
+      "upcoming": false,
+      "starts_at": "",
+      "first_seen": "2026-12-15",
+      "spotlight": true,
+      "image": "images/deals/burger-king-s-pore-buy-1-get-1-free-mint-soft-serve-promo-co.jpg"
+    },
+    {
+      "id": "expired-soup-restaurant-50-off-ah-kon-ah-por-ginger-fried-ri",
+      "title": "(EXPIRED) Soup Restaurant 50% Off Ah Kon / Ah Por Ginger Fried Rice at $8.45 on 15 Dec 2026",
+      "store": "(EXPIRED) Soup Restaurant 50%",
+      "categories": [
+        "food"
+      ],
+      "icon": "🍜",
+      "badges": [
+        {
+          "type": "discount",
+          "label": "50% OFF"
+        }
+      ],
+      "access": {
+        "type": "easy",
+        "label": "See source for how to redeem"
+      },
+      "desc": "One-day-only dine-in treat at five selected outlets",
+      "expiry": "Ends 15 Dec",
+      "heat": 130,
+      "url": "https://singpromos.com/dining-restaurants-food/soup-restaurant-50-off-ah-kon-ah-por-ginger-fried-rice-at-8-45-on-15-dec-2026-311108/",
+      "source": {
+        "name": "SINGPromos",
+        "url": "https://singpromos.com/dining-restaurants-food/soup-restaurant-50-off-ah-kon-ah-por-ginger-fried-rice-at-8-45-on-15-dec-2026-311108/"
+      },
+      "expires_at": "2026-12-15",
+      "upcoming": false,
+      "starts_at": "",
+      "first_seen": "2026-12-15",
+      "image": "images/deals/expired-soup-restaurant-50-off-ah-kon-ah-por-ginger-fried-ri.jpg"
+    },
+    {
+      "id": "uss-has-1-for-1-tickets-for-safra-members-hometeamns-members",
+      "title": "USS Has 1-For-1 Tickets For SAFRA Members, HomeTeamNS Members & Servicemen Till End-Dec 2026 - TheSmartLocal",
+      "store": "Universal Studios Singapore",
+      "categories": [
+        "entertainment"
+      ],
+      "icon": "🎮",
+      "badges": [
+        {
+          "type": "new",
+          "label": "UNIVERSAL STUDIOS SINGAPORE"
+        },
+        {
+          "type": "discount",
+          "label": "1-FOR-1"
+        }
+      ],
+      "access": {
+        "type": "app",
+        "label": "App or membership may be needed"
+      },
+      "desc": "USS Has 1-For-1 Tickets For SAFRA Members, HomeTeamNS Members & Servicemen Till End-Dec 2026 TheSmartLocal",
+      "expiry": "Check link for dates",
+      "heat": 90,
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNOUozN0JVOHV3QzF6YlkwcUl4bFYwcjZfMUxZMVQwd2tISlh0dXliSGVSZ1pIbVd5UEYxWU5xck5kS0RqRHBhZVFRejdUNG96dHF5My1VRUNhZXpleEhQcW1XNWVzQzE4Uy1jMmxURUY2OHRQMTA1WWZVWHp6bWFVbdIBhgFBVV95cUxQRXBnZmhBN2tVZGZ5WjhoTmdid0Nnb0NEcnlWWDJEU05UWmVmYkdTWFBMaGpaX3VVdmkzTkhMYU9PbU1YMVc1NWRHOUhPeXJUZ19qSUppYmZFNlR6dVVVcmttRmZmT2hzS3o1X3E0UGdIWHhoalM3Sy1BdzB0bXJoOG4yZW5DUQ?oc=5",
+      "source": {
+        "name": "TheSmartLocal",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNOUozN0JVOHV3QzF6YlkwcUl4bFYwcjZfMUxZMVQwd2tISlh0dXliSGVSZ1pIbVd5UEYxWU5xck5kS0RqRHBhZVFRejdUNG96dHF5My1VRUNhZXpleEhQcW1XNWVzQzE4Uy1jMmxURUY2OHRQMTA1WWZVWHp6bWFVbdIBhgFBVV95cUxQRXBnZmhBN2tVZGZ5WjhoTmdid0Nnb0NEcnlWWDJEU05UWmVmYkdTWFBMaGpaX3VVdmkzTkhMYU9PbU1YMVc1NWRHOUhPeXJUZ19qSUppYmZFNlR6dVVVcmttRmZmT2hzS3o1X3E0UGdIWHhoalM3Sy1BdzB0bXJoOG4yZW5DUQ?oc=5"
+      },
+      "brand": "Universal Studios Singapore",
+      "expires_at": "",
+      "upcoming": false,
+      "starts_at": "",
+      "first_seen": "2026-12-15"
+    },
+    {
+      "id": "harvey-norman-factory-outlet-s-biggest-price-smash-ever-has-",
+      "title": "Harvey Norman Factory Outlet's Biggest Price Smash Ever Has Up To 80% Off Dyson, Ninja & More - Uchify",
+      "store": "Harvey Norman",
+      "categories": [
+        "home"
+      ],
+      "icon": "🏠",
+      "badges": [
+        {
+          "type": "new",
+          "label": "HARVEY NORMAN"
+        },
+        {
+          "type": "discount",
+          "label": "80% OFF"
+        }
+      ],
+      "access": {
+        "type": "easy",
+        "label": "See source for how to redeem"
+      },
+      "desc": "Harvey Norman Factory Outlet's Biggest Price Smash Ever Has Up To 80% Off Dyson, Ninja & More Uchify",
+      "expiry": "Check link for dates",
+      "heat": 90,
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9iSndINmV2QXBHSkY2UFZkVmFaOXVGN2dpZ0VVT2Y3eE05TFAwRmFTaDd0c045eWZXUlliUWl3cy1HTFhuU1JoNnJ1MkFudTlVd2pQV0s2bzY4b3BXMjRkOXdsODcxS2ZhdVE?oc=5",
+      "source": {
+        "name": "Uchify",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9iSndINmV2QXBHSkY2UFZkVmFaOXVGN2dpZ0VVT2Y3eE05TFAwRmFTaDd0c045eWZXUlliUWl3cy1HTFhuU1JoNnJ1MkFudTlVd2pQV0s2bzY4b3BXMjRkOXdsODcxS2ZhdVE?oc=5"
+      },
+      "brand": "Harvey Norman",
+      "expires_at": "",
+      "upcoming": false,
+      "starts_at": "",
+      "first_seen": "2026-12-15"
+    },
+    {
+      "id": "burger-king-gives-away-100000-free-snoopy-holiday-beanies-cw",
+      "title": "Burger King Gives Away 100000 Free Snoopy Holiday Beanies - cwibc.co.id",
+      "store": "Burger King",
+      "categories": [
+        "travel"
+      ],
+      "icon": "✈️",
+      "badges": [
+        {
+          "type": "new",
+          "label": "BURGER KING"
+        },
+        {
+          "type": "free",
+          "label": "FREE"
+        }
+      ],
+      "access": {
+        "type": "easy",
+        "label": "See source for how to redeem"
+      },
+      "desc": "Burger King Gives Away 100000 Free Snoopy Holiday Beanies cwibc.co.id",
+      "expiry": "Check link for dates",
+      "heat": 90,
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBKQXV3VTVGakgwSGN1Y1hHRjJ4b1BGMkFGdmZOMWxmbkFCcEhpSVFOOVI1OFBGcjc3X0VHTG9JVGk3eUxQdml2SzFBaGRUc1h4S1R5TVBmdnZRVDh3U0RZSE1XeF9WYXZ6?oc=5",
+      "source": {
+        "name": "cwibc.co.id",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBKQXV3VTVGakgwSGN1Y1hHRjJ4b1BGMkFGdmZOMWxmbkFCcEhpSVFOOVI1OFBGcjc3X0VHTG9JVGk3eUxQdml2SzFBaGRUc1h4S1R5TVBmdnZRVDh3U0RZSE1XeF9WYXZ6?oc=5"
+      },
+      "brand": "Burger King",
+      "expires_at": "",
+      "upcoming": false,
+      "starts_at": "",
+      "first_seen": "2026-12-15"
+    },
     {
       "id": "big-bad-wolf-books-wolf-den-sale-in-jb-malaysia-with-books-f",
       "title": "Big Bad Wolf Books Wolf Den Sale in JB Malaysia with Books from RM1, 16 – 20 Dec 2026",
@@ -183,7 +364,7 @@
       },
       "desc": "Free admission, bestselling fiction at RM5 and extended shopping hours until midnight",
       "expiry": "Ends 20 Dec",
-      "heat": 125,
+      "heat": 115,
       "url": "https://singpromos.com/warehouse-sales/big-bad-wolf-books-wolf-den-sale-in-jb-malaysia-with-books-from-rm1-16-20-dec-2026-311083/",
       "source": {
         "name": "SINGPromos",
@@ -193,8 +374,7 @@
       "upcoming": true,
       "starts_at": "2026-12-16",
       "first_seen": "2026-12-14",
-      "image": "images/deals/big-bad-wolf-books-wolf-den-sale-in-jb-malaysia-with-books-f.jpg",
-      "spotlight": true
+      "image": "images/deals/big-bad-wolf-books-wolf-den-sale-in-jb-malaysia-with-books-f.jpg"
     },
     {
       "id": "pcloud-up-to-61-off-family-lifetime-plans-and-3in1-bundle-ti",
@@ -216,7 +396,7 @@
       },
       "desc": "One payment, private cloud storage for up to five people and no recurring subscription fees.",
       "expiry": "Ends 29 Dec",
-      "heat": 120,
+      "heat": 110,
       "url": "https://singpromos.com/computers-pc/pcloud-up-to-61-off-family-lifetime-plans-and-3in1-bundle-till-29-dec-2026-311073/",
       "source": {
         "name": "SINGPromos",
@@ -248,7 +428,7 @@
       },
       "desc": "Party-ready pizzas, wings and more, with delivery or self-collection available",
       "expiry": "Check link for dates",
-      "heat": 115,
+      "heat": 105,
       "url": "https://singpromos.com/dining-restaurants-food/pizza-hut-spore-offers-10-off-christmas-and-nye-advance-orders-with-min-50-spend-311097/",
       "source": {
         "name": "SINGPromos",
@@ -280,7 +460,7 @@
       },
       "desc": "Six-month deposits from S$20,000 continue to earn 2.20% p.a., with placements starting from S$500",
       "expiry": "Ongoing",
-      "heat": 110,
+      "heat": 100,
       "url": "https://singpromos.com/banks-credit-cards/bank-of-china-spore-latest-sgd-time-deposit-offers-up-to-2-25-p-a-from-14-dec-2026-311091/",
       "source": {
         "name": "SINGPromos",
@@ -348,7 +528,7 @@
       },
       "desc": "Build a 74-piece miniature coffeehouse with a Bearista, tiny coffee cups and a display case",
       "expiry": "Ongoing",
-      "heat": 130,
+      "heat": 125,
       "url": "https://singpromos.com/household/starbucks-spore-launches-adorable-s35-90-mini-store-set-for-30th-anniversary-from-14-dec-2026-311019/",
       "source": {
         "name": "SINGPromos",
@@ -394,39 +574,6 @@
       "image": "images/deals/gog-com-winter-sale-drm-free-game-deals-end-3-jan-2027.jpg"
     },
     {
-      "id": "singapore-airlines-offers-economy-sale-fares-from-s-188-book",
-      "title": "Singapore Airlines Offers Economy Sale Fares from S$188, Book by 24 Dec 2026, Travel Jan-May 2027",
-      "store": "Singapore Airlines",
-      "categories": [
-        "travel"
-      ],
-      "icon": "✈️",
-      "badges": [
-        {
-          "type": "new",
-          "label": "SINGAPORE AIRLINES"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "See source for how to redeem"
-      },
-      "desc": "36 destinations to explore, with outbound travel from January to May 2027",
-      "expiry": "Ends 24 Dec",
-      "heat": 110,
-      "url": "https://singpromos.com/airlines-flights/singapore-airlines-offers-economy-sale-fares-from-s188-book-by-24-dec-2026-travel-jan-may-2027-310955/",
-      "source": {
-        "name": "SINGPromos",
-        "url": "https://singpromos.com/airlines-flights/singapore-airlines-offers-economy-sale-fares-from-s188-book-by-24-dec-2026-travel-jan-may-2027-310955/"
-      },
-      "brand": "Singapore Airlines",
-      "expires_at": "2026-12-24",
-      "upcoming": false,
-      "starts_at": "",
-      "first_seen": "2026-12-11",
-      "image": "images/deals/singapore-airlines-offers-economy-sale-fares-from-s-188-book.jpg"
-    },
-    {
       "id": "nike-singapore-end-of-season-sale-adds-further-markdowns-wit",
       "title": "Nike Singapore End of Season Sale Adds Further Markdowns with Extra 30% OFF Till April 26 - Great Deals Singapore",
       "store": "Nike",
@@ -461,42 +608,6 @@
       "upcoming": false,
       "starts_at": "",
       "first_seen": "2026-12-08"
-    },
-    {
-      "id": "burger-king-singapore-drops-6-free-snoopy-toys-with-king-jr-",
-      "title": "Burger King Singapore Drops 6 FREE Snoopy Toys With King Jr. Meals — Collect a New Design Every Week! - MoneyDigest",
-      "store": "Burger King",
-      "categories": [
-        "food"
-      ],
-      "icon": "🍜",
-      "badges": [
-        {
-          "type": "new",
-          "label": "BURGER KING"
-        },
-        {
-          "type": "free",
-          "label": "FREE"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "See source for how to redeem"
-      },
-      "desc": "Burger King Singapore Drops 6 FREE Snoopy Toys With King Jr. Meals — Collect a New Design Every Week! MoneyDigest",
-      "expiry": "Check link for dates",
-      "heat": 90,
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWWxPbEQ5a1JDRTZ2U2IwcUN2SUdadnJYLV9aOEVUUDRqTjJOQ1pKY1lPN2lscTBlRDdkRGhRX0d0S3ZITUVoSWhxa1lMbHg4a3RrMTRuTE5ORTk4TDMwcWtET1lFVXU3VWRBcW4xLW44MGhPYlZKWnpLc3c1eTRNbmJYdm9LYVNzd2l4LVlCaWpXb18ycUpVQWVDc1RkN2w3Y3lpVU9vWXdfalY1VU9CUkNuRVZLRlAyVWs3NW9jU043NFU?oc=5",
-      "source": {
-        "name": "MoneyDigest",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWWxPbEQ5a1JDRTZ2U2IwcUN2SUdadnJYLV9aOEVUUDRqTjJOQ1pKY1lPN2lscTBlRDdkRGhRX0d0S3ZITUVoSWhxa1lMbHg4a3RrMTRuTE5ORTk4TDMwcWtET1lFVXU3VWRBcW4xLW44MGhPYlZKWnpLc3c1eTRNbmJYdm9LYVNzd2l4LVlCaWpXb18ycUpVQWVDc1RkN2w3Y3lpVU9vWXdfalY1VU9CUkNuRVZLRlAyVWs3NW9jU043NFU?oc=5"
-      },
-      "brand": "Burger King",
-      "expires_at": "",
-      "upcoming": false,
-      "starts_at": "",
-      "first_seen": "2026-12-01"
     },
     {
       "id": "1-for-1-brewerkz-draft-beers-at-the-singapore-zoo-entrance-7",
@@ -571,40 +682,40 @@
       "first_seen": "2026-11-24"
     },
     {
-      "id": "rextrix-launches-the-world-s-first-free-ai-native-mini-game-",
-      "title": "REXTRIX LAUNCHES THE WORLD'S FIRST FREE AI-NATIVE MINI-GAME PLATFORM AT SUPER AI 2026, NAMES JOÃO PEDRO BRAND AMBASSADOR",
-      "store": "Pedro",
+      "id": "muji-online-exclusive-sale-just-dropped-with-up-to-40-off-ho",
+      "title": "MUJI Online Exclusive Sale Just Dropped with Up to 40% OFF Home and Living Picks Till April 30 - Great Deals Singapore",
+      "store": "Muji",
       "categories": [
-        "fashion"
+        "home"
       ],
-      "icon": "👗",
+      "icon": "🏠",
       "badges": [
         {
           "type": "new",
-          "label": "PEDRO"
+          "label": "MUJI"
         },
         {
-          "type": "free",
-          "label": "FREE"
+          "type": "discount",
+          "label": "40% OFF"
         }
       ],
       "access": {
         "type": "easy",
-        "label": "See source for how to redeem"
+        "label": "Online — see source link to claim"
       },
-      "desc": "REXTRIX LAUNCHES THE WORLD'S FIRST FREE AI-NATIVE MINI-GAME PLATFORM AT SUPER AI 2026, NAMES JOÃO PEDRO BRAND AMBASSADOR The Des Moines Register",
+      "desc": "MUJI Online Exclusive Sale Just Dropped with Up to 40% OFF Home and Living Picks Till April 30 Great Deals Singapore",
       "expiry": "Check link for dates",
       "heat": 90,
-      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOSVMwc2I4RDBZT0FuTUJkX3VWWVdFRnF2VEh0bHRKZ3RMZ0gzOEJlZTJTLS1MQlMzZ0d2TmlIbVBBREl1NjdXUWQ2NTV2QnBJN0lHd1VNMGtSbU41Qy1HM09PWERaRktCQkJYX2dkaXBIbkMzOXJMcG4yZGJsNDhjYkJHVVhQajVLMzZBckpEY0xHVllIcnNjdXd1dDZsczdQOHdZaFNBeGxjUy1MNmFPbmJtSnJuSjg0Z3VDSnpyZmdQMlk2Z0JkcFc1eDh6aWtNOW11enhEeEZnWUFGNjUxR01NNDRleFFBeFVvbVdFWEgzT3hvWk80LUdwWmhtX2E2ZDJUN0FkY3FuNUU?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQmdYcDBWZi15eFkxMnVGZ1Z5RGJYc2wyWEVMUVkwX3JqcjdJUEpjN2lfaXY3emxFRVVxei1CUm9BSWRzODVIdzdycHpGSVozcTVWSl9uZWhTdXVjMzFobWwwb3VRTWkxT1VYc2gwaGw4dkc0T3dTb0twUW9XdXk2ZW1oQkQ?oc=5",
       "source": {
-        "name": "The Des Moines Register",
-        "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOSVMwc2I4RDBZT0FuTUJkX3VWWVdFRnF2VEh0bHRKZ3RMZ0gzOEJlZTJTLS1MQlMzZ0d2TmlIbVBBREl1NjdXUWQ2NTV2QnBJN0lHd1VNMGtSbU41Qy1HM09PWERaRktCQkJYX2dkaXBIbkMzOXJMcG4yZGJsNDhjYkJHVVhQajVLMzZBckpEY0xHVllIcnNjdXd1dDZsczdQOHdZaFNBeGxjUy1MNmFPbmJtSnJuSjg0Z3VDSnpyZmdQMlk2Z0JkcFc1eDh6aWtNOW11enhEeEZnWUFGNjUxR01NNDRleFFBeFVvbVdFWEgzT3hvWk80LUdwWmhtX2E2ZDJUN0FkY3FuNUU?oc=5"
+        "name": "Great Deals Singapore",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQmdYcDBWZi15eFkxMnVGZ1Z5RGJYc2wyWEVMUVkwX3JqcjdJUEpjN2lfaXY3emxFRVVxei1CUm9BSWRzODVIdzdycHpGSVozcTVWSl9uZWhTdXVjMzFobWwwb3VRTWkxT1VYc2gwaGw4dkc0T3dTb0twUW9XdXk2ZW1oQkQ?oc=5"
       },
-      "brand": "Pedro",
+      "brand": "Muji",
       "expires_at": "",
       "upcoming": false,
       "starts_at": "",
-      "first_seen": "2026-11-24"
+      "first_seen": "2026-11-23"
     },
     {
       "id": "xiaomi-18-pro-at-singtel-is-the-free-redmi-pad-2-worth-it-da",
@@ -886,6 +997,38 @@
       },
       "brand": "Michael Kors",
       "heat": 375,
+      "first_seen": "2026-11-03",
+      "starts_at": "",
+      "upcoming": false
+    },
+    {
+      "id": "coach-bags-sale",
+      "title": "Designer leather bags on sale + free shipping",
+      "store": "Coach · Official online store",
+      "categories": [
+        "fashion"
+      ],
+      "icon": "👜",
+      "badges": [
+        {
+          "type": "discount",
+          "label": "SALE + FREE SHIP"
+        }
+      ],
+      "access": {
+        "type": "easy",
+        "label": "Online — free shipping for a limited time"
+      },
+      "desc": "Coach Singapore's official leather bag sale — exclusive deals on handbags and signature styles, with free shipping for a limited time. New customers get 10% off their first order with code HELLO10.",
+      "expiry": "While stocks last",
+      "expires_at": "",
+      "url": "https://singapore.coach.com/sales/bags.html",
+      "source": {
+        "name": "Coach Singapore",
+        "url": "https://singapore.coach.com/sales/bags.html"
+      },
+      "brand": "Coach",
+      "heat": 370,
       "first_seen": "2026-11-03",
       "starts_at": "",
       "upcoming": false
@@ -1285,8 +1428,7 @@
       "first_seen": "2026-07-05",
       "expires_at": "2027-07-10",
       "upcoming": false,
-      "starts_at": "",
-      "status": "claimed"
+      "starts_at": ""
     },
     {
       "id": "gaincity-jul-voucher",
@@ -1352,8 +1494,7 @@
       "expires_at": "2027-07-31",
       "upcoming": false,
       "starts_at": "",
-      "image": "images/deals/challenger-ms365.jpg",
-      "status": "claimed"
+      "image": "images/deals/challenger-ms365.jpg"
     },
     {
       "id": "courts-get7",
