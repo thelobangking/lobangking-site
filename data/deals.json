@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "categories": [
     {
       "id": "all",
@@ -116,11 +116,9 @@
     "4Fingers",
     "Adidas",
     "BEST Denki",
-    "Best Denki",
     "BreadTalk",
     "Burger King",
     "Challenger",
-    "Coach",
     "Cotton On",
     "Courts",
     "Decathlon",
@@ -203,38 +201,6 @@
       "first_seen": "2026-12-15",
       "image": "images/deals/burger-king-s-pore-buy-1-get-1-free-mint-soft-serve-promo-co.jpg",
       "spotlight": true
-    },
-    {
-      "id": "expired-soup-restaurant-50-off-ah-kon-ah-por-ginger-fried-ri",
-      "title": "(EXPIRED) Soup Restaurant 50% Off Ah Kon / Ah Por Ginger Fried Rice at $8.45 on 15 Dec 2026",
-      "store": "(EXPIRED) Soup Restaurant 50%",
-      "categories": [
-        "food"
-      ],
-      "icon": "🍜",
-      "badges": [
-        {
-          "type": "discount",
-          "label": "50% OFF"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "See source for how to redeem"
-      },
-      "desc": "One-day-only dine-in treat at five selected outlets",
-      "expiry": "Ends 15 Dec",
-      "heat": 130,
-      "url": "https://singpromos.com/dining-restaurants-food/soup-restaurant-50-off-ah-kon-ah-por-ginger-fried-rice-at-8-45-on-15-dec-2026-311108/",
-      "source": {
-        "name": "SINGPromos",
-        "url": "https://singpromos.com/dining-restaurants-food/soup-restaurant-50-off-ah-kon-ah-por-ginger-fried-rice-at-8-45-on-15-dec-2026-311108/"
-      },
-      "expires_at": "2026-12-15",
-      "upcoming": false,
-      "starts_at": "",
-      "first_seen": "2026-12-15",
-      "image": "images/deals/expired-soup-restaurant-50-off-ah-kon-ah-por-ginger-fried-ri.jpg"
     },
     {
       "id": "uss-has-1-for-1-tickets-for-safra-members-hometeamns-members",
@@ -1289,42 +1255,6 @@
         "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNR3VLcGZzNHZjbmtveWxOS2ppc2J0cGp5LVpDZEwzX085YWVZaW9sbFk4bVVpSlhNRC0wN3BiQnNxaV9IT3lFUFZsZ2pmeXZvZVFzcHVGd251Qk5sZHExdFctejUtdkFNZ04yYUV1dDJHNWFmOS1fNUFLa0ZtM09TNTVIM3poQ0dNWkFKWGVnZGlNVnBCZXc?oc=5"
       },
       "brand": "Universal Studios Singapore",
-      "expires_at": "",
-      "upcoming": false,
-      "starts_at": "",
-      "first_seen": "2026-10-31"
-    },
-    {
-      "id": "best-denki-the-grand-electrical-fair-26-27-top-electronics-d",
-      "title": "Best Denki The Grand Electrical Fair 26/27: Top electronics deals, free gifts with purchase, lucky draw, and more - The ",
-      "store": "Best Denki",
-      "categories": [
-        "electronics"
-      ],
-      "icon": "💻",
-      "badges": [
-        {
-          "type": "new",
-          "label": "BEST DENKI"
-        },
-        {
-          "type": "free",
-          "label": "FREE"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "See source for how to redeem"
-      },
-      "desc": "Best Denki The Grand Electrical Fair 26/27: Top electronics deals, free gifts with purchase, lucky draw, and more The Straits Times",
-      "expiry": "Check link for dates",
-      "heat": 90,
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUlk5VWtwdlBUTDNYS3hFWGI5QmkyNjJhV1I3ZWplVzhYVnhaUHBpay16WGEtTlNyakZCM0RFUjhPTzRNQ0sta1M4SzI5aUpWMi1nWVUxYXlEZUNmQ29mQXRwb2kyOUZqVExQRG5tUUEyR002dkpjdVZxSktKbi11NFFwcEdoWHM?oc=5",
-      "source": {
-        "name": "The Straits Times",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUlk5VWtwdlBUTDNYS3hFWGI5QmkyNjJhV1I3ZWplVzhYVnhaUHBpay16WGEtTlNyakZCM0RFUjhPTzRNQ0sta1M4SzI5aUpWMi1nWVUxYXlEZUNmQ29mQXRwb2kyOUZqVExQRG5tUUEyR002dkpjdVZxSktKbi11NFFwcEdoWHM?oc=5"
-      },
-      "brand": "Best Denki",
       "expires_at": "",
       "upcoming": false,
       "starts_at": "",
