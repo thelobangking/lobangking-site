@@ -116,12 +116,15 @@
     "4Fingers",
     "Adidas",
     "BEST Denki",
+    "Best Denki",
     "BreadTalk",
     "Burger King",
     "Challenger",
+    "Coach",
     "Cotton On",
     "Courts",
     "Decathlon",
+    "Don Don Donki",
     "Eu Yan Sang",
     "GOLDLION",
     "Gain City",
@@ -141,7 +144,6 @@
     "Popeyes",
     "Punggol GRC",
     "REFASH",
-    "Razer",
     "SUKIYA",
     "SUSHIRO",
     "Shihlin",
@@ -155,11 +157,148 @@
     "Uniqlo",
     "Universal Studios Singapore",
     "Welcia",
-    "Xiaomi",
     "Yellow Ribbon",
     "Zenyum"
   ],
   "deals": [
+    {
+      "id": "best-denki-warehouse-clearance-sale-with-up-to-90-off-until-",
+      "title": "Best Denki Warehouse Clearance Sale with Up to 90% Off until 20 Dec 2026",
+      "store": "Best Denki",
+      "categories": [
+        "transport"
+      ],
+      "icon": "🚗",
+      "badges": [
+        {
+          "type": "new",
+          "label": "BEST DENKI"
+        },
+        {
+          "type": "discount",
+          "label": "90% OFF"
+        }
+      ],
+      "access": {
+        "type": "easy",
+        "label": "See source for how to redeem"
+      },
+      "desc": "Daily flash deals, IT accessories from $1 and bargains in a new air-conditioned venue",
+      "expiry": "Ends 20 Dec",
+      "heat": 175,
+      "url": "https://singpromos.com/warehouse-sales/best-denki-warehouse-clearance-sale-with-up-to-90-off-until-20-dec-2026-311152/",
+      "source": {
+        "name": "SINGPromos",
+        "url": "https://singpromos.com/warehouse-sales/best-denki-warehouse-clearance-sale-with-up-to-90-off-until-20-dec-2026-311152/"
+      },
+      "brand": "Best Denki",
+      "expires_at": "2026-12-20",
+      "upcoming": false,
+      "starts_at": "",
+      "first_seen": "2026-12-16",
+      "spotlight": true,
+      "image": "images/deals/best-denki-warehouse-clearance-sale-with-up-to-90-off-until-.jpg"
+    },
+    {
+      "id": "7-eleven-s-pore-new-1-deals-twisties-snickers-pretz-more-til",
+      "title": "7-Eleven S’pore New $1 Deals – Twisties, Snickers, Pretz & More – Till 29 Dec 2026",
+      "store": "7-Eleven",
+      "categories": [
+        "food"
+      ],
+      "icon": "🍜",
+      "badges": [
+        {
+          "type": "new",
+          "label": "NEW"
+        }
+      ],
+      "access": {
+        "type": "easy",
+        "label": "See source for how to redeem"
+      },
+      "desc": "Save up to 55% on selected treats, with more refreshing beverage bargains from $1.20.",
+      "expiry": "Ends 29 Dec",
+      "heat": 110,
+      "url": "https://singpromos.com/dining-restaurants-food/7-eleven-spore-new-1-deals-twisties-snickers-pretz-more-till-29-dec-2026-311137/",
+      "source": {
+        "name": "SINGPromos",
+        "url": "https://singpromos.com/dining-restaurants-food/7-eleven-spore-new-1-deals-twisties-snickers-pretz-more-till-29-dec-2026-311137/"
+      },
+      "expires_at": "2026-12-29",
+      "upcoming": false,
+      "starts_at": "",
+      "first_seen": "2026-12-16",
+      "image": "images/deals/7-eleven-s-pore-new-1-deals-twisties-snickers-pretz-more-til.jpg"
+    },
+    {
+      "id": "7-eleven-s-pore-ice-cream-deals-3-for-10-magnum-2-for-3-50-c",
+      "title": "7-Eleven S’pore Ice Cream Deals 3-for-$10 Magnum, 2-for-$3.50 Cornetto & More till 12 Jan",
+      "store": "7-Eleven",
+      "categories": [
+        "food"
+      ],
+      "icon": "🍜",
+      "badges": [
+        {
+          "type": "new",
+          "label": "NEW"
+        }
+      ],
+      "access": {
+        "type": "easy",
+        "label": "See source for how to redeem"
+      },
+      "desc": "Save up to 45%, with frozen treats from $1 each on multi-buy and exclusive Dubai-style Magnum",
+      "expiry": "Ends 12 Jan",
+      "heat": 105,
+      "url": "https://singpromos.com/dining-restaurants-food/7-eleven-spore-ice-cream-deals-3-for-10-magnum-2-for-3-50-cornetto-more-till-12-jan-311132/",
+      "source": {
+        "name": "SINGPromos",
+        "url": "https://singpromos.com/dining-restaurants-food/7-eleven-spore-ice-cream-deals-3-for-10-magnum-2-for-3-50-cornetto-more-till-12-jan-311132/"
+      },
+      "expires_at": "2027-01-12",
+      "upcoming": false,
+      "starts_at": "",
+      "first_seen": "2026-12-16",
+      "image": "images/deals/7-eleven-s-pore-ice-cream-deals-3-for-10-magnum-2-for-3-50-c.jpg"
+    },
+    {
+      "id": "best-denki-warehouse-stock-clearance-has-up-to-90-off-tvs-la",
+      "title": "BEST Denki Warehouse Stock Clearance Has Up to 90% Off TVs, Laptops, Smartphones, Headphones & More - MoneyDigest",
+      "store": "Best Denki",
+      "categories": [
+        "electronics"
+      ],
+      "icon": "💻",
+      "badges": [
+        {
+          "type": "new",
+          "label": "BEST DENKI"
+        },
+        {
+          "type": "discount",
+          "label": "90% OFF"
+        }
+      ],
+      "access": {
+        "type": "easy",
+        "label": "See source for how to redeem"
+      },
+      "desc": "BEST Denki Warehouse Stock Clearance Has Up to 90% Off TVs, Laptops, Smartphones, Headphones & More MoneyDigest",
+      "expiry": "Check link for dates",
+      "heat": 90,
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWU9jZERGdFlJeWN5bksteUtDTEVHNVpnTjFJYS0zTU91dXhISkdGR3VIRGkyUzVxQWVncFRxVHdvRTZfc3pnb1o0MUVnWmhIQUlhcjd0WWxORWZPeHpWRGJBQTgzV0c4THJnUW1yWHVva3RmdkFQU2VOMUE0RnF6ekx5LTNZLUNVTDByaDN4WXpqUEhoWHpocWVYQU0tTFE3VFZEbV9jSDkyNl9tdnh1S1ZIeGRqdGRQZFloUjd3?oc=5",
+      "source": {
+        "name": "MoneyDigest",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWU9jZERGdFlJeWN5bksteUtDTEVHNVpnTjFJYS0zTU91dXhISkdGR3VIRGkyUzVxQWVncFRxVHdvRTZfc3pnb1o0MUVnWmhIQUlhcjd0WWxORWZPeHpWRGJBQTgzV0c4THJnUW1yWHVva3RmdkFQU2VOMUE0RnF6ekx5LTNZLUNVTDByaDN4WXpqUEhoWHpocWVYQU0tTFE3VFZEbV9jSDkyNl9tdnh1S1ZIeGRqdGRQZFloUjd3?oc=5"
+      },
+      "brand": "Best Denki",
+      "expires_at": "",
+      "upcoming": false,
+      "starts_at": "",
+      "first_seen": "2026-12-16"
+    },
     {
       "id": "burger-king-s-pore-buy-1-get-1-free-mint-soft-serve-promo-co",
       "title": "Burger King S’pore Buy-1-Get-1-Free Mint Soft Serve Promo Code until 17 Dec",
@@ -188,7 +327,7 @@
       },
       "desc": "Just 95 cents per cone with a festive promo code redeemable at kiosks or via the BK app",
       "expiry": "Ends 17 Dec",
-      "heat": 175,
+      "heat": 160,
       "url": "https://singpromos.com/dining-restaurants-food/burger-king-spore-buy-1-get-1-free-mint-soft-serve-promo-code-until-17-dec-311113/",
       "source": {
         "name": "SINGPromos",
@@ -199,8 +338,7 @@
       "upcoming": false,
       "starts_at": "",
       "first_seen": "2026-12-15",
-      "image": "images/deals/burger-king-s-pore-buy-1-get-1-free-mint-soft-serve-promo-co.jpg",
-      "spotlight": true
+      "image": "images/deals/burger-king-s-pore-buy-1-get-1-free-mint-soft-serve-promo-co.jpg"
     },
     {
       "id": "uss-has-1-for-1-tickets-for-safra-members-hometeamns-members",
@@ -275,42 +413,6 @@
       "first_seen": "2026-12-15"
     },
     {
-      "id": "burger-king-gives-away-100000-free-snoopy-holiday-beanies-cw",
-      "title": "Burger King Gives Away 100000 Free Snoopy Holiday Beanies - cwibc.co.id",
-      "store": "Burger King",
-      "categories": [
-        "travel"
-      ],
-      "icon": "✈️",
-      "badges": [
-        {
-          "type": "new",
-          "label": "BURGER KING"
-        },
-        {
-          "type": "free",
-          "label": "FREE"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "See source for how to redeem"
-      },
-      "desc": "Burger King Gives Away 100000 Free Snoopy Holiday Beanies cwibc.co.id",
-      "expiry": "Check link for dates",
-      "heat": 90,
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBKQXV3VTVGakgwSGN1Y1hHRjJ4b1BGMkFGdmZOMWxmbkFCcEhpSVFOOVI1OFBGcjc3X0VHTG9JVGk3eUxQdml2SzFBaGRUc1h4S1R5TVBmdnZRVDh3U0RZSE1XeF9WYXZ6?oc=5",
-      "source": {
-        "name": "cwibc.co.id",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBKQXV3VTVGakgwSGN1Y1hHRjJ4b1BGMkFGdmZOMWxmbkFCcEhpSVFOOVI1OFBGcjc3X0VHTG9JVGk3eUxQdml2SzFBaGRUc1h4S1R5TVBmdnZRVDh3U0RZSE1XeF9WYXZ6?oc=5"
-      },
-      "brand": "Burger King",
-      "expires_at": "",
-      "upcoming": false,
-      "starts_at": "",
-      "first_seen": "2026-12-15"
-    },
-    {
       "id": "big-bad-wolf-books-wolf-den-sale-in-jb-malaysia-with-books-f",
       "title": "Big Bad Wolf Books Wolf Den Sale in JB Malaysia with Books from RM1, 16 – 20 Dec 2026",
       "store": "Big Bad Wolf Books",
@@ -330,14 +432,14 @@
       },
       "desc": "Free admission, bestselling fiction at RM5 and extended shopping hours until midnight",
       "expiry": "Ends 20 Dec",
-      "heat": 115,
+      "heat": 105,
       "url": "https://singpromos.com/warehouse-sales/big-bad-wolf-books-wolf-den-sale-in-jb-malaysia-with-books-from-rm1-16-20-dec-2026-311083/",
       "source": {
         "name": "SINGPromos",
         "url": "https://singpromos.com/warehouse-sales/big-bad-wolf-books-wolf-den-sale-in-jb-malaysia-with-books-from-rm1-16-20-dec-2026-311083/"
       },
       "expires_at": "2026-12-20",
-      "upcoming": true,
+      "upcoming": false,
       "starts_at": "2026-12-16",
       "first_seen": "2026-12-14",
       "image": "images/deals/big-bad-wolf-books-wolf-den-sale-in-jb-malaysia-with-books-f.jpg"
@@ -362,7 +464,7 @@
       },
       "desc": "One payment, private cloud storage for up to five people and no recurring subscription fees.",
       "expiry": "Ends 29 Dec",
-      "heat": 110,
+      "heat": 100,
       "url": "https://singpromos.com/computers-pc/pcloud-up-to-61-off-family-lifetime-plans-and-3in1-bundle-till-29-dec-2026-311073/",
       "source": {
         "name": "SINGPromos",
@@ -394,7 +496,7 @@
       },
       "desc": "Party-ready pizzas, wings and more, with delivery or self-collection available",
       "expiry": "Check link for dates",
-      "heat": 105,
+      "heat": 95,
       "url": "https://singpromos.com/dining-restaurants-food/pizza-hut-spore-offers-10-off-christmas-and-nye-advance-orders-with-min-50-spend-311097/",
       "source": {
         "name": "SINGPromos",
@@ -426,7 +528,7 @@
       },
       "desc": "Six-month deposits from S$20,000 continue to earn 2.20% p.a., with placements starting from S$500",
       "expiry": "Ongoing",
-      "heat": 100,
+      "heat": 90,
       "url": "https://singpromos.com/banks-credit-cards/bank-of-china-spore-latest-sgd-time-deposit-offers-up-to-2-25-p-a-from-14-dec-2026-311091/",
       "source": {
         "name": "SINGPromos",
@@ -494,7 +596,7 @@
       },
       "desc": "Build a 74-piece miniature coffeehouse with a Bearista, tiny coffee cups and a display case",
       "expiry": "Ongoing",
-      "heat": 125,
+      "heat": 115,
       "url": "https://singpromos.com/household/starbucks-spore-launches-adorable-s35-90-mini-store-set-for-30th-anniversary-from-14-dec-2026-311019/",
       "source": {
         "name": "SINGPromos",
@@ -527,7 +629,7 @@
       },
       "desc": "Over 9,000 discounts, including savings of up to 80% on selected Square Enix favourites",
       "expiry": "Ends 3 Jan",
-      "heat": 100,
+      "heat": 90,
       "url": "https://singpromos.com/video-games/gog-com-winter-sale-drm-free-game-deals-end-3-jan-2027-311011/",
       "source": {
         "name": "SINGPromos",
@@ -684,42 +786,6 @@
       "first_seen": "2026-11-23"
     },
     {
-      "id": "xiaomi-18-pro-at-singtel-is-the-free-redmi-pad-2-worth-it-da",
-      "title": "Xiaomi 18 Pro at Singtel: Is the Free REDMI Pad 2 Worth It? - DANAMIC",
-      "store": "Xiaomi",
-      "categories": [
-        "electronics"
-      ],
-      "icon": "💻",
-      "badges": [
-        {
-          "type": "new",
-          "label": "XIAOMI"
-        },
-        {
-          "type": "free",
-          "label": "FREE"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "See source for how to redeem"
-      },
-      "desc": "Xiaomi 18 Pro at Singtel: Is the Free REDMI Pad 2 Worth It? DANAMIC",
-      "expiry": "Check link for dates",
-      "heat": 90,
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUTAzSGJKZTd6MXE0UEVHRjZSTE5rV1NNamdlSEdjUXhlY3VsUkUzU2tmTUl6Ti02UE42NWVkNTJ2Rmk4MVFOTWtmbmVYYnByMXcxZ3FQZ2NGUXlOcm5HMWpfdG1zMDN5eU5kRXpibkZGUi10YzN0Q0FpbDhHZ3ZfdllBaXFZejFnaDEzNmNIOW5hTkU?oc=5",
-      "source": {
-        "name": "DANAMIC",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUTAzSGJKZTd6MXE0UEVHRjZSTE5rV1NNamdlSEdjUXhlY3VsUkUzU2tmTUl6Ti02UE42NWVkNTJ2Rmk4MVFOTWtmbmVYYnByMXcxZ3FQZ2NGUXlOcm5HMWpfdG1zMDN5eU5kRXpibkZGUi10YzN0Q0FpbDhHZ3ZfdllBaXFZejFnaDEzNmNIOW5hTkU?oc=5"
-      },
-      "brand": "Xiaomi",
-      "expires_at": "",
-      "upcoming": false,
-      "starts_at": "",
-      "first_seen": "2026-11-23"
-    },
-    {
       "id": "uniqlo-singapore-giving-away-free-mini-fleece-jacket-charms-",
       "title": "UNIQLO Singapore Giving Away FREE Mini Fleece Jacket Charms and Travel Bags From Nov 20 - Great Deals Singapore",
       "store": "Uniqlo",
@@ -756,40 +822,40 @@
       "first_seen": "2026-11-17"
     },
     {
-      "id": "razer-gaming-headphones-now-31-off-hardwarezone",
-      "title": "Razer Gaming Headphones Now 31% Off - HardwareZone",
-      "store": "Razer",
+      "id": "up-to-70-off-selected-items-at-don-don-donki-till-19-jul-set",
+      "title": "Up to 70% off selected items at Don Don Donki till 19 Jul - SETHLUI.com",
+      "store": "Don Don Donki",
       "categories": [
-        "entertainment"
+        "food"
       ],
-      "icon": "🎮",
+      "icon": "🍜",
       "badges": [
         {
           "type": "new",
-          "label": "RAZER"
+          "label": "DON DON DONKI"
         },
         {
           "type": "discount",
-          "label": "31% OFF"
+          "label": "70% OFF"
         }
       ],
       "access": {
         "type": "easy",
         "label": "See source for how to redeem"
       },
-      "desc": "Razer Gaming Headphones Now 31% Off HardwareZone",
-      "expiry": "Check link for dates",
+      "desc": "Up to 70% off selected items at Don Don Donki till 19 Jul SETHLUI.com",
+      "expiry": "Ends 19 Jul",
       "heat": 90,
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBWYUt4SVcxX0VXX1BPR2NFaGFVTV81ODZ3VE83VWdPSE5yM1hVaW83ZDRtcnJJemFLWVUxOXRJaXI3WlE1UEsxcDUxdWNaMFQ1cVJSRVFheFFOVmJTY1dpM081MWhDZmNidVNEUHZVcVRCVHZKbWZaN2Jn?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWWpDTG1lbHVncC1TRkl6RkpvU2JBY2hmZjlqQ0R0RmFhLUNjOXFZUm16QVd4Vklnc3JJOEdzS1RWRk9TWWt3Y3I3TWhxSEkzbmlaV2xBaVhCSUdFTklyVkt4ZU5oTVZSa3hWWF9zMlVNd3dXclBrMVJpSTBtMmVpU3ZDOHBSaU0?oc=5",
       "source": {
-        "name": "HardwareZone",
-        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBWYUt4SVcxX0VXX1BPR2NFaGFVTV81ODZ3VE83VWdPSE5yM1hVaW83ZDRtcnJJemFLWVUxOXRJaXI3WlE1UEsxcDUxdWNaMFQ1cVJSRVFheFFOVmJTY1dpM081MWhDZmNidVNEUHZVcVRCVHZKbWZaN2Jn?oc=5"
+        "name": "SETHLUI.com",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWWpDTG1lbHVncC1TRkl6RkpvU2JBY2hmZjlqQ0R0RmFhLUNjOXFZUm16QVd4Vklnc3JJOEdzS1RWRk9TWWt3Y3I3TWhxSEkzbmlaV2xBaVhCSUdFTklyVkt4ZU5oTVZSa3hWWF9zMlVNd3dXclBrMVJpSTBtMmVpU3ZDOHBSaU0?oc=5"
       },
-      "brand": "Razer",
-      "expires_at": "",
+      "brand": "Don Don Donki",
+      "expires_at": "2027-07-19",
       "upcoming": false,
       "starts_at": "",
-      "first_seen": "2026-11-13"
+      "first_seen": "2026-11-14"
     },
     {
       "id": "pelago-day-flash-sale-has-1-for-1-singapore-oceanarium-ticke",
@@ -963,6 +1029,38 @@
       },
       "brand": "Michael Kors",
       "heat": 375,
+      "first_seen": "2026-11-03",
+      "starts_at": "",
+      "upcoming": false
+    },
+    {
+      "id": "coach-bags-sale",
+      "title": "Designer leather bags on sale + free shipping",
+      "store": "Coach · Official online store",
+      "categories": [
+        "fashion"
+      ],
+      "icon": "👜",
+      "badges": [
+        {
+          "type": "discount",
+          "label": "SALE + FREE SHIP"
+        }
+      ],
+      "access": {
+        "type": "easy",
+        "label": "Online — free shipping for a limited time"
+      },
+      "desc": "Coach Singapore's official leather bag sale — exclusive deals on handbags and signature styles, with free shipping for a limited time. New customers get 10% off their first order with code HELLO10.",
+      "expiry": "While stocks last",
+      "expires_at": "",
+      "url": "https://singapore.coach.com/sales/bags.html",
+      "source": {
+        "name": "Coach Singapore",
+        "url": "https://singapore.coach.com/sales/bags.html"
+      },
+      "brand": "Coach",
+      "heat": 370,
       "first_seen": "2026-11-03",
       "starts_at": "",
       "upcoming": false
@@ -1261,6 +1359,42 @@
       "first_seen": "2026-10-31"
     },
     {
+      "id": "smeg-appliances-are-going-at-up-to-50-off-at-harvey-norman-s",
+      "title": "SMEG Appliances Are Going At Up To 50% Off At Harvey Norman’s Carpark Sale From 18–20 September - MoneyDigest",
+      "store": "Harvey Norman",
+      "categories": [
+        "home"
+      ],
+      "icon": "🏠",
+      "badges": [
+        {
+          "type": "new",
+          "label": "HARVEY NORMAN"
+        },
+        {
+          "type": "discount",
+          "label": "50% OFF"
+        }
+      ],
+      "access": {
+        "type": "app",
+        "label": "App or membership may be needed"
+      },
+      "desc": "SMEG Appliances Are Going At Up To 50% Off At Harvey Norman’s Carpark Sale From 18–20 September MoneyDigest",
+      "expiry": "Ends 20 Sep",
+      "heat": 90,
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMC1Oa3V6NFJndVdHRkxIQXdKdGRIMWNlQk4tOVBOY1RBOWpyazA2amxyZzk5WGw1bzNRbTc4UmRIQnd2OWJqRG93RDRoRUQ2Z1VTeGM0TUo0ZEkySjZyVUN3RE1GcEdVLVc5ajBsUU1FcUhnOXh6ZkYxR0dKNTZXWVo0VGlBZUl6alF0SEt3V21hek5vNzJlc1hMYXl2T0NHeEozZlY2OXoyMFA0MlJSOWs0aktyV0R6ZDBsa1hR?oc=5",
+      "source": {
+        "name": "MoneyDigest",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMC1Oa3V6NFJndVdHRkxIQXdKdGRIMWNlQk4tOVBOY1RBOWpyazA2amxyZzk5WGw1bzNRbTc4UmRIQnd2OWJqRG93RDRoRUQ2Z1VTeGM0TUo0ZEkySjZyVUN3RE1GcEdVLVc5ajBsUU1FcUhnOXh6ZkYxR0dKNTZXWVo0VGlBZUl6alF0SEt3V21hek5vNzJlc1hMYXl2T0NHeEozZlY2OXoyMFA0MlJSOWs0aktyV0R6ZDBsa1hR?oc=5"
+      },
+      "brand": "Harvey Norman",
+      "expires_at": "2027-09-20",
+      "upcoming": true,
+      "starts_at": "2027-09-18",
+      "first_seen": "2026-09-17"
+    },
+    {
       "id": "decathlon-singapore-hosting-second-hand-bike-festival-with-r",
       "title": "Decathlon Singapore hosting second-hand bike festival with refurbished bikes up to 80% off - CNA",
       "store": "Decathlon",
@@ -1326,8 +1460,7 @@
       "first_seen": "2026-07-05",
       "expires_at": "2027-07-10",
       "upcoming": false,
-      "starts_at": "",
-      "status": "claimed"
+      "starts_at": ""
     },
     {
       "id": "gaincity-jul-voucher",
@@ -1393,8 +1526,7 @@
       "expires_at": "2027-07-31",
       "upcoming": false,
       "starts_at": "",
-      "image": "images/deals/challenger-ms365.jpg",
-      "status": "claimed"
+      "image": "images/deals/challenger-ms365.jpg"
     },
     {
       "id": "courts-get7",
