@@ -119,6 +119,7 @@
     "Best Denki",
     "BreadTalk",
     "Challenger",
+    "Coach",
     "Cotton On",
     "Courts",
     "Decathlon",
@@ -147,6 +148,7 @@
     "SUSHIRO",
     "Sheng Siong",
     "Shihlin",
+    "Shopee",
     "Singapore Zoo",
     "Sothys",
     "Starbucks",
@@ -162,6 +164,178 @@
     "Zenyum"
   ],
   "deals": [
+    {
+      "id": "fairprice-3-day-specials-till-20-dec-features-coca-cola-ferr",
+      "title": "FairPrice 3-Day Specials Till 20 Dec Features Coca-Cola, Ferrero Rocher & Up to 77% Off",
+      "store": "FairPrice",
+      "categories": [
+        "food"
+      ],
+      "icon": "🍜",
+      "badges": [
+        {
+          "type": "new",
+          "label": "FAIRPRICE"
+        },
+        {
+          "type": "discount",
+          "label": "77% OFF"
+        }
+      ],
+      "access": {
+        "type": "easy",
+        "label": "See source for how to redeem"
+      },
+      "desc": "Save $7 on Norwegian salmon and enjoy additional CHAS Orange savings this Friday",
+      "expiry": "Ends 20 Dec",
+      "heat": 175,
+      "url": "https://singpromos.com/dining-restaurants-food/fairprice-3-day-specials-till-20-dec-features-coca-cola-ferrero-rocher-up-to-77-off-311241/",
+      "source": {
+        "name": "SINGPromos",
+        "url": "https://singpromos.com/dining-restaurants-food/fairprice-3-day-specials-till-20-dec-features-coca-cola-ferrero-rocher-up-to-77-off-311241/"
+      },
+      "brand": "FairPrice",
+      "expires_at": "2026-12-20",
+      "upcoming": false,
+      "starts_at": "",
+      "first_seen": "2026-12-18",
+      "spotlight": true,
+      "image": "images/deals/fairprice-3-day-specials-till-20-dec-features-coca-cola-ferr.jpg"
+    },
+    {
+      "id": "fairprice-3-for-25-ben-jerry-s-more-deals-till-23-dec-2026",
+      "title": "FairPrice 3 for $25 Ben & Jerry’s & More Deals Till 23 Dec 2026",
+      "store": "FairPrice",
+      "categories": [
+        "food"
+      ],
+      "icon": "🍜",
+      "badges": [
+        {
+          "type": "new",
+          "label": "FAIRPRICE"
+        },
+        {
+          "type": "free",
+          "label": "FREE"
+        }
+      ],
+      "access": {
+        "type": "app",
+        "label": "App or membership may be needed"
+      },
+      "desc": "Save 50% on New Zealand Natural ice cream with free Link membership",
+      "expiry": "Ends 23 Dec",
+      "heat": 160,
+      "url": "https://singpromos.com/dining-restaurants-food/fairprice-3-for-25-ben-jerrys-more-deals-till-23-dec-2026-311213/",
+      "source": {
+        "name": "SINGPromos",
+        "url": "https://singpromos.com/dining-restaurants-food/fairprice-3-for-25-ben-jerrys-more-deals-till-23-dec-2026-311213/"
+      },
+      "brand": "FairPrice",
+      "expires_at": "2026-12-23",
+      "upcoming": false,
+      "starts_at": "",
+      "first_seen": "2026-12-18",
+      "image": "images/deals/fairprice-3-for-25-ben-jerry-s-more-deals-till-23-dec-2026.jpg"
+    },
+    {
+      "id": "jisulife-table-fan-pro-3-with-air-purification-and-100-speed",
+      "title": "JisuLife Table Fan Pro 3 with Air Purification and 100 Speed Levels on Shopee SG",
+      "store": "Shopee",
+      "categories": [
+        "online"
+      ],
+      "icon": "🛒",
+      "badges": [
+        {
+          "type": "new",
+          "label": "SHOPEE"
+        }
+      ],
+      "access": {
+        "type": "easy",
+        "label": "See source for how to redeem"
+      },
+      "desc": "Rechargeable 10,000mAh battery, seven-colour ambient lighting and a one-year warranty",
+      "expiry": "Check link for dates",
+      "heat": 135,
+      "url": "https://singpromos.com/household/jisulife-sg-table-fan-pro-3-with-air-purification-and-100-speed-levels-on-shopee-sg-311205/",
+      "source": {
+        "name": "SINGPromos",
+        "url": "https://singpromos.com/household/jisulife-sg-table-fan-pro-3-with-air-purification-and-100-speed-levels-on-shopee-sg-311205/"
+      },
+      "brand": "Shopee",
+      "expires_at": "",
+      "upcoming": false,
+      "starts_at": "",
+      "first_seen": "2026-12-18",
+      "image": "images/deals/jisulife-table-fan-pro-3-with-air-purification-and-100-speed.jpg"
+    },
+    {
+      "id": "giant-s-pore-has-haagen-dazs-3-for-25-more-deals-till-23-dec",
+      "title": "Giant S’pore Has Haagen-Dazs 3-for-$25 & More Deals till 23 Dec 2026",
+      "store": "Giant",
+      "categories": [
+        "food"
+      ],
+      "icon": "🍜",
+      "badges": [
+        {
+          "type": "free",
+          "label": "FREE"
+        }
+      ],
+      "access": {
+        "type": "easy",
+        "label": "See source for how to redeem"
+      },
+      "desc": "Save up to 62% on selected essentials, with festive chocolates, snacks and buy-one-get-one-free deals.",
+      "expiry": "Ends 23 Dec",
+      "heat": 110,
+      "url": "https://singpromos.com/dining-restaurants-food/giant-spore-has-haagen-dazs-3-for-25-more-deals-till-23-dec-2026-311199/",
+      "source": {
+        "name": "SINGPromos",
+        "url": "https://singpromos.com/dining-restaurants-food/giant-spore-has-haagen-dazs-3-for-25-more-deals-till-23-dec-2026-311199/"
+      },
+      "expires_at": "2026-12-23",
+      "upcoming": false,
+      "starts_at": "",
+      "first_seen": "2026-12-18",
+      "image": "images/deals/giant-s-pore-has-haagen-dazs-3-for-25-more-deals-till-23-dec.jpg"
+    },
+    {
+      "id": "steam-winter-sale-2026-now-on-with-pc-game-deals",
+      "title": "Steam Winter Sale 2026 Now On With PC Game Deals",
+      "store": "Steam Winter Sale 2026",
+      "categories": [
+        "entertainment"
+      ],
+      "icon": "🎮",
+      "badges": [
+        {
+          "type": "new",
+          "label": "NEW"
+        }
+      ],
+      "access": {
+        "type": "easy",
+        "label": "See source for how to redeem"
+      },
+      "desc": "Discounts of 90% or more on selected games, plus voting for the 2026 Steam Awards",
+      "expiry": "Check link for dates",
+      "heat": 105,
+      "url": "https://singpromos.com/video-games/steam-winter-sale-2026-now-on-with-pc-game-deals-311231/",
+      "source": {
+        "name": "SINGPromos",
+        "url": "https://singpromos.com/video-games/steam-winter-sale-2026-now-on-with-pc-game-deals-311231/"
+      },
+      "expires_at": "",
+      "upcoming": false,
+      "starts_at": "",
+      "first_seen": "2026-12-18",
+      "image": "images/deals/steam-winter-sale-2026-now-on-with-pc-game-deals.jpg"
+    },
     {
       "id": "sheng-siong-weekly-deals-with-up-to-66-off-and-1-for-1-offer",
       "title": "Sheng Siong Weekly Deals with Up to 66% Off and 1-for-1 Offers till 23 Dec 2026",
@@ -190,7 +364,7 @@
       },
       "desc": "Stock up on frozen favourites, festive treats, household essentials and supermarket bargains.",
       "expiry": "Ends 23 Dec",
-      "heat": 175,
+      "heat": 145,
       "url": "https://singpromos.com/dining-restaurants-food/sheng-siong-weekly-deals-with-up-to-66-off-and-1-for-1-offers-till-23-dec-2026-311185/",
       "source": {
         "name": "SINGPromos",
@@ -201,8 +375,7 @@
       "upcoming": false,
       "starts_at": "",
       "first_seen": "2026-12-17",
-      "image": "images/deals/sheng-siong-weekly-deals-with-up-to-66-off-and-1-for-1-offer.jpg",
-      "spotlight": true
+      "image": "images/deals/sheng-siong-weekly-deals-with-up-to-66-off-and-1-for-1-offer.jpg"
     },
     {
       "id": "mcdonald-s-s-pore-free-pok-mon-toys-with-happy-meals-till-20",
@@ -228,7 +401,7 @@
       },
       "desc": "15 Pokémon to collect, two trading cards with every toy and a digital gaming experience",
       "expiry": "Ends 20 Jan",
-      "heat": 170,
+      "heat": 140,
       "url": "https://singpromos.com/dining-restaurants-food/mcdonalds-spore-free-pokemon-toys-with-happy-meals-till-20-jan-2027-311168/",
       "source": {
         "name": "SINGPromos",
@@ -240,39 +413,6 @@
       "starts_at": "",
       "first_seen": "2026-12-17",
       "image": "images/deals/mcdonald-s-s-pore-free-pok-mon-toys-with-happy-meals-till-20.jpg"
-    },
-    {
-      "id": "fairprice-brings-cinnamoroll-my-melody-to-its-latest-bonus-p",
-      "title": "FairPrice Brings Cinnamoroll & My Melody to Its Latest Bonus Points Collection From December 31",
-      "store": "FairPrice",
-      "categories": [
-        "food"
-      ],
-      "icon": "🍜",
-      "badges": [
-        {
-          "type": "new",
-          "label": "FAIRPRICE"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "See source for how to redeem"
-      },
-      "desc": "Cinnamoroll and My Melody are taking over FairPrice this New Year.",
-      "expiry": "Check link for dates",
-      "heat": 100,
-      "url": "https://www.greatdeals.com.sg/2026/12/16/fairprice-cinnamoroll-my-melody-collectibles-december-2026",
-      "source": {
-        "name": "Great Deals Singapore",
-        "url": "https://www.greatdeals.com.sg/2026/12/16/fairprice-cinnamoroll-my-melody-collectibles-december-2026"
-      },
-      "brand": "FairPrice",
-      "expires_at": "",
-      "upcoming": false,
-      "starts_at": "",
-      "first_seen": "2026-12-17",
-      "image": "images/deals/fairprice-brings-cinnamoroll-my-melody-to-its-latest-bonus-p.jpg"
     },
     {
       "id": "massive-muji-clearance-sale-with-up-to-70-off-clothes-homewa",
@@ -334,7 +474,7 @@
       },
       "desc": "Daily flash deals, IT accessories from $1 and bargains in a new air-conditioned venue",
       "expiry": "Ends 20 Dec",
-      "heat": 165,
+      "heat": 135,
       "url": "https://singpromos.com/warehouse-sales/best-denki-warehouse-clearance-sale-with-up-to-90-off-until-20-dec-2026-311152/",
       "source": {
         "name": "SINGPromos",
@@ -346,70 +486,6 @@
       "starts_at": "",
       "first_seen": "2026-12-16",
       "image": "images/deals/best-denki-warehouse-clearance-sale-with-up-to-90-off-until-.jpg"
-    },
-    {
-      "id": "7-eleven-s-pore-new-1-deals-twisties-snickers-pretz-more-til",
-      "title": "7-Eleven S’pore New $1 Deals – Twisties, Snickers, Pretz & More – Till 29 Dec 2026",
-      "store": "7-Eleven",
-      "categories": [
-        "food"
-      ],
-      "icon": "🍜",
-      "badges": [
-        {
-          "type": "new",
-          "label": "NEW"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "See source for how to redeem"
-      },
-      "desc": "Save up to 55% on selected treats, with more refreshing beverage bargains from $1.20.",
-      "expiry": "Ends 29 Dec",
-      "heat": 100,
-      "url": "https://singpromos.com/dining-restaurants-food/7-eleven-spore-new-1-deals-twisties-snickers-pretz-more-till-29-dec-2026-311137/",
-      "source": {
-        "name": "SINGPromos",
-        "url": "https://singpromos.com/dining-restaurants-food/7-eleven-spore-new-1-deals-twisties-snickers-pretz-more-till-29-dec-2026-311137/"
-      },
-      "expires_at": "2026-12-29",
-      "upcoming": false,
-      "starts_at": "",
-      "first_seen": "2026-12-16",
-      "image": "images/deals/7-eleven-s-pore-new-1-deals-twisties-snickers-pretz-more-til.jpg"
-    },
-    {
-      "id": "7-eleven-s-pore-ice-cream-deals-3-for-10-magnum-2-for-3-50-c",
-      "title": "7-Eleven S’pore Ice Cream Deals 3-for-$10 Magnum, 2-for-$3.50 Cornetto & More till 12 Jan",
-      "store": "7-Eleven",
-      "categories": [
-        "food"
-      ],
-      "icon": "🍜",
-      "badges": [
-        {
-          "type": "new",
-          "label": "NEW"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "See source for how to redeem"
-      },
-      "desc": "Save up to 45%, with frozen treats from $1 each on multi-buy and exclusive Dubai-style Magnum",
-      "expiry": "Ends 12 Jan",
-      "heat": 95,
-      "url": "https://singpromos.com/dining-restaurants-food/7-eleven-spore-ice-cream-deals-3-for-10-magnum-2-for-3-50-cornetto-more-till-12-jan-311132/",
-      "source": {
-        "name": "SINGPromos",
-        "url": "https://singpromos.com/dining-restaurants-food/7-eleven-spore-ice-cream-deals-3-for-10-magnum-2-for-3-50-cornetto-more-till-12-jan-311132/"
-      },
-      "expires_at": "2027-01-12",
-      "upcoming": false,
-      "starts_at": "",
-      "first_seen": "2026-12-16",
-      "image": "images/deals/7-eleven-s-pore-ice-cream-deals-3-for-10-magnum-2-for-3-50-c.jpg"
     },
     {
       "id": "best-denki-warehouse-stock-clearance-has-up-to-90-off-tvs-la",
@@ -520,70 +596,6 @@
       "first_seen": "2026-12-15"
     },
     {
-      "id": "big-bad-wolf-books-wolf-den-sale-in-jb-malaysia-with-books-f",
-      "title": "Big Bad Wolf Books Wolf Den Sale in JB Malaysia with Books from RM1, 16 – 20 Dec 2026",
-      "store": "Big Bad Wolf Books",
-      "categories": [
-        "online"
-      ],
-      "icon": "🛒",
-      "badges": [
-        {
-          "type": "free",
-          "label": "FREE"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "See source for how to redeem"
-      },
-      "desc": "Free admission, bestselling fiction at RM5 and extended shopping hours until midnight",
-      "expiry": "Ends 20 Dec",
-      "heat": 95,
-      "url": "https://singpromos.com/warehouse-sales/big-bad-wolf-books-wolf-den-sale-in-jb-malaysia-with-books-from-rm1-16-20-dec-2026-311083/",
-      "source": {
-        "name": "SINGPromos",
-        "url": "https://singpromos.com/warehouse-sales/big-bad-wolf-books-wolf-den-sale-in-jb-malaysia-with-books-from-rm1-16-20-dec-2026-311083/"
-      },
-      "expires_at": "2026-12-20",
-      "upcoming": false,
-      "starts_at": "2026-12-16",
-      "first_seen": "2026-12-14",
-      "image": "images/deals/big-bad-wolf-books-wolf-den-sale-in-jb-malaysia-with-books-f.jpg"
-    },
-    {
-      "id": "pcloud-up-to-61-off-family-lifetime-plans-and-3in1-bundle-ti",
-      "title": "pCloud up to 61% off Family Lifetime plans and 3in1 Bundle till 29 Dec 2026",
-      "store": "pCloud up to 61%",
-      "categories": [
-        "electronics"
-      ],
-      "icon": "💻",
-      "badges": [
-        {
-          "type": "discount",
-          "label": "61% OFF"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "See source for how to redeem"
-      },
-      "desc": "One payment, private cloud storage for up to five people and no recurring subscription fees.",
-      "expiry": "Ends 29 Dec",
-      "heat": 90,
-      "url": "https://singpromos.com/computers-pc/pcloud-up-to-61-off-family-lifetime-plans-and-3in1-bundle-till-29-dec-2026-311073/",
-      "source": {
-        "name": "SINGPromos",
-        "url": "https://singpromos.com/computers-pc/pcloud-up-to-61-off-family-lifetime-plans-and-3in1-bundle-till-29-dec-2026-311073/"
-      },
-      "expires_at": "2026-12-29",
-      "upcoming": false,
-      "starts_at": "",
-      "first_seen": "2026-12-14",
-      "image": "images/deals/pcloud-up-to-61-off-family-lifetime-plans-and-3in1-bundle-ti.jpg"
-    },
-    {
       "id": "jd-sports-year-end-sale-further-reductions-up-to-50-off-nike",
       "title": "JD Sports Year End Sale: Further Reductions, Up to 50% Off Nike, adidas and New Balance, Dec 2026 - https://www.missloba",
       "store": "Adidas",
@@ -618,39 +630,6 @@
       "upcoming": false,
       "starts_at": "",
       "first_seen": "2026-12-14"
-    },
-    {
-      "id": "starbucks-s-pore-launches-adorable-s-35-90-mini-store-set-fo",
-      "title": "Starbucks S’pore launches adorable S$35.90 Mini Store Set for 30th anniversary from 14 Dec 2026",
-      "store": "Starbucks",
-      "categories": [
-        "food"
-      ],
-      "icon": "🍜",
-      "badges": [
-        {
-          "type": "new",
-          "label": "STARBUCKS"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "See source for how to redeem"
-      },
-      "desc": "Build a 74-piece miniature coffeehouse with a Bearista, tiny coffee cups and a display case",
-      "expiry": "Ongoing",
-      "heat": 105,
-      "url": "https://singpromos.com/household/starbucks-spore-launches-adorable-s35-90-mini-store-set-for-30th-anniversary-from-14-dec-2026-311019/",
-      "source": {
-        "name": "SINGPromos",
-        "url": "https://singpromos.com/household/starbucks-spore-launches-adorable-s35-90-mini-store-set-for-30th-anniversary-from-14-dec-2026-311019/"
-      },
-      "brand": "Starbucks",
-      "expires_at": "",
-      "upcoming": false,
-      "starts_at": "2026-12-14",
-      "first_seen": "2026-12-12",
-      "image": "images/deals/starbucks-s-pore-launches-adorable-s-35-90-mini-store-set-fo.jpg"
     },
     {
       "id": "nike-singapore-end-of-season-sale-adds-further-markdowns-wit",
@@ -905,42 +884,6 @@
       "first_seen": "2026-11-11"
     },
     {
-      "id": "cotton-on-reaffirms-singapore-presence-with-free-matcha-trea",
-      "title": "Cotton On Reaffirms Singapore Presence With FREE Matcha Treat at 5 Stores on April 4–5 - Great Deals Singapore",
-      "store": "Cotton On",
-      "categories": [
-        "food"
-      ],
-      "icon": "🍜",
-      "badges": [
-        {
-          "type": "new",
-          "label": "COTTON ON"
-        },
-        {
-          "type": "free",
-          "label": "FREE"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "See source for how to redeem"
-      },
-      "desc": "Cotton On Reaffirms Singapore Presence With FREE Matcha Treat at 5 Stores on April 4–5 Great Deals Singapore",
-      "expiry": "Check link for dates",
-      "heat": 90,
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcWpFOXlUZ2lGSV9EOW9vekNCQkYwOEU5Z3M5Q24zc2EyLWhxeGY3SzVCYlNUSTVqZXJsOXJBcGhqVHhmdDhoaC0wZ25Mb0NLSUpXd19OZU1mNkpyeTdsWjJRR1g5OHFhMmJnd3RMcExzZ0x6TDIzOFB0WU1EWmFWWlFwZFFPUQ?oc=5",
-      "source": {
-        "name": "Great Deals Singapore",
-        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcWpFOXlUZ2lGSV9EOW9vekNCQkYwOEU5Z3M5Q24zc2EyLWhxeGY3SzVCYlNUSTVqZXJsOXJBcGhqVHhmdDhoaC0wZ25Mb0NLSUpXd19OZU1mNkpyeTdsWjJRR1g5OHFhMmJnd3RMcExzZ0x6TDIzOFB0WU1EWmFWWlFwZFFPUQ?oc=5"
-      },
-      "brand": "Cotton On",
-      "expires_at": "",
-      "upcoming": false,
-      "starts_at": "",
-      "first_seen": "2026-11-09"
-    },
-    {
       "id": "muji-jewel-changi-airport-has-an-ongoing-clearance-sale-of-u",
       "title": "MUJI Jewel Changi Airport Has An Ongoing Clearance Sale of Up To 70% Off Homeware & Clothing - Uchify",
       "store": "Muji",
@@ -971,6 +914,42 @@
         "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5HLURCYlZFbGdZcTk3X2xyUVkyem9IeDVvMXJCU2lxTzRUSExWWW9wS3JOUVFuazN5VkRJYmdNMHdaR0cybnJnX2dnaU5icXgtZWd0SV9Bdzk?oc=5"
       },
       "brand": "Muji",
+      "expires_at": "",
+      "upcoming": false,
+      "starts_at": "",
+      "first_seen": "2026-11-04"
+    },
+    {
+      "id": "uniqlo-singapore-giving-away-free-lunch-bags-during-thank-yo",
+      "title": "UNIQLO Singapore Giving Away FREE Lunch Bags During Thank You Festival From May 22 to 28 - Great Deals Singapore",
+      "store": "Uniqlo",
+      "categories": [
+        "entertainment"
+      ],
+      "icon": "🎮",
+      "badges": [
+        {
+          "type": "new",
+          "label": "UNIQLO"
+        },
+        {
+          "type": "free",
+          "label": "FREE"
+        }
+      ],
+      "access": {
+        "type": "easy",
+        "label": "See source for how to redeem"
+      },
+      "desc": "UNIQLO Singapore Giving Away FREE Lunch Bags During Thank You Festival From May 22 to 28 Great Deals Singapore",
+      "expiry": "Check link for dates",
+      "heat": 90,
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZkpXWDN1NEVRbjFVZk9ya2Z3QzdYVS11MWlPanhDV0xKcGVWbG5BTU9aNktyaktxVFEyR010QXdQTTcybDlJZXh3YTZvVWNVc0pLWjR5WHpoVUE3Q0pOYzYtbzExSnlERVdPV3dFc09IWUZweE5YelJTeGRvVVJDVVJjZzgzbXd1NHJuNi1vNkRfMXYtaWs3cjd6NDhHQWpq?oc=5",
+      "source": {
+        "name": "Great Deals Singapore",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZkpXWDN1NEVRbjFVZk9ya2Z3QzdYVS11MWlPanhDV0xKcGVWbG5BTU9aNktyaktxVFEyR010QXdQTTcybDlJZXh3YTZvVWNVc0pLWjR5WHpoVUE3Q0pOYzYtbzExSnlERVdPV3dFc09IWUZweE5YelJTeGRvVVJDVVJjZzgzbXd1NHJuNi1vNkRfMXYtaWs3cjd6NDhHQWpq?oc=5"
+      },
+      "brand": "Uniqlo",
       "expires_at": "",
       "upcoming": false,
       "starts_at": "",
@@ -1040,6 +1019,38 @@
       },
       "brand": "Michael Kors",
       "heat": 375,
+      "first_seen": "2026-11-03",
+      "starts_at": "",
+      "upcoming": false
+    },
+    {
+      "id": "coach-bags-sale",
+      "title": "Designer leather bags on sale + free shipping",
+      "store": "Coach · Official online store",
+      "categories": [
+        "fashion"
+      ],
+      "icon": "👜",
+      "badges": [
+        {
+          "type": "discount",
+          "label": "SALE + FREE SHIP"
+        }
+      ],
+      "access": {
+        "type": "easy",
+        "label": "Online — free shipping for a limited time"
+      },
+      "desc": "Coach Singapore's official leather bag sale — exclusive deals on handbags and signature styles, with free shipping for a limited time. New customers get 10% off their first order with code HELLO10.",
+      "expiry": "While stocks last",
+      "expires_at": "",
+      "url": "https://singapore.coach.com/sales/bags.html",
+      "source": {
+        "name": "Coach Singapore",
+        "url": "https://singapore.coach.com/sales/bags.html"
+      },
+      "brand": "Coach",
+      "heat": 370,
       "first_seen": "2026-11-03",
       "starts_at": "",
       "upcoming": false
@@ -1338,6 +1349,43 @@
       "first_seen": "2026-10-31"
     },
     {
+      "id": "starbucks-s-pore-1-for-1-tall-drinks-with-trust-bank-cards-u",
+      "title": "Starbucks S’pore 1-for-1 Tall Drinks with Trust Bank Cards until 20 Dec 2026",
+      "store": "Starbucks",
+      "categories": [
+        "food"
+      ],
+      "icon": "🍜",
+      "badges": [
+        {
+          "type": "new",
+          "label": "STARBUCKS"
+        },
+        {
+          "type": "discount",
+          "label": "1-FOR-1"
+        }
+      ],
+      "access": {
+        "type": "app",
+        "label": "App or membership may be needed"
+      },
+      "desc": "Mix and match handcrafted favourites, with Apple Pay and Google Pay accepted in-store",
+      "expiry": "Ends 20 Dec",
+      "heat": 170,
+      "url": "https://singpromos.com/dining-restaurants-food/starbucks-spore-1-for-1-tall-drinks-with-trust-bank-cards-until-20-dec-2026-311229/",
+      "source": {
+        "name": "SINGPromos",
+        "url": "https://singpromos.com/dining-restaurants-food/starbucks-spore-1-for-1-tall-drinks-with-trust-bank-cards-until-20-dec-2026-311229/"
+      },
+      "brand": "Starbucks",
+      "expires_at": "2026-12-20",
+      "upcoming": false,
+      "starts_at": "",
+      "first_seen": "2026-10-30",
+      "image": "images/deals/starbucks-s-pore-1-for-1-tall-drinks-with-trust-bank-cards-u.jpg"
+    },
+    {
       "id": "smeg-appliances-are-going-at-up-to-50-off-at-harvey-norman-s",
       "title": "SMEG Appliances Are Going At Up To 50% Off At Harvey Norman’s Carpark Sale From 18–20 September - MoneyDigest",
       "store": "Harvey Norman",
@@ -1439,8 +1487,7 @@
       "first_seen": "2026-07-05",
       "expires_at": "2027-07-10",
       "upcoming": false,
-      "starts_at": "",
-      "status": "claimed"
+      "starts_at": ""
     },
     {
       "id": "gaincity-jul-voucher",
@@ -1506,8 +1553,7 @@
       "expires_at": "2027-07-31",
       "upcoming": false,
       "starts_at": "",
-      "image": "images/deals/challenger-ms365.jpg",
-      "status": "claimed"
+      "image": "images/deals/challenger-ms365.jpg"
     },
     {
       "id": "courts-get7",
