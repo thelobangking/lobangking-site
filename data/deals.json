@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "categories": [
     {
       "id": "all",
@@ -118,7 +118,6 @@
     "BEST Denki",
     "Best Denki",
     "BreadTalk",
-    "Burger King",
     "Challenger",
     "Cotton On",
     "Courts",
@@ -447,47 +446,6 @@
       "upcoming": false,
       "starts_at": "",
       "first_seen": "2026-12-16"
-    },
-    {
-      "id": "burger-king-s-pore-buy-1-get-1-free-mint-soft-serve-promo-co",
-      "title": "Burger King S’pore Buy-1-Get-1-Free Mint Soft Serve Promo Code until 17 Dec",
-      "store": "Burger King",
-      "categories": [
-        "food"
-      ],
-      "icon": "🍜",
-      "badges": [
-        {
-          "type": "new",
-          "label": "BURGER KING"
-        },
-        {
-          "type": "free",
-          "label": "FREE"
-        },
-        {
-          "type": "code",
-          "label": "PROMO CODE"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "Online — see source link to claim"
-      },
-      "desc": "Just 95 cents per cone with a festive promo code redeemable at kiosks or via the BK app",
-      "expiry": "Ends 17 Dec",
-      "heat": 150,
-      "url": "https://singpromos.com/dining-restaurants-food/burger-king-spore-buy-1-get-1-free-mint-soft-serve-promo-code-until-17-dec-311113/",
-      "source": {
-        "name": "SINGPromos",
-        "url": "https://singpromos.com/dining-restaurants-food/burger-king-spore-buy-1-get-1-free-mint-soft-serve-promo-code-until-17-dec-311113/"
-      },
-      "brand": "Burger King",
-      "expires_at": "2026-12-17",
-      "upcoming": false,
-      "starts_at": "",
-      "first_seen": "2026-12-15",
-      "image": "images/deals/burger-king-s-pore-buy-1-get-1-free-mint-soft-serve-promo-co.jpg"
     },
     {
       "id": "uss-has-1-for-1-tickets-for-safra-members-hometeamns-members",
