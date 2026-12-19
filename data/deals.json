@@ -157,6 +157,105 @@
   ],
   "deals": [
     {
+      "id": "kfc-s-pore-offers-chicken-wafflewich-breakfast-set-at-5-50-f",
+      "title": "KFC S’pore Offers Chicken Wafflewich Breakfast Set at $5.50 from 21 to 24 Dec",
+      "store": "KFC",
+      "categories": [
+        "food"
+      ],
+      "icon": "🍜",
+      "badges": [
+        {
+          "type": "new",
+          "label": "KFC"
+        }
+      ],
+      "access": {
+        "type": "easy",
+        "label": "See source for how to redeem"
+      },
+      "desc": "Freshly made waffles, crispy hash brown and a comforting cup of white coffee",
+      "expiry": "Ends 24 Dec",
+      "heat": 150,
+      "url": "https://singpromos.com/dining-restaurants-food/kfc-spore-offers-chicken-wafflewich-breakfast-set-at-5-50-from-21-to-24-dec-311275/",
+      "source": {
+        "name": "SINGPromos",
+        "url": "https://singpromos.com/dining-restaurants-food/kfc-spore-offers-chicken-wafflewich-breakfast-set-at-5-50-from-21-to-24-dec-311275/"
+      },
+      "brand": "KFC",
+      "expires_at": "2026-12-24",
+      "upcoming": false,
+      "starts_at": "",
+      "first_seen": "2026-12-19",
+      "spotlight": true,
+      "image": "images/deals/kfc-s-pore-offers-chicken-wafflewich-breakfast-set-at-5-50-f.jpg"
+    },
+    {
+      "id": "mcdonald-s-s-pore-20pc-mcnuggets-going-for-just-9-90-till-20",
+      "title": "McDonald’s S’pore 20pc McNuggets® Going for Just $9.90 Till 20 Dec 2026",
+      "store": "McDonald's",
+      "categories": [
+        "food"
+      ],
+      "icon": "🍜",
+      "badges": [
+        {
+          "type": "new",
+          "label": "MCDONALD'S"
+        }
+      ],
+      "access": {
+        "type": "app",
+        "label": "App or membership may be needed"
+      },
+      "desc": "App-exclusive deal with four dipping sauces and no minimum purchase for Mobile Order",
+      "expiry": "Ends 20 Dec",
+      "heat": 145,
+      "url": "https://singpromos.com/dining-restaurants-food/mcdonalds-spore-20pc-mcnuggets-going-for-just-9-90-till-20-dec-2026-311263/",
+      "source": {
+        "name": "SINGPromos",
+        "url": "https://singpromos.com/dining-restaurants-food/mcdonalds-spore-20pc-mcnuggets-going-for-just-9-90-till-20-dec-2026-311263/"
+      },
+      "brand": "McDonald's",
+      "expires_at": "2026-12-20",
+      "upcoming": false,
+      "starts_at": "",
+      "first_seen": "2026-12-19",
+      "image": "images/deals/mcdonald-s-s-pore-20pc-mcnuggets-going-for-just-9-90-till-20.jpg"
+    },
+    {
+      "id": "shell-s-pore-offers-900-in-fuel-vouchers-for-600-and-400-for",
+      "title": "Shell S’pore Offers $900 in Fuel Vouchers for $600 and $400 for $300 Till 31 Dec 2026",
+      "store": "Shell",
+      "categories": [
+        "transport"
+      ],
+      "icon": "🚗",
+      "badges": [
+        {
+          "type": "new",
+          "label": "NEW"
+        }
+      ],
+      "access": {
+        "type": "app",
+        "label": "App or membership may be needed"
+      },
+      "desc": "Physical $10 and $50 vouchers can be combined with eligible in-app fuel offers",
+      "expiry": "Ends 31 Dec",
+      "heat": 115,
+      "url": "https://singpromos.com/motor-vehicles/shell-spore-offers-900-in-fuel-vouchers-for-600-and-400-for-300-till-31-dec-2026-311291/",
+      "source": {
+        "name": "SINGPromos",
+        "url": "https://singpromos.com/motor-vehicles/shell-spore-offers-900-in-fuel-vouchers-for-600-and-400-for-300-till-31-dec-2026-311291/"
+      },
+      "expires_at": "2026-12-31",
+      "upcoming": false,
+      "starts_at": "",
+      "first_seen": "2026-12-19",
+      "image": "images/deals/shell-s-pore-offers-900-in-fuel-vouchers-for-600-and-400-for.jpg"
+    },
+    {
       "id": "fairprice-3-day-specials-till-20-dec-features-coca-cola-ferr",
       "title": "FairPrice 3-Day Specials Till 20 Dec Features Coca-Cola, Ferrero Rocher & Up to 77% Off",
       "store": "FairPrice",
@@ -180,7 +279,7 @@
       },
       "desc": "Save $7 on Norwegian salmon and enjoy additional CHAS Orange savings this Friday",
       "expiry": "Ends 20 Dec",
-      "heat": 175,
+      "heat": 160,
       "url": "https://singpromos.com/dining-restaurants-food/fairprice-3-day-specials-till-20-dec-features-coca-cola-ferrero-rocher-up-to-77-off-311241/",
       "source": {
         "name": "SINGPromos",
@@ -191,8 +290,7 @@
       "upcoming": false,
       "starts_at": "",
       "first_seen": "2026-12-18",
-      "image": "images/deals/fairprice-3-day-specials-till-20-dec-features-coca-cola-ferr.jpg",
-      "spotlight": true
+      "image": "images/deals/fairprice-3-day-specials-till-20-dec-features-coca-cola-ferr.jpg"
     },
     {
       "id": "fairprice-3-for-25-ben-jerry-s-more-deals-till-23-dec-2026",
@@ -218,7 +316,7 @@
       },
       "desc": "Save 50% on New Zealand Natural ice cream with free Link membership",
       "expiry": "Ends 23 Dec",
-      "heat": 160,
+      "heat": 145,
       "url": "https://singpromos.com/dining-restaurants-food/fairprice-3-for-25-ben-jerrys-more-deals-till-23-dec-2026-311213/",
       "source": {
         "name": "SINGPromos",
@@ -229,8 +327,7 @@
       "upcoming": false,
       "starts_at": "",
       "first_seen": "2026-12-18",
-      "image": "images/deals/fairprice-3-for-25-ben-jerry-s-more-deals-till-23-dec-2026.jpg",
-      "status": "claimed"
+      "image": "images/deals/fairprice-3-for-25-ben-jerry-s-more-deals-till-23-dec-2026.jpg"
     },
     {
       "id": "jisulife-table-fan-pro-3-with-air-purification-and-100-speed",
@@ -252,7 +349,7 @@
       },
       "desc": "Rechargeable 10,000mAh battery, seven-colour ambient lighting and a one-year warranty",
       "expiry": "Check link for dates",
-      "heat": 135,
+      "heat": 120,
       "url": "https://singpromos.com/household/jisulife-sg-table-fan-pro-3-with-air-purification-and-100-speed-levels-on-shopee-sg-311205/",
       "source": {
         "name": "SINGPromos",
@@ -285,7 +382,7 @@
       },
       "desc": "Save up to 62% on selected essentials, with festive chocolates, snacks and buy-one-get-one-free deals.",
       "expiry": "Ends 23 Dec",
-      "heat": 110,
+      "heat": 95,
       "url": "https://singpromos.com/dining-restaurants-food/giant-spore-has-haagen-dazs-3-for-25-more-deals-till-23-dec-2026-311199/",
       "source": {
         "name": "SINGPromos",
@@ -317,7 +414,7 @@
       },
       "desc": "Discounts of 90% or more on selected games, plus voting for the 2026 Steam Awards",
       "expiry": "Check link for dates",
-      "heat": 105,
+      "heat": 90,
       "url": "https://singpromos.com/video-games/steam-winter-sale-2026-now-on-with-pc-game-deals-311231/",
       "source": {
         "name": "SINGPromos",
@@ -357,7 +454,7 @@
       },
       "desc": "Stock up on frozen favourites, festive treats, household essentials and supermarket bargains.",
       "expiry": "Ends 23 Dec",
-      "heat": 145,
+      "heat": 130,
       "url": "https://singpromos.com/dining-restaurants-food/sheng-siong-weekly-deals-with-up-to-66-off-and-1-for-1-offers-till-23-dec-2026-311185/",
       "source": {
         "name": "SINGPromos",
@@ -394,7 +491,7 @@
       },
       "desc": "15 Pokémon to collect, two trading cards with every toy and a digital gaming experience",
       "expiry": "Ends 20 Jan",
-      "heat": 140,
+      "heat": 125,
       "url": "https://singpromos.com/dining-restaurants-food/mcdonalds-spore-free-pokemon-toys-with-happy-meals-till-20-jan-2027-311168/",
       "source": {
         "name": "SINGPromos",
@@ -467,7 +564,7 @@
       },
       "desc": "Daily flash deals, IT accessories from $1 and bargains in a new air-conditioned venue",
       "expiry": "Ends 20 Dec",
-      "heat": 135,
+      "heat": 120,
       "url": "https://singpromos.com/warehouse-sales/best-denki-warehouse-clearance-sale-with-up-to-90-off-until-20-dec-2026-311152/",
       "source": {
         "name": "SINGPromos",
@@ -697,42 +794,6 @@
       "first_seen": "2026-11-30"
     },
     {
-      "id": "mcdonald-s-singapore-launching-new-spicy-chicken-tenders-wit",
-      "title": "McDonald’s Singapore Launching New Spicy Chicken Tenders with FREE Sampling on Feb 12 & 13 - Great Deals Singapore",
-      "store": "Cotton On",
-      "categories": [
-        "food"
-      ],
-      "icon": "🍜",
-      "badges": [
-        {
-          "type": "new",
-          "label": "MCDONALD'S"
-        },
-        {
-          "type": "free",
-          "label": "FREE"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "See source for how to redeem"
-      },
-      "desc": "McDonald’s Singapore Launching New Spicy Chicken Tenders with FREE Sampling on Feb 12 & 13 Great Deals Singapore",
-      "expiry": "Check link for dates",
-      "heat": 90,
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTzN1bXpqWjhWWDJzdng2cnNiRGRvSl9TTkd5Y2xiQVNTTGdDWGZzeGdpcWlBVmp5VXJHdlo3X1JoVDVZVm0zdTM3SFFNcDBObFVnY3ZfYV95TXlQQjk1dkk4Y25CbzM5bWpRTTBaaGQta1F0ejN4QlhWMDhDU2o0VjlCRjQxWUlPQXlpN1VhRUZQcmNXUWU3YmhVNA?oc=5",
-      "source": {
-        "name": "Great Deals Singapore",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTzN1bXpqWjhWWDJzdng2cnNiRGRvSl9TTkd5Y2xiQVNTTGdDWGZzeGdpcWlBVmp5VXJHdlo3X1JoVDVZVm0zdTM3SFFNcDBObFVnY3ZfYV95TXlQQjk1dkk4Y25CbzM5bWpRTTBaaGQta1F0ejN4QlhWMDhDU2o0VjlCRjQxWUlPQXlpN1VhRUZQcmNXUWU3YmhVNA?oc=5"
-      },
-      "brand": "Cotton On",
-      "expires_at": "",
-      "upcoming": false,
-      "starts_at": "",
-      "first_seen": "2026-11-24"
-    },
-    {
       "id": "muji-online-exclusive-sale-just-dropped-with-up-to-40-off-ho",
       "title": "MUJI Online Exclusive Sale Just Dropped with Up to 40% OFF Home and Living Picks Till April 30 - Great Deals Singapore",
       "store": "Muji",
@@ -913,42 +974,6 @@
       "first_seen": "2026-11-04"
     },
     {
-      "id": "uniqlo-singapore-giving-away-free-lunch-bags-during-thank-yo",
-      "title": "UNIQLO Singapore Giving Away FREE Lunch Bags During Thank You Festival From May 22 to 28 - Great Deals Singapore",
-      "store": "Uniqlo",
-      "categories": [
-        "entertainment"
-      ],
-      "icon": "🎮",
-      "badges": [
-        {
-          "type": "new",
-          "label": "UNIQLO"
-        },
-        {
-          "type": "free",
-          "label": "FREE"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "See source for how to redeem"
-      },
-      "desc": "UNIQLO Singapore Giving Away FREE Lunch Bags During Thank You Festival From May 22 to 28 Great Deals Singapore",
-      "expiry": "Check link for dates",
-      "heat": 90,
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZkpXWDN1NEVRbjFVZk9ya2Z3QzdYVS11MWlPanhDV0xKcGVWbG5BTU9aNktyaktxVFEyR010QXdQTTcybDlJZXh3YTZvVWNVc0pLWjR5WHpoVUE3Q0pOYzYtbzExSnlERVdPV3dFc09IWUZweE5YelJTeGRvVVJDVVJjZzgzbXd1NHJuNi1vNkRfMXYtaWs3cjd6NDhHQWpq?oc=5",
-      "source": {
-        "name": "Great Deals Singapore",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZkpXWDN1NEVRbjFVZk9ya2Z3QzdYVS11MWlPanhDV0xKcGVWbG5BTU9aNktyaktxVFEyR010QXdQTTcybDlJZXh3YTZvVWNVc0pLWjR5WHpoVUE3Q0pOYzYtbzExSnlERVdPV3dFc09IWUZweE5YelJTeGRvVVJDVVJjZzgzbXd1NHJuNi1vNkRfMXYtaWs3cjd6NDhHQWpq?oc=5"
-      },
-      "brand": "Uniqlo",
-      "expires_at": "",
-      "upcoming": false,
-      "starts_at": "",
-      "first_seen": "2026-11-04"
-    },
-    {
       "id": "cotton-on-isn-t-leaving-sg-anytime-soon-you-can-swing-by-thi",
       "title": "Cotton On Isn’t Leaving SG Anytime Soon & You Can Swing By This Weekend For Free Matcha To Celebrate - TheSmartLocal",
       "store": "Cotton On",
@@ -1109,7 +1134,7 @@
       },
       "desc": "Mix and match handcrafted favourites, with Apple Pay and Google Pay accepted in-store",
       "expiry": "Ends 20 Dec",
-      "heat": 170,
+      "heat": 155,
       "url": "https://singpromos.com/dining-restaurants-food/starbucks-spore-1-for-1-tall-drinks-with-trust-bank-cards-until-20-dec-2026-311229/",
       "source": {
         "name": "SINGPromos",
@@ -1224,8 +1249,7 @@
       "first_seen": "2026-07-05",
       "expires_at": "2027-07-10",
       "upcoming": false,
-      "starts_at": "",
-      "status": "claimed"
+      "starts_at": ""
     },
     {
       "id": "gaincity-jul-voucher",
@@ -1291,8 +1315,7 @@
       "expires_at": "2027-07-31",
       "upcoming": false,
       "starts_at": "",
-      "image": "images/deals/challenger-ms365.jpg",
-      "status": "claimed"
+      "image": "images/deals/challenger-ms365.jpg"
     },
     {
       "id": "courts-get7",
