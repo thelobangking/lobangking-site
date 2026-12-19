@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "categories": [
     {
       "id": "all",
@@ -127,14 +127,10 @@
     "GOLDLION",
     "Gain City",
     "Giant",
-    "HP",
     "HarbourFront Centre",
     "Harvey Norman",
     "KFC",
-    "Kei Kaisendon",
-    "Kenny Rogers Roasters",
     "McDonald's",
-    "Michael Kors",
     "Moley Apparels",
     "Muji",
     "Nike",
@@ -143,7 +139,6 @@
     "Popeyes",
     "Punggol GRC",
     "REFASH",
-    "SUKIYA",
     "SUSHIRO",
     "Sheng Siong",
     "Shihlin",
@@ -153,11 +148,9 @@
     "Starbucks",
     "Swensen's",
     "TANGS",
-    "Takagi Ramen",
     "Toys“R”Us",
     "Uniqlo",
     "Universal Studios Singapore",
-    "Welcia",
     "Xiaomi",
     "Yellow Ribbon",
     "Zenyum"
@@ -992,198 +985,6 @@
       "first_seen": "2026-11-04"
     },
     {
-      "id": "michael-kors-sale",
-      "title": "Up to 55% off designer handbags, shoes & watches",
-      "store": "Michael Kors · Online & boutiques",
-      "categories": [
-        "fashion"
-      ],
-      "icon": "👜",
-      "badges": [
-        {
-          "type": "discount",
-          "label": "UP TO 55% OFF"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "Online & in-boutique — prices as marked"
-      },
-      "desc": "Official Michael Kors sale with further reductions across designer handbags, shoes, watches and clothing — over 1,000 styles. Example: the Ava extra-small Saffiano crossbody is down from $430 to $189.",
-      "expiry": "While stocks last",
-      "expires_at": "",
-      "url": "https://www.michaelkors.global/sg/en/sale/",
-      "source": {
-        "name": "Michael Kors",
-        "url": "https://www.michaelkors.global/sg/en/sale/"
-      },
-      "brand": "Michael Kors",
-      "heat": 375,
-      "first_seen": "2026-11-03",
-      "starts_at": "",
-      "upcoming": false
-    },
-    {
-      "id": "sukiya-shrimp-miso",
-      "title": "Shrimp Ball Miso Soup from $2.90",
-      "store": "SUKIYA · All 30 halal outlets",
-      "brand": "SUKIYA",
-      "categories": [
-        "food"
-      ],
-      "icon": "🍲",
-      "badges": [
-        {
-          "type": "discount",
-          "label": "FROM $2.90"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "Dine-in at all outlets islandwide"
-      },
-      "desc": "New Shrimp Ball Miso Soup for a limited time — order it on its own or upgrade any regular miso soup for just $2.90. Available at all 30 Halal-certified SUKIYA outlets.",
-      "expiry": "While stocks last",
-      "heat": 285,
-      "url": "https://sg.everydayonsales.com/promotions-freebies/",
-      "source": {
-        "name": "EverydayOnSales",
-        "url": "https://sg.everydayonsales.com/promotions-freebies/"
-      },
-      "first_seen": "2026-11-03",
-      "expires_at": "",
-      "upcoming": false,
-      "starts_at": ""
-    },
-    {
-      "id": "takagi-ramen-1for1-ndp",
-      "title": "Ultimate 1-for-1 ramen & rice bowls",
-      "store": "Takagi Ramen · Delivery & outlets",
-      "brand": "Takagi Ramen",
-      "categories": [
-        "food"
-      ],
-      "icon": "🍜",
-      "badges": [
-        {
-          "type": "discount",
-          "label": "1-FOR-1"
-        }
-      ],
-      "access": {
-        "type": "app",
-        "label": "GrabFood, Foodpanda or order direct"
-      },
-      "desc": "NDP-season Ultimate 1-for-1 on selected ramen and rice bowls — great-value Japanese comfort food via GrabFood, Foodpanda or direct ordering.",
-      "expiry": "While stocks last",
-      "heat": 280,
-      "url": "https://sg.everydayonsales.com/promotions-freebies/",
-      "source": {
-        "name": "EverydayOnSales",
-        "url": "https://sg.everydayonsales.com/promotions-freebies/"
-      },
-      "first_seen": "2026-11-03",
-      "expires_at": "",
-      "upcoming": false,
-      "starts_at": ""
-    },
-    {
-      "id": "kennyrogers-670-meals",
-      "title": "$6.70 rice or pasta meals islandwide",
-      "store": "Kenny Rogers Roasters · Islandwide",
-      "brand": "Kenny Rogers Roasters",
-      "categories": [
-        "food"
-      ],
-      "icon": "🍗",
-      "badges": [
-        {
-          "type": "discount",
-          "label": "$6.70 MEALS"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "Selected outlets & online ordering"
-      },
-      "desc": "Rice or pasta meals for just $6.70 each — an easy, wallet-friendly lunch or dinner at selected Kenny Rogers Roasters outlets islandwide and via online ordering.",
-      "expiry": "While stocks last",
-      "heat": 270,
-      "url": "https://sg.everydayonsales.com/promotions-freebies/",
-      "source": {
-        "name": "EverydayOnSales",
-        "url": "https://sg.everydayonsales.com/promotions-freebies/"
-      },
-      "first_seen": "2026-11-03",
-      "expires_at": "",
-      "upcoming": false,
-      "starts_at": ""
-    },
-    {
-      "id": "welcia-kose-beauty",
-      "title": "Up to 50% off KOSE beauty + free gifts",
-      "store": "Welcia · KOSE brands",
-      "brand": "Welcia",
-      "categories": [
-        "fashion"
-      ],
-      "icon": "💄",
-      "badges": [
-        {
-          "type": "discount",
-          "label": "UP TO 50% OFF"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "In-store at Welcia outlets"
-      },
-      "desc": "Up to 50% off selected KOSE beauty brands including SEKKISEI, ONE BY KOSÉ and FASIO, plus exclusive SEKKISEI x Monchhichi gifts, foldable bags and deluxe samples with qualifying purchases.",
-      "expiry": "While stocks last",
-      "heat": 265,
-      "url": "https://sg.everydayonsales.com/promotions-freebies/",
-      "source": {
-        "name": "EverydayOnSales",
-        "url": "https://sg.everydayonsales.com/promotions-freebies/"
-      },
-      "first_seen": "2026-11-03",
-      "expires_at": "",
-      "upcoming": false,
-      "starts_at": ""
-    },
-    {
-      "id": "hp-double7-savings",
-      "title": "Double 7: up to $120 off HP laptops & printers",
-      "store": "HP Singapore Online Store",
-      "brand": "HP",
-      "categories": [
-        "electronics"
-      ],
-      "icon": "💻",
-      "badges": [
-        {
-          "type": "discount",
-          "label": "UP TO $120 OFF"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "Sitewide vouchers at HP online store"
-      },
-      "desc": "HP's Double 7 sale: sitewide vouchers worth up to $120 off selected HP AI laptops, workstations, printers and accessories. Upgrade your tech for less while the offer lasts.",
-      "expiry": "While stocks last",
-      "heat": 260,
-      "url": "https://sg.everydayonsales.com/promotions-freebies/",
-      "source": {
-        "name": "EverydayOnSales",
-        "url": "https://sg.everydayonsales.com/promotions-freebies/"
-      },
-      "first_seen": "2026-11-03",
-      "expires_at": "",
-      "upcoming": false,
-      "starts_at": ""
-    },
-    {
       "id": "sothys-july-skincare",
       "title": "10% off + gifts worth up to $106",
       "store": "Sothys Singapore",
@@ -1247,38 +1048,6 @@
       "image": "images/up-orchard-hotel.jpg",
       "first_seen": "2026-11-03",
       "upcoming": true
-    },
-    {
-      "id": "kei-kaisendon-premium-set",
-      "title": "Premium Kaisendon set from $22.95++",
-      "store": "Kei Kaisendon",
-      "brand": "Kei Kaisendon",
-      "categories": [
-        "food"
-      ],
-      "icon": "🍥",
-      "badges": [
-        {
-          "type": "discount",
-          "label": "FROM $22.95++"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "Dine-in"
-      },
-      "desc": "Kei Kaisendon's Premium Set Meal: an authentic Japanese kaisendon served with side dishes and a drink for $22.95++ (usual $24.95++) — a worthwhile treat for seafood lovers.",
-      "expiry": "While stocks last",
-      "expires_at": "",
-      "starts_at": "",
-      "heat": 180,
-      "url": "https://sg.everydayonsales.com/promotions-freebies/",
-      "source": {
-        "name": "EverydayOnSales",
-        "url": "https://sg.everydayonsales.com/promotions-freebies/"
-      },
-      "first_seen": "2026-11-03",
-      "upcoming": false
     },
     {
       "id": "safra-members-enjoy-1-for-1-universal-studios-singapore-tick",
