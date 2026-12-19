@@ -327,7 +327,8 @@
       "upcoming": false,
       "starts_at": "",
       "first_seen": "2026-12-18",
-      "image": "images/deals/fairprice-3-for-25-ben-jerry-s-more-deals-till-23-dec-2026.jpg"
+      "image": "images/deals/fairprice-3-for-25-ben-jerry-s-more-deals-till-23-dec-2026.jpg",
+      "status": "claimed"
     },
     {
       "id": "jisulife-table-fan-pro-3-with-air-purification-and-100-speed",
@@ -502,7 +503,8 @@
       "upcoming": false,
       "starts_at": "",
       "first_seen": "2026-12-17",
-      "image": "images/deals/mcdonald-s-s-pore-free-pok-mon-toys-with-happy-meals-till-20.jpg"
+      "image": "images/deals/mcdonald-s-s-pore-free-pok-mon-toys-with-happy-meals-till-20.jpg",
+      "status": "claimed"
     },
     {
       "id": "massive-muji-clearance-sale-with-up-to-70-off-clothes-homewa",
@@ -1249,7 +1251,8 @@
       "first_seen": "2026-07-05",
       "expires_at": "2027-07-10",
       "upcoming": false,
-      "starts_at": ""
+      "starts_at": "",
+      "status": "claimed"
     },
     {
       "id": "gaincity-jul-voucher",
@@ -1315,7 +1318,8 @@
       "expires_at": "2027-07-31",
       "upcoming": false,
       "starts_at": "",
-      "image": "images/deals/challenger-ms365.jpg"
+      "image": "images/deals/challenger-ms365.jpg",
+      "status": "claimed"
     },
     {
       "id": "courts-get7",
