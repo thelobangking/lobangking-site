@@ -118,6 +118,7 @@
     "BEST Denki",
     "Best Denki",
     "BreadTalk",
+    "Burger King",
     "Challenger",
     "Courts",
     "Decathlon",
@@ -150,11 +151,145 @@
     "Toys“R”Us",
     "Uniqlo",
     "Universal Studios Singapore",
-    "Xiaomi",
     "Yellow Ribbon",
     "Zenyum"
   ],
   "deals": [
+    {
+      "id": "burger-king-s-pore-has-1-for-1-truffle-mac-cheese-bites-get-",
+      "title": "Burger King S’pore Has 1-for-1 Truffle Mac & Cheese Bites – Get 10 Pieces for $5 till 21 Dec",
+      "store": "Burger King",
+      "categories": [
+        "food"
+      ],
+      "icon": "🍜",
+      "badges": [
+        {
+          "type": "new",
+          "label": "BURGER KING"
+        },
+        {
+          "type": "discount",
+          "label": "1-FOR-1"
+        }
+      ],
+      "access": {
+        "type": "easy",
+        "label": "See source for how to redeem"
+      },
+      "desc": "Enjoy crispy, cheesy bites at just 50 cents each",
+      "expiry": "Ends 21 Dec",
+      "heat": 160,
+      "url": "https://singpromos.com/dining-restaurants-food/burger-king-spore-has-1-for-1-truffle-mac-cheese-bites-get-10-pieces-for-5-till-21-dec-311311/",
+      "source": {
+        "name": "SINGPromos",
+        "url": "https://singpromos.com/dining-restaurants-food/burger-king-spore-has-1-for-1-truffle-mac-cheese-bites-get-10-pieces-for-5-till-21-dec-311311/"
+      },
+      "brand": "Burger King",
+      "expires_at": "2026-12-21",
+      "upcoming": false,
+      "starts_at": "",
+      "first_seen": "2026-12-20",
+      "spotlight": true,
+      "image": "images/deals/burger-king-s-pore-has-1-for-1-truffle-mac-cheese-bites-get-.jpg"
+    },
+    {
+      "id": "starbucks-s-pore-offers-tall-drinks-at-just-s-4-90-each-min-",
+      "title": "Starbucks S’pore Offers Tall Drinks at Just S$4.90 Each (Min. 2) from 21-23 Dec 2026",
+      "store": "Starbucks",
+      "categories": [
+        "food"
+      ],
+      "icon": "🍜",
+      "badges": [
+        {
+          "type": "new",
+          "label": "STARBUCKS"
+        }
+      ],
+      "access": {
+        "type": "easy",
+        "label": "See source for how to redeem"
+      },
+      "desc": "Redeem up to three vouchers and enjoy festive favourites at a bargain",
+      "expiry": "Ends 23 Dec",
+      "heat": 150,
+      "url": "https://singpromos.com/dining-restaurants-food/starbucks-spore-offers-tall-drinks-at-just-s4-90-each-min-2-from-21-23-dec-2026-311283/",
+      "source": {
+        "name": "SINGPromos",
+        "url": "https://singpromos.com/dining-restaurants-food/starbucks-spore-offers-tall-drinks-at-just-s4-90-each-min-2-from-21-23-dec-2026-311283/"
+      },
+      "brand": "Starbucks",
+      "expires_at": "2026-12-23",
+      "upcoming": true,
+      "starts_at": "2026-12-21",
+      "first_seen": "2026-12-20",
+      "image": "images/deals/starbucks-s-pore-offers-tall-drinks-at-just-s-4-90-each-min-.jpg"
+    },
+    {
+      "id": "kenangan-coffee-s-pore-1-for-1-payday-promo-from-21-23-dec-2",
+      "title": "Kenangan Coffee S’pore 1-for-1 Payday Promo from 21 – 23 Dec 2026",
+      "store": "Kenangan Coffee",
+      "categories": [
+        "food"
+      ],
+      "icon": "🍜",
+      "badges": [
+        {
+          "type": "discount",
+          "label": "1-FOR-1"
+        }
+      ],
+      "access": {
+        "type": "app",
+        "label": "App or membership may be needed"
+      },
+      "desc": "Double the coffee enjoyment with this app-exclusive treat before Christmas",
+      "expiry": "Ends 23 Dec",
+      "heat": 135,
+      "url": "https://singpromos.com/dining-restaurants-food/kenangan-coffee-spore-1-for-1-payday-promo-from-21-23-dec-2026-311333/",
+      "source": {
+        "name": "SINGPromos",
+        "url": "https://singpromos.com/dining-restaurants-food/kenangan-coffee-spore-1-for-1-payday-promo-from-21-23-dec-2026-311333/"
+      },
+      "expires_at": "2026-12-23",
+      "upcoming": true,
+      "starts_at": "2026-12-21",
+      "first_seen": "2026-12-20",
+      "image": "images/deals/kenangan-coffee-s-pore-1-for-1-payday-promo-from-21-23-dec-2.jpg"
+    },
+    {
+      "id": "shell-s-pore-extends-23-off-fuel-for-go-members-with-all-ban",
+      "title": "Shell S’pore Extends 23% Off Fuel for GO+ Members with All Bank Cards Till 21 Dec 2026, 7am",
+      "store": "Shell",
+      "categories": [
+        "transport"
+      ],
+      "icon": "🚗",
+      "badges": [
+        {
+          "type": "discount",
+          "label": "23% OFF"
+        }
+      ],
+      "access": {
+        "type": "app",
+        "label": "App or membership may be needed"
+      },
+      "desc": "Up to one redemption in the Shell Asia app, with instant savings across all fuel grades",
+      "expiry": "Ends 21 Dec",
+      "heat": 125,
+      "url": "https://singpromos.com/motor-vehicles/shell-spore-extends-23-off-fuel-for-go-members-with-all-bank-cards-till-21-dec-2026-7am-311325/",
+      "source": {
+        "name": "SINGPromos",
+        "url": "https://singpromos.com/motor-vehicles/shell-spore-extends-23-off-fuel-for-go-members-with-all-bank-cards-till-21-dec-2026-7am-311325/"
+      },
+      "expires_at": "2026-12-21",
+      "upcoming": false,
+      "starts_at": "",
+      "first_seen": "2026-12-20",
+      "image": "images/deals/shell-s-pore-extends-23-off-fuel-for-go-members-with-all-ban.jpg"
+    },
     {
       "id": "kfc-s-pore-offers-chicken-wafflewich-breakfast-set-at-5-50-f",
       "title": "KFC S’pore Offers Chicken Wafflewich Breakfast Set at $5.50 from 21 to 24 Dec",
@@ -175,7 +310,7 @@
       },
       "desc": "Freshly made waffles, crispy hash brown and a comforting cup of white coffee",
       "expiry": "Ends 24 Dec",
-      "heat": 150,
+      "heat": 130,
       "url": "https://singpromos.com/dining-restaurants-food/kfc-spore-offers-chicken-wafflewich-breakfast-set-at-5-50-from-21-to-24-dec-311275/",
       "source": {
         "name": "SINGPromos",
@@ -186,8 +321,7 @@
       "upcoming": false,
       "starts_at": "",
       "first_seen": "2026-12-19",
-      "image": "images/deals/kfc-s-pore-offers-chicken-wafflewich-breakfast-set-at-5-50-f.jpg",
-      "spotlight": true
+      "image": "images/deals/kfc-s-pore-offers-chicken-wafflewich-breakfast-set-at-5-50-f.jpg"
     },
     {
       "id": "mcdonald-s-s-pore-20pc-mcnuggets-going-for-just-9-90-till-20",
@@ -209,7 +343,7 @@
       },
       "desc": "App-exclusive deal with four dipping sauces and no minimum purchase for Mobile Order",
       "expiry": "Ends 20 Dec",
-      "heat": 145,
+      "heat": 125,
       "url": "https://singpromos.com/dining-restaurants-food/mcdonalds-spore-20pc-mcnuggets-going-for-just-9-90-till-20-dec-2026-311263/",
       "source": {
         "name": "SINGPromos",
@@ -242,7 +376,7 @@
       },
       "desc": "Physical $10 and $50 vouchers can be combined with eligible in-app fuel offers",
       "expiry": "Ends 31 Dec",
-      "heat": 115,
+      "heat": 95,
       "url": "https://singpromos.com/motor-vehicles/shell-spore-offers-900-in-fuel-vouchers-for-600-and-400-for-300-till-31-dec-2026-311291/",
       "source": {
         "name": "SINGPromos",
@@ -278,7 +412,7 @@
       },
       "desc": "Save $7 on Norwegian salmon and enjoy additional CHAS Orange savings this Friday",
       "expiry": "Ends 20 Dec",
-      "heat": 160,
+      "heat": 140,
       "url": "https://singpromos.com/dining-restaurants-food/fairprice-3-day-specials-till-20-dec-features-coca-cola-ferrero-rocher-up-to-77-off-311241/",
       "source": {
         "name": "SINGPromos",
@@ -315,7 +449,7 @@
       },
       "desc": "Save 50% on New Zealand Natural ice cream with free Link membership",
       "expiry": "Ends 23 Dec",
-      "heat": 145,
+      "heat": 125,
       "url": "https://singpromos.com/dining-restaurants-food/fairprice-3-for-25-ben-jerrys-more-deals-till-23-dec-2026-311213/",
       "source": {
         "name": "SINGPromos",
@@ -326,8 +460,7 @@
       "upcoming": false,
       "starts_at": "",
       "first_seen": "2026-12-18",
-      "image": "images/deals/fairprice-3-for-25-ben-jerry-s-more-deals-till-23-dec-2026.jpg",
-      "status": "claimed"
+      "image": "images/deals/fairprice-3-for-25-ben-jerry-s-more-deals-till-23-dec-2026.jpg"
     },
     {
       "id": "jisulife-table-fan-pro-3-with-air-purification-and-100-speed",
@@ -349,7 +482,7 @@
       },
       "desc": "Rechargeable 10,000mAh battery, seven-colour ambient lighting and a one-year warranty",
       "expiry": "Check link for dates",
-      "heat": 120,
+      "heat": 100,
       "url": "https://singpromos.com/household/jisulife-sg-table-fan-pro-3-with-air-purification-and-100-speed-levels-on-shopee-sg-311205/",
       "source": {
         "name": "SINGPromos",
@@ -361,70 +494,6 @@
       "starts_at": "",
       "first_seen": "2026-12-18",
       "image": "images/deals/jisulife-table-fan-pro-3-with-air-purification-and-100-speed.jpg"
-    },
-    {
-      "id": "giant-s-pore-has-haagen-dazs-3-for-25-more-deals-till-23-dec",
-      "title": "Giant S’pore Has Haagen-Dazs 3-for-$25 & More Deals till 23 Dec 2026",
-      "store": "Giant",
-      "categories": [
-        "food"
-      ],
-      "icon": "🍜",
-      "badges": [
-        {
-          "type": "free",
-          "label": "FREE"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "See source for how to redeem"
-      },
-      "desc": "Save up to 62% on selected essentials, with festive chocolates, snacks and buy-one-get-one-free deals.",
-      "expiry": "Ends 23 Dec",
-      "heat": 95,
-      "url": "https://singpromos.com/dining-restaurants-food/giant-spore-has-haagen-dazs-3-for-25-more-deals-till-23-dec-2026-311199/",
-      "source": {
-        "name": "SINGPromos",
-        "url": "https://singpromos.com/dining-restaurants-food/giant-spore-has-haagen-dazs-3-for-25-more-deals-till-23-dec-2026-311199/"
-      },
-      "expires_at": "2026-12-23",
-      "upcoming": false,
-      "starts_at": "",
-      "first_seen": "2026-12-18",
-      "image": "images/deals/giant-s-pore-has-haagen-dazs-3-for-25-more-deals-till-23-dec.jpg"
-    },
-    {
-      "id": "steam-winter-sale-2026-now-on-with-pc-game-deals",
-      "title": "Steam Winter Sale 2026 Now On With PC Game Deals",
-      "store": "Steam Winter Sale 2026",
-      "categories": [
-        "entertainment"
-      ],
-      "icon": "🎮",
-      "badges": [
-        {
-          "type": "new",
-          "label": "NEW"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "See source for how to redeem"
-      },
-      "desc": "Discounts of 90% or more on selected games, plus voting for the 2026 Steam Awards",
-      "expiry": "Check link for dates",
-      "heat": 90,
-      "url": "https://singpromos.com/video-games/steam-winter-sale-2026-now-on-with-pc-game-deals-311231/",
-      "source": {
-        "name": "SINGPromos",
-        "url": "https://singpromos.com/video-games/steam-winter-sale-2026-now-on-with-pc-game-deals-311231/"
-      },
-      "expires_at": "",
-      "upcoming": false,
-      "starts_at": "",
-      "first_seen": "2026-12-18",
-      "image": "images/deals/steam-winter-sale-2026-now-on-with-pc-game-deals.jpg"
     },
     {
       "id": "sheng-siong-weekly-deals-with-up-to-66-off-and-1-for-1-offer",
@@ -454,7 +523,7 @@
       },
       "desc": "Stock up on frozen favourites, festive treats, household essentials and supermarket bargains.",
       "expiry": "Ends 23 Dec",
-      "heat": 130,
+      "heat": 110,
       "url": "https://singpromos.com/dining-restaurants-food/sheng-siong-weekly-deals-with-up-to-66-off-and-1-for-1-offers-till-23-dec-2026-311185/",
       "source": {
         "name": "SINGPromos",
@@ -466,44 +535,6 @@
       "starts_at": "",
       "first_seen": "2026-12-17",
       "image": "images/deals/sheng-siong-weekly-deals-with-up-to-66-off-and-1-for-1-offer.jpg"
-    },
-    {
-      "id": "mcdonald-s-s-pore-free-pok-mon-toys-with-happy-meals-till-20",
-      "title": "McDonald’s S’pore Free Pokémon Toys With Happy Meals Till 20 Jan 2027",
-      "store": "McDonald's",
-      "categories": [
-        "food"
-      ],
-      "icon": "🍜",
-      "badges": [
-        {
-          "type": "new",
-          "label": "MCDONALD'S"
-        },
-        {
-          "type": "free",
-          "label": "FREE"
-        }
-      ],
-      "access": {
-        "type": "app",
-        "label": "App or membership may be needed"
-      },
-      "desc": "15 Pokémon to collect, two trading cards with every toy and a digital gaming experience",
-      "expiry": "Ends 20 Jan",
-      "heat": 125,
-      "url": "https://singpromos.com/dining-restaurants-food/mcdonalds-spore-free-pokemon-toys-with-happy-meals-till-20-jan-2027-311168/",
-      "source": {
-        "name": "SINGPromos",
-        "url": "https://singpromos.com/dining-restaurants-food/mcdonalds-spore-free-pokemon-toys-with-happy-meals-till-20-jan-2027-311168/"
-      },
-      "brand": "McDonald's",
-      "expires_at": "2027-01-20",
-      "upcoming": false,
-      "starts_at": "",
-      "first_seen": "2026-12-17",
-      "image": "images/deals/mcdonald-s-s-pore-free-pok-mon-toys-with-happy-meals-till-20.jpg",
-      "status": "claimed"
     },
     {
       "id": "massive-muji-clearance-sale-with-up-to-70-off-clothes-homewa",
@@ -540,43 +571,6 @@
       "upcoming": false,
       "starts_at": "",
       "first_seen": "2026-12-17"
-    },
-    {
-      "id": "best-denki-warehouse-clearance-sale-with-up-to-90-off-until-",
-      "title": "Best Denki Warehouse Clearance Sale with Up to 90% Off until 20 Dec 2026",
-      "store": "Best Denki",
-      "categories": [
-        "transport"
-      ],
-      "icon": "🚗",
-      "badges": [
-        {
-          "type": "new",
-          "label": "BEST DENKI"
-        },
-        {
-          "type": "discount",
-          "label": "90% OFF"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "See source for how to redeem"
-      },
-      "desc": "Daily flash deals, IT accessories from $1 and bargains in a new air-conditioned venue",
-      "expiry": "Ends 20 Dec",
-      "heat": 120,
-      "url": "https://singpromos.com/warehouse-sales/best-denki-warehouse-clearance-sale-with-up-to-90-off-until-20-dec-2026-311152/",
-      "source": {
-        "name": "SINGPromos",
-        "url": "https://singpromos.com/warehouse-sales/best-denki-warehouse-clearance-sale-with-up-to-90-off-until-20-dec-2026-311152/"
-      },
-      "brand": "Best Denki",
-      "expires_at": "2026-12-20",
-      "upcoming": false,
-      "starts_at": "",
-      "first_seen": "2026-12-16",
-      "image": "images/deals/best-denki-warehouse-clearance-sale-with-up-to-90-off-until-.jpg"
     },
     {
       "id": "best-denki-warehouse-stock-clearance-has-up-to-90-off-tvs-la",
@@ -831,42 +825,6 @@
       "first_seen": "2026-11-23"
     },
     {
-      "id": "xiaomi-18-pro-at-singtel-is-the-free-redmi-pad-2-worth-it-da",
-      "title": "Xiaomi 18 Pro at Singtel: Is the Free REDMI Pad 2 Worth It? - DANAMIC",
-      "store": "Xiaomi",
-      "categories": [
-        "electronics"
-      ],
-      "icon": "💻",
-      "badges": [
-        {
-          "type": "new",
-          "label": "XIAOMI"
-        },
-        {
-          "type": "free",
-          "label": "FREE"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "See source for how to redeem"
-      },
-      "desc": "Xiaomi 18 Pro at Singtel: Is the Free REDMI Pad 2 Worth It? DANAMIC",
-      "expiry": "Check link for dates",
-      "heat": 90,
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUTAzSGJKZTd6MXE0UEVHRjZSTE5rV1NNamdlSEdjUXhlY3VsUkUzU2tmTUl6Ti02UE42NWVkNTJ2Rmk4MVFOTWtmbmVYYnByMXcxZ3FQZ2NGUXlOcm5HMWpfdG1zMDN5eU5kRXpibkZGUi10YzN0Q0FpbDhHZ3ZfdllBaXFZejFnaDEzNmNIOW5hTkU?oc=5",
-      "source": {
-        "name": "DANAMIC",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUTAzSGJKZTd6MXE0UEVHRjZSTE5rV1NNamdlSEdjUXhlY3VsUkUzU2tmTUl6Ti02UE42NWVkNTJ2Rmk4MVFOTWtmbmVYYnByMXcxZ3FQZ2NGUXlOcm5HMWpfdG1zMDN5eU5kRXpibkZGUi10YzN0Q0FpbDhHZ3ZfdllBaXFZejFnaDEzNmNIOW5hTkU?oc=5"
-      },
-      "brand": "Xiaomi",
-      "expires_at": "",
-      "upcoming": false,
-      "starts_at": "",
-      "first_seen": "2026-11-23"
-    },
-    {
       "id": "uniqlo-singapore-giving-away-free-mini-fleece-jacket-charms-",
       "title": "UNIQLO Singapore Giving Away FREE Mini Fleece Jacket Charms and Travel Bags From Nov 20 - Great Deals Singapore",
       "store": "Uniqlo",
@@ -1063,7 +1021,7 @@
       },
       "desc": "Mix and match handcrafted favourites, with Apple Pay and Google Pay accepted in-store",
       "expiry": "Ends 20 Dec",
-      "heat": 155,
+      "heat": 135,
       "url": "https://singpromos.com/dining-restaurants-food/starbucks-spore-1-for-1-tall-drinks-with-trust-bank-cards-until-20-dec-2026-311229/",
       "source": {
         "name": "SINGPromos",
@@ -1178,8 +1136,7 @@
       "first_seen": "2026-07-05",
       "expires_at": "2027-07-10",
       "upcoming": false,
-      "starts_at": "",
-      "status": "claimed"
+      "starts_at": ""
     },
     {
       "id": "gaincity-jul-voucher",
@@ -1245,8 +1202,7 @@
       "expires_at": "2027-07-31",
       "upcoming": false,
       "starts_at": "",
-      "image": "images/deals/challenger-ms365.jpg",
-      "status": "claimed"
+      "image": "images/deals/challenger-ms365.jpg"
     },
     {
       "id": "courts-get7",
