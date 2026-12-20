@@ -190,8 +190,8 @@
       "upcoming": false,
       "starts_at": "",
       "first_seen": "2026-12-20",
-      "spotlight": true,
-      "image": "images/deals/burger-king-s-pore-has-1-for-1-truffle-mac-cheese-bites-get-.jpg"
+      "image": "images/deals/burger-king-s-pore-has-1-for-1-truffle-mac-cheese-bites-get-.jpg",
+      "spotlight": true
     },
     {
       "id": "starbucks-s-pore-offers-tall-drinks-at-just-s-4-90-each-min-",
