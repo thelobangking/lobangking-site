@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "categories": [
     {
       "id": "all",
@@ -119,7 +119,6 @@
     "Best Denki",
     "BreadTalk",
     "Challenger",
-    "Cotton On",
     "Courts",
     "Decathlon",
     "Eu Yan Sang",
@@ -938,78 +937,6 @@
       "upcoming": false,
       "starts_at": "",
       "first_seen": "2026-11-11"
-    },
-    {
-      "id": "muji-jewel-changi-airport-has-an-ongoing-clearance-sale-of-u",
-      "title": "MUJI Jewel Changi Airport Has An Ongoing Clearance Sale of Up To 70% Off Homeware & Clothing - Uchify",
-      "store": "Muji",
-      "categories": [
-        "fashion"
-      ],
-      "icon": "👗",
-      "badges": [
-        {
-          "type": "new",
-          "label": "MUJI"
-        },
-        {
-          "type": "discount",
-          "label": "70% OFF"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "See source for how to redeem"
-      },
-      "desc": "MUJI Jewel Changi Airport Has An Ongoing Clearance Sale of Up To 70% Off Homeware & Clothing Uchify",
-      "expiry": "Check link for dates",
-      "heat": 90,
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5HLURCYlZFbGdZcTk3X2xyUVkyem9IeDVvMXJCU2lxTzRUSExWWW9wS3JOUVFuazN5VkRJYmdNMHdaR0cybnJnX2dnaU5icXgtZWd0SV9Bdzk?oc=5",
-      "source": {
-        "name": "Uchify",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5HLURCYlZFbGdZcTk3X2xyUVkyem9IeDVvMXJCU2lxTzRUSExWWW9wS3JOUVFuazN5VkRJYmdNMHdaR0cybnJnX2dnaU5icXgtZWd0SV9Bdzk?oc=5"
-      },
-      "brand": "Muji",
-      "expires_at": "",
-      "upcoming": false,
-      "starts_at": "",
-      "first_seen": "2026-11-04"
-    },
-    {
-      "id": "cotton-on-isn-t-leaving-sg-anytime-soon-you-can-swing-by-thi",
-      "title": "Cotton On Isn’t Leaving SG Anytime Soon & You Can Swing By This Weekend For Free Matcha To Celebrate - TheSmartLocal",
-      "store": "Cotton On",
-      "categories": [
-        "fashion"
-      ],
-      "icon": "👗",
-      "badges": [
-        {
-          "type": "new",
-          "label": "COTTON ON"
-        },
-        {
-          "type": "free",
-          "label": "FREE"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "See source for how to redeem"
-      },
-      "desc": "Cotton On Isn’t Leaving SG Anytime Soon & You Can Swing By This Weekend For Free Matcha To Celebrate TheSmartLocal",
-      "expiry": "Check link for dates",
-      "heat": 90,
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5YWEsyejk0dlJiTF9jNjJkX3o4RThhXy1zSWlBLXUtc3UyU0ZCMGlBNTRMSEd1QWw4aFZ0YUI2NTRjeXlQbENkZGprZUtOTmJKSFVyOWJuSGxudm9uc1N1ZmxWbndPaTExLTI3WU5IVUzSAXZBVV95cUxOblM4S3NweGJMVnBTNktLSl8tanpYWFlMc3RhNHVBU2k2clBFUmFoNk5hbmZhZC14NmlwNEtJTFdOODdxSl8xSDJ0MVJoMmlKcFMtVTNlY1N5T0ROQ3d4cG5oZ296U0lWNmtBaW96QWdlVGZZc2xB?oc=5",
-      "source": {
-        "name": "TheSmartLocal",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5YWEsyejk0dlJiTF9jNjJkX3o4RThhXy1zSWlBLXUtc3UyU0ZCMGlBNTRMSEd1QWw4aFZ0YUI2NTRjeXlQbENkZGprZUtOTmJKSFVyOWJuSGxudm9uc1N1ZmxWbndPaTExLTI3WU5IVUzSAXZBVV95cUxOblM4S3NweGJMVnBTNktLSl8tanpYWFlMc3RhNHVBU2k2clBFUmFoNk5hbmZhZC14NmlwNEtJTFdOODdxSl8xSDJ0MVJoMmlKcFMtVTNlY1N5T0ROQ3d4cG5oZ296U0lWNmtBaW96QWdlVGZZc2xB?oc=5"
-      },
-      "brand": "Cotton On",
-      "expires_at": "",
-      "upcoming": false,
-      "starts_at": "",
-      "first_seen": "2026-11-04"
     },
     {
       "id": "sothys-july-skincare",
