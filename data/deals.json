@@ -460,7 +460,8 @@
       "upcoming": false,
       "starts_at": "",
       "first_seen": "2026-12-18",
-      "image": "images/deals/fairprice-3-for-25-ben-jerry-s-more-deals-till-23-dec-2026.jpg"
+      "image": "images/deals/fairprice-3-for-25-ben-jerry-s-more-deals-till-23-dec-2026.jpg",
+      "status": "claimed"
     },
     {
       "id": "massive-muji-clearance-sale-with-up-to-70-off-clothes-homewa",
@@ -960,7 +961,8 @@
       "first_seen": "2026-11-03",
       "expires_at": "",
       "upcoming": false,
-      "starts_at": ""
+      "starts_at": "",
+      "status": "claimed"
     },
     {
       "id": "orchard-hotel-nationalday-drinks",
@@ -1133,7 +1135,8 @@
       "first_seen": "2026-07-05",
       "expires_at": "2027-07-10",
       "upcoming": false,
-      "starts_at": ""
+      "starts_at": "",
+      "status": "claimed"
     },
     {
       "id": "gaincity-jul-voucher",
@@ -1199,7 +1202,8 @@
       "expires_at": "2027-07-31",
       "upcoming": false,
       "starts_at": "",
-      "image": "images/deals/challenger-ms365.jpg"
+      "image": "images/deals/challenger-ms365.jpg",
+      "status": "claimed"
     },
     {
       "id": "courts-get7",
@@ -1298,7 +1302,8 @@
       "first_seen": "2026-07-05",
       "expires_at": "2027-07-09",
       "upcoming": false,
-      "starts_at": "2026-07-06"
+      "starts_at": "2026-07-06",
+      "status": "claimed"
     },
     {
       "id": "breadtalk-26th-anniversary",
@@ -1363,7 +1368,8 @@
       "first_seen": "2026-07-05",
       "expires_at": "2027-07-31",
       "upcoming": false,
-      "starts_at": ""
+      "starts_at": "",
+      "status": "claimed"
     },
     {
       "id": "euyansang-online-jul",
@@ -1396,7 +1402,8 @@
       "first_seen": "2026-07-05",
       "expires_at": "2027-07-08",
       "upcoming": false,
-      "starts_at": "2026-07-02"
+      "starts_at": "2026-07-02",
+      "status": "claimed"
     },
     {
       "id": "bestdenki-oppo-x9s",
@@ -1428,7 +1435,8 @@
       "first_seen": "2026-07-05",
       "expires_at": "2027-07-31",
       "upcoming": false,
-      "starts_at": ""
+      "starts_at": "",
+      "status": "claimed"
     },
     {
       "id": "yellowribbon-hellokitty-plush",
@@ -1460,7 +1468,8 @@
       "first_seen": "2026-07-05",
       "expires_at": "2027-07-31",
       "upcoming": false,
-      "starts_at": ""
+      "starts_at": "",
+      "status": "claimed"
     },
     {
       "id": "giant-durian-buffet",
@@ -1493,7 +1502,8 @@
       "expires_at": "2027-07-19",
       "upcoming": true,
       "starts_at": "2026-07-18",
-      "image": "images/up-giant-durian.jpg"
+      "image": "images/up-giant-durian.jpg",
+      "status": "claimed"
     },
     {
       "id": "harbourfront-summer-popup",
@@ -1525,7 +1535,8 @@
       "first_seen": "2026-07-05",
       "expires_at": "2027-07-26",
       "upcoming": false,
-      "starts_at": ""
+      "starts_at": "",
+      "status": "claimed"
     },
     {
       "id": "kfc-drivethru-voucher",
@@ -1557,7 +1568,8 @@
       "first_seen": "2026-07-05",
       "expires_at": "",
       "upcoming": false,
-      "starts_at": ""
+      "starts_at": "",
+      "status": "claimed"
     },
     {
       "id": "zenyum-sonic2-50off",
@@ -1589,7 +1601,8 @@
       "first_seen": "2026-07-05",
       "expires_at": "2027-07-12",
       "upcoming": false,
-      "starts_at": ""
+      "starts_at": "",
+      "status": "claimed"
     },
     {
       "id": "sushiro-myvillage-opening",
@@ -1720,7 +1733,8 @@
       "first_seen": "2026-07-05",
       "expires_at": "2027-07-15",
       "upcoming": false,
-      "starts_at": ""
+      "starts_at": "",
+      "status": "claimed"
     },
     {
       "id": "refash-go-green-market",
