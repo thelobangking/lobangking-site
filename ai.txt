@@ -49,6 +49,7 @@ Disallow: /
 # - ChatGLM-Spider
 # - ChatGPT Agent
 # - ChatGPT-User
+# - ClarityBot
 # - Claude-Agent
 # - Claude-Code
 # - Claude-SearchBot
@@ -145,8 +146,8 @@ Disallow: /
 # - Manus-User
 # - meta-externalagent
 # - Meta-ExternalAgent
-# - meta-externalfetcher
 # - Meta-ExternalFetcher
+# - meta-externalfetcher
 # - meta-webindexer
 # - MiniMaxAgent
 # - MistralAI-Index
@@ -189,6 +190,7 @@ Disallow: /
 # - QwenBot
 # - Reflectionbot
 # - SBIntuitionsBot
+# - Scout
 # - Scrapy
 # - ScryBot
 # - SemrushBot-OCOB
