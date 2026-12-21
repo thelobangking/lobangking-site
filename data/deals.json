@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "categories": [
     {
       "id": "all",
@@ -130,7 +130,6 @@
     "HarbourFront Centre",
     "Harvey Norman",
     "KFC",
-    "McDonald's",
     "Moley Apparels",
     "Muji",
     "Nike",
@@ -324,39 +323,6 @@
       "image": "images/deals/kfc-s-pore-offers-chicken-wafflewich-breakfast-set-at-5-50-f.jpg"
     },
     {
-      "id": "mcdonald-s-s-pore-20pc-mcnuggets-going-for-just-9-90-till-20",
-      "title": "McDonald’s S’pore 20pc McNuggets® Going for Just $9.90 Till 20 Dec 2026",
-      "store": "McDonald's",
-      "categories": [
-        "food"
-      ],
-      "icon": "🍜",
-      "badges": [
-        {
-          "type": "new",
-          "label": "MCDONALD'S"
-        }
-      ],
-      "access": {
-        "type": "app",
-        "label": "App or membership may be needed"
-      },
-      "desc": "App-exclusive deal with four dipping sauces and no minimum purchase for Mobile Order",
-      "expiry": "Ends 20 Dec",
-      "heat": 125,
-      "url": "https://singpromos.com/dining-restaurants-food/mcdonalds-spore-20pc-mcnuggets-going-for-just-9-90-till-20-dec-2026-311263/",
-      "source": {
-        "name": "SINGPromos",
-        "url": "https://singpromos.com/dining-restaurants-food/mcdonalds-spore-20pc-mcnuggets-going-for-just-9-90-till-20-dec-2026-311263/"
-      },
-      "brand": "McDonald's",
-      "expires_at": "2026-12-20",
-      "upcoming": false,
-      "starts_at": "",
-      "first_seen": "2026-12-19",
-      "image": "images/deals/mcdonald-s-s-pore-20pc-mcnuggets-going-for-just-9-90-till-20.jpg"
-    },
-    {
       "id": "shell-s-pore-offers-900-in-fuel-vouchers-for-600-and-400-for",
       "title": "Shell S’pore Offers $900 in Fuel Vouchers for $600 and $400 for $300 Till 31 Dec 2026",
       "store": "Shell",
@@ -387,43 +353,6 @@
       "starts_at": "",
       "first_seen": "2026-12-19",
       "image": "images/deals/shell-s-pore-offers-900-in-fuel-vouchers-for-600-and-400-for.jpg"
-    },
-    {
-      "id": "fairprice-3-day-specials-till-20-dec-features-coca-cola-ferr",
-      "title": "FairPrice 3-Day Specials Till 20 Dec Features Coca-Cola, Ferrero Rocher & Up to 77% Off",
-      "store": "FairPrice",
-      "categories": [
-        "food"
-      ],
-      "icon": "🍜",
-      "badges": [
-        {
-          "type": "new",
-          "label": "FAIRPRICE"
-        },
-        {
-          "type": "discount",
-          "label": "77% OFF"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "See source for how to redeem"
-      },
-      "desc": "Save $7 on Norwegian salmon and enjoy additional CHAS Orange savings this Friday",
-      "expiry": "Ends 20 Dec",
-      "heat": 140,
-      "url": "https://singpromos.com/dining-restaurants-food/fairprice-3-day-specials-till-20-dec-features-coca-cola-ferrero-rocher-up-to-77-off-311241/",
-      "source": {
-        "name": "SINGPromos",
-        "url": "https://singpromos.com/dining-restaurants-food/fairprice-3-day-specials-till-20-dec-features-coca-cola-ferrero-rocher-up-to-77-off-311241/"
-      },
-      "brand": "FairPrice",
-      "expires_at": "2026-12-20",
-      "upcoming": false,
-      "starts_at": "",
-      "first_seen": "2026-12-18",
-      "image": "images/deals/fairprice-3-day-specials-till-20-dec-features-coca-cola-ferr.jpg"
     },
     {
       "id": "fairprice-3-for-25-ben-jerry-s-more-deals-till-23-dec-2026",
@@ -997,43 +926,6 @@
       "upcoming": false,
       "starts_at": "",
       "first_seen": "2026-10-31"
-    },
-    {
-      "id": "starbucks-s-pore-1-for-1-tall-drinks-with-trust-bank-cards-u",
-      "title": "Starbucks S’pore 1-for-1 Tall Drinks with Trust Bank Cards until 20 Dec 2026",
-      "store": "Starbucks",
-      "categories": [
-        "food"
-      ],
-      "icon": "🍜",
-      "badges": [
-        {
-          "type": "new",
-          "label": "STARBUCKS"
-        },
-        {
-          "type": "discount",
-          "label": "1-FOR-1"
-        }
-      ],
-      "access": {
-        "type": "app",
-        "label": "App or membership may be needed"
-      },
-      "desc": "Mix and match handcrafted favourites, with Apple Pay and Google Pay accepted in-store",
-      "expiry": "Ends 20 Dec",
-      "heat": 135,
-      "url": "https://singpromos.com/dining-restaurants-food/starbucks-spore-1-for-1-tall-drinks-with-trust-bank-cards-until-20-dec-2026-311229/",
-      "source": {
-        "name": "SINGPromos",
-        "url": "https://singpromos.com/dining-restaurants-food/starbucks-spore-1-for-1-tall-drinks-with-trust-bank-cards-until-20-dec-2026-311229/"
-      },
-      "brand": "Starbucks",
-      "expires_at": "2026-12-20",
-      "upcoming": false,
-      "starts_at": "",
-      "first_seen": "2026-10-30",
-      "image": "images/deals/starbucks-s-pore-1-for-1-tall-drinks-with-trust-bank-cards-u.jpg"
     },
     {
       "id": "smeg-appliances-are-going-at-up-to-50-off-at-harvey-norman-s",
