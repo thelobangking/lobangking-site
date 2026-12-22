@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "categories": [
     {
       "id": "all",
@@ -194,39 +194,6 @@
       "spotlight": true
     },
     {
-      "id": "kfc-s-pore-6-50-3-piece-o-r-tenders-meal-app-deal-on-21-dec-",
-      "title": "KFC S’pore $6.50 3-Piece O.R. Tenders Meal App Deal on 21 Dec 2026",
-      "store": "KFC",
-      "categories": [
-        "food"
-      ],
-      "icon": "🍜",
-      "badges": [
-        {
-          "type": "new",
-          "label": "KFC"
-        }
-      ],
-      "access": {
-        "type": "app",
-        "label": "App or membership may be needed"
-      },
-      "desc": "Enjoy $1.80 in advertised savings with fries and a refreshing drink included",
-      "expiry": "Ends 21 Dec",
-      "heat": 150,
-      "url": "https://singpromos.com/dining-restaurants-food/kfc-spore-6-50-3-piece-o-r-tenders-meal-app-deal-on-21-dec-2026-311355/",
-      "source": {
-        "name": "SINGPromos",
-        "url": "https://singpromos.com/dining-restaurants-food/kfc-spore-6-50-3-piece-o-r-tenders-meal-app-deal-on-21-dec-2026-311355/"
-      },
-      "brand": "KFC",
-      "expires_at": "2026-12-21",
-      "upcoming": false,
-      "starts_at": "",
-      "first_seen": "2026-12-21",
-      "image": "images/deals/kfc-s-pore-6-50-3-piece-o-r-tenders-meal-app-deal-on-21-dec-.jpg"
-    },
-    {
       "id": "kopitiam-to-offer-50-hot-kopi-or-teh-from-21-to-31-december-",
       "title": "Kopitiam to offer 50¢ hot kopi or teh from 21 to 31 December 2026",
       "store": "Kopitiam to offer 50¢",
@@ -257,43 +224,6 @@
       "starts_at": "",
       "first_seen": "2026-12-21",
       "image": "images/deals/kopitiam-to-offer-50-hot-kopi-or-teh-from-21-to-31-december-.jpg"
-    },
-    {
-      "id": "burger-king-s-pore-has-1-for-1-truffle-mac-cheese-bites-get-",
-      "title": "Burger King S’pore Has 1-for-1 Truffle Mac & Cheese Bites – Get 10 Pieces for $5 till 21 Dec",
-      "store": "Burger King",
-      "categories": [
-        "food"
-      ],
-      "icon": "🍜",
-      "badges": [
-        {
-          "type": "new",
-          "label": "BURGER KING"
-        },
-        {
-          "type": "discount",
-          "label": "1-FOR-1"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "See source for how to redeem"
-      },
-      "desc": "Enjoy crispy, cheesy bites at just 50 cents each",
-      "expiry": "Ends 21 Dec",
-      "heat": 145,
-      "url": "https://singpromos.com/dining-restaurants-food/burger-king-spore-has-1-for-1-truffle-mac-cheese-bites-get-10-pieces-for-5-till-21-dec-311311/",
-      "source": {
-        "name": "SINGPromos",
-        "url": "https://singpromos.com/dining-restaurants-food/burger-king-spore-has-1-for-1-truffle-mac-cheese-bites-get-10-pieces-for-5-till-21-dec-311311/"
-      },
-      "brand": "Burger King",
-      "expires_at": "2026-12-21",
-      "upcoming": false,
-      "starts_at": "",
-      "first_seen": "2026-12-20",
-      "image": "images/deals/burger-king-s-pore-has-1-for-1-truffle-mac-cheese-bites-get-.jpg"
     },
     {
       "id": "starbucks-s-pore-offers-tall-drinks-at-just-s-4-90-each-min-",
@@ -359,38 +289,6 @@
       "starts_at": "2026-12-21",
       "first_seen": "2026-12-20",
       "image": "images/deals/kenangan-coffee-s-pore-1-for-1-payday-promo-from-21-23-dec-2.jpg"
-    },
-    {
-      "id": "shell-s-pore-extends-23-off-fuel-for-go-members-with-all-ban",
-      "title": "Shell S’pore Extends 23% Off Fuel for GO+ Members with All Bank Cards Till 21 Dec 2026, 7am",
-      "store": "Shell",
-      "categories": [
-        "transport"
-      ],
-      "icon": "🚗",
-      "badges": [
-        {
-          "type": "discount",
-          "label": "23% OFF"
-        }
-      ],
-      "access": {
-        "type": "app",
-        "label": "App or membership may be needed"
-      },
-      "desc": "Up to one redemption in the Shell Asia app, with instant savings across all fuel grades",
-      "expiry": "Ends 21 Dec",
-      "heat": 110,
-      "url": "https://singpromos.com/motor-vehicles/shell-spore-extends-23-off-fuel-for-go-members-with-all-bank-cards-till-21-dec-2026-7am-311325/",
-      "source": {
-        "name": "SINGPromos",
-        "url": "https://singpromos.com/motor-vehicles/shell-spore-extends-23-off-fuel-for-go-members-with-all-bank-cards-till-21-dec-2026-7am-311325/"
-      },
-      "expires_at": "2026-12-21",
-      "upcoming": false,
-      "starts_at": "",
-      "first_seen": "2026-12-20",
-      "image": "images/deals/shell-s-pore-extends-23-off-fuel-for-go-members-with-all-ban.jpg"
     },
     {
       "id": "kfc-s-pore-offers-chicken-wafflewich-breakfast-set-at-5-50-f",
