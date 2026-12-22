@@ -118,12 +118,9 @@
     "BEST Denki",
     "Best Denki",
     "BreadTalk",
-    "Burger King",
     "Challenger",
     "Courts",
-    "Decathlon",
     "Eu Yan Sang",
-    "FairPrice",
     "GOLDLION",
     "Gain City",
     "Giant",
@@ -141,6 +138,7 @@
     "REFASH",
     "Razer",
     "SUSHIRO",
+    "Scoot",
     "Shihlin",
     "Singapore Zoo",
     "Sothys",
@@ -155,6 +153,212 @@
     "Zenyum"
   ],
   "deals": [
+    {
+      "id": "mcdonald-s-s-pore-has-1-for-1-mcmuffin-app-deal-from-22-24-d",
+      "title": "McDonald’s S’pore Has 1-for-1 McMuffin® App Deal from 22 – 24 Dec, Pay from $1.80 Each",
+      "store": "McDonald's",
+      "categories": [
+        "food"
+      ],
+      "icon": "🍜",
+      "badges": [
+        {
+          "type": "new",
+          "label": "MCDONALD'S"
+        },
+        {
+          "type": "discount",
+          "label": "1-FOR-1"
+        }
+      ],
+      "access": {
+        "type": "app",
+        "label": "App or membership may be needed"
+      },
+      "desc": "Choose between sausage and chicken in this app-exclusive breakfast deal",
+      "expiry": "Ends 24 Dec",
+      "heat": 160,
+      "url": "https://singpromos.com/dining-restaurants-food/mcdonalds-spore-has-1-for-1-mcmuffin-app-deal-from-22-24-dec-pay-from-1-80-each-311408/",
+      "source": {
+        "name": "SINGPromos",
+        "url": "https://singpromos.com/dining-restaurants-food/mcdonalds-spore-has-1-for-1-mcmuffin-app-deal-from-22-24-dec-pay-from-1-80-each-311408/"
+      },
+      "brand": "McDonald's",
+      "expires_at": "2026-12-24",
+      "upcoming": false,
+      "starts_at": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "spotlight": true,
+      "image": "images/deals/mcdonald-s-s-pore-has-1-for-1-mcmuffin-app-deal-from-22-24-d.jpg"
+    },
+    {
+      "id": "scoot-s-pore-one-day-sale-has-fares-from-s-81-on-22-dec-26-t",
+      "title": "Scoot S’pore One-Day Sale Has Fares from S$81 on 22 Dec 26, Travel up to March 2027",
+      "store": "Scoot",
+      "categories": [
+        "travel"
+      ],
+      "icon": "✈️",
+      "badges": [
+        {
+          "type": "new",
+          "label": "SCOOT"
+        }
+      ],
+      "access": {
+        "type": "easy",
+        "label": "See source for how to redeem"
+      },
+      "desc": "Explore over 55 destinations with tax-inclusive fares and ScootPlus deals",
+      "expiry": "Ends 22 Dec",
+      "heat": 155,
+      "url": "https://singpromos.com/airlines-flights/scoot-spore-one-day-sale-has-fares-from-s81-on-22-dec-26-travel-up-to-march-2027-311441/",
+      "source": {
+        "name": "SINGPromos",
+        "url": "https://singpromos.com/airlines-flights/scoot-spore-one-day-sale-has-fares-from-s81-on-22-dec-26-travel-up-to-march-2027-311441/"
+      },
+      "brand": "Scoot",
+      "expires_at": "2026-12-22",
+      "upcoming": false,
+      "starts_at": "",
+      "first_seen": "2026-12-22",
+      "image": "images/deals/scoot-s-pore-one-day-sale-has-fares-from-s-81-on-22-dec-26-t.jpg"
+    },
+    {
+      "id": "mcdonald-s-s-pore-20pc-mcnuggets-going-for-just-9-90-till-27",
+      "title": "McDonald’s S’pore 20pc McNuggets® Going for Just $9.90 Till 27 Dec 2026",
+      "store": "McDonald's",
+      "categories": [
+        "food"
+      ],
+      "icon": "🍜",
+      "badges": [
+        {
+          "type": "new",
+          "label": "MCDONALD'S"
+        }
+      ],
+      "access": {
+        "type": "easy",
+        "label": "See source for how to redeem"
+      },
+      "desc": "Four dipping sauces included, with multiple boxes available at the promotional price",
+      "expiry": "Ends 27 Dec",
+      "heat": 135,
+      "url": "https://singpromos.com/dining-restaurants-food/mcdonalds-spore-20pc-mcnuggets-going-for-just-9-90-till-27-dec-2026-311398/",
+      "source": {
+        "name": "SINGPromos",
+        "url": "https://singpromos.com/dining-restaurants-food/mcdonalds-spore-20pc-mcnuggets-going-for-just-9-90-till-27-dec-2026-311398/"
+      },
+      "brand": "McDonald's",
+      "expires_at": "2026-12-27",
+      "upcoming": false,
+      "starts_at": "",
+      "first_seen": "2026-12-22",
+      "image": "images/deals/mcdonald-s-s-pore-20pc-mcnuggets-going-for-just-9-90-till-27.jpg"
+    },
+    {
+      "id": "crocodile-s-pore-christmas-sale-30-off-1-or-40-off-2-regular",
+      "title": "Crocodile S’pore Christmas Sale 30% Off 1 or 40% Off 2+ Regular-Priced Items till 25 Dec 2026",
+      "store": "Crocodile",
+      "categories": [
+        "fashion"
+      ],
+      "icon": "👗",
+      "badges": [
+        {
+          "type": "discount",
+          "label": "30% OFF"
+        }
+      ],
+      "access": {
+        "type": "easy",
+        "label": "See source for how to redeem"
+      },
+      "desc": "Extra savings on selected sale items at four boutiques",
+      "expiry": "Ends 25 Dec",
+      "heat": 130,
+      "url": "https://singpromos.com/fashion-accessories/crocodile-spore-christmas-sale-30-off-1-or-40-off-2-regular-priced-items-till-25-dec-2026-311433/",
+      "source": {
+        "name": "SINGPromos",
+        "url": "https://singpromos.com/fashion-accessories/crocodile-spore-christmas-sale-30-off-1-or-40-off-2-regular-priced-items-till-25-dec-2026-311433/"
+      },
+      "expires_at": "2026-12-25",
+      "upcoming": false,
+      "starts_at": "",
+      "first_seen": "2026-12-22",
+      "image": "images/deals/crocodile-s-pore-christmas-sale-30-off-1-or-40-off-2-regular.jpg"
+    },
+    {
+      "id": "mcdonald-s-s-pore-prosperity-menu-returns-from-28-dec-2026",
+      "title": "McDonald’s S’pore Prosperity Menu Returns from 28 Dec 2026",
+      "store": "McDonald's",
+      "categories": [
+        "food"
+      ],
+      "icon": "🍜",
+      "badges": [
+        {
+          "type": "new",
+          "label": "MCDONALD'S"
+        }
+      ],
+      "access": {
+        "type": "easy",
+        "label": "See source for how to redeem"
+      },
+      "desc": "Prosperity meals from $8.95, new mushroom burgers, $8.80 blind boxes with meals and more",
+      "expiry": "Ongoing",
+      "heat": 130,
+      "url": "https://singpromos.com/dining-restaurants-food/mcdonalds-spore-prosperity-menu-returns-from-28-dec-2026-311373/",
+      "source": {
+        "name": "SINGPromos",
+        "url": "https://singpromos.com/dining-restaurants-food/mcdonalds-spore-prosperity-menu-returns-from-28-dec-2026-311373/"
+      },
+      "brand": "McDonald's",
+      "expires_at": "",
+      "upcoming": true,
+      "starts_at": "2026-12-28",
+      "first_seen": "2026-12-22",
+      "image": "images/deals/mcdonald-s-s-pore-prosperity-menu-returns-from-28-dec-2026.jpg"
+    },
+    {
+      "id": "mcdonald-s-celebrates-christmas-with-1-for-1-breakfast-desse",
+      "title": "McDonald’s Celebrates Christmas With 1-FOR-1 Breakfast & Dessert Deals, McSpicy Meals at $6.50",
+      "store": "McDonald's",
+      "categories": [
+        "food"
+      ],
+      "icon": "🍜",
+      "badges": [
+        {
+          "type": "new",
+          "label": "MCDONALD'S"
+        },
+        {
+          "type": "discount",
+          "label": "1-FOR-1"
+        }
+      ],
+      "access": {
+        "type": "easy",
+        "label": "See source for how to redeem"
+      },
+      "desc": "A whole week of McDonald’s festive deals.",
+      "expiry": "Check link for dates",
+      "heat": 110,
+      "url": "https://www.greatdeals.com.sg/2026/12/21/mcdonalds-christmas-1-for-1-deals-december-2026",
+      "source": {
+        "name": "Great Deals Singapore",
+        "url": "https://www.greatdeals.com.sg/2026/12/21/mcdonalds-christmas-1-for-1-deals-december-2026"
+      },
+      "brand": "McDonald's",
+      "expires_at": "",
+      "upcoming": false,
+      "starts_at": "",
+      "first_seen": "2026-12-22",
+      "image": "images/deals/mcdonald-s-celebrates-christmas-with-1-for-1-breakfast-desse.jpg"
+    },
     {
       "id": "mcdonald-s-s-pore-6-50-mcspicy-meal-promotion-from-21-27-dec",
       "title": "McDonald’s S’pore $6.50 McSpicy® Meal Promotion from 21 – 27 Dec 2026",
@@ -179,7 +383,7 @@
       },
       "desc": "Save at least $1.80 on a fiery favourite, plus enjoy festive 1-for-1 app deals",
       "expiry": "Ends 27 Dec",
-      "heat": 175,
+      "heat": 145,
       "url": "https://singpromos.com/dining-restaurants-food/mcdonalds-spore-6-50-mcspicy-meal-promotion-from-21-27-dec-2026-311360/",
       "source": {
         "name": "SINGPromos",
@@ -190,40 +394,7 @@
       "upcoming": false,
       "starts_at": "2026-12-21",
       "first_seen": "2026-12-21",
-      "image": "images/deals/mcdonald-s-s-pore-6-50-mcspicy-meal-promotion-from-21-27-dec.jpg",
-      "spotlight": true
-    },
-    {
-      "id": "kopitiam-to-offer-50-hot-kopi-or-teh-from-21-to-31-december-",
-      "title": "Kopitiam to offer 50¢ hot kopi or teh from 21 to 31 December 2026",
-      "store": "Kopitiam to offer 50¢",
-      "categories": [
-        "food"
-      ],
-      "icon": "🍜",
-      "badges": [
-        {
-          "type": "new",
-          "label": "NEW"
-        }
-      ],
-      "access": {
-        "type": "app",
-        "label": "App or membership may be needed"
-      },
-      "desc": "NTUC Union members get $1 breakfast sets, limited to one per card. Fishball noodles are $2 off.",
-      "expiry": "Ends 31 Dec",
-      "heat": 105,
-      "url": "https://singpromos.com/dining-restaurants-food/kopitiam-to-offer-50c-hot-kopi-or-teh-from-21-to-31-december-2026-311340/",
-      "source": {
-        "name": "SINGPromos",
-        "url": "https://singpromos.com/dining-restaurants-food/kopitiam-to-offer-50c-hot-kopi-or-teh-from-21-to-31-december-2026-311340/"
-      },
-      "expires_at": "2026-12-31",
-      "upcoming": false,
-      "starts_at": "",
-      "first_seen": "2026-12-21",
-      "image": "images/deals/kopitiam-to-offer-50-hot-kopi-or-teh-from-21-to-31-december-.jpg"
+      "image": "images/deals/mcdonald-s-s-pore-6-50-mcspicy-meal-promotion-from-21-27-dec.jpg"
     },
     {
       "id": "starbucks-s-pore-offers-tall-drinks-at-just-s-4-90-each-min-",
@@ -245,7 +416,7 @@
       },
       "desc": "Redeem up to three vouchers and enjoy festive favourites at a bargain",
       "expiry": "Ends 23 Dec",
-      "heat": 135,
+      "heat": 110,
       "url": "https://singpromos.com/dining-restaurants-food/starbucks-spore-offers-tall-drinks-at-just-s4-90-each-min-2-from-21-23-dec-2026-311283/",
       "source": {
         "name": "SINGPromos",
@@ -278,7 +449,7 @@
       },
       "desc": "Double the coffee enjoyment with this app-exclusive treat before Christmas",
       "expiry": "Ends 23 Dec",
-      "heat": 120,
+      "heat": 95,
       "url": "https://singpromos.com/dining-restaurants-food/kenangan-coffee-spore-1-for-1-payday-promo-from-21-23-dec-2026-311333/",
       "source": {
         "name": "SINGPromos",
@@ -289,77 +460,6 @@
       "starts_at": "2026-12-21",
       "first_seen": "2026-12-20",
       "image": "images/deals/kenangan-coffee-s-pore-1-for-1-payday-promo-from-21-23-dec-2.jpg"
-    },
-    {
-      "id": "kfc-s-pore-offers-chicken-wafflewich-breakfast-set-at-5-50-f",
-      "title": "KFC S’pore Offers Chicken Wafflewich Breakfast Set at $5.50 from 21 to 24 Dec",
-      "store": "KFC",
-      "categories": [
-        "food"
-      ],
-      "icon": "🍜",
-      "badges": [
-        {
-          "type": "new",
-          "label": "KFC"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "See source for how to redeem"
-      },
-      "desc": "Freshly made waffles, crispy hash brown and a comforting cup of white coffee",
-      "expiry": "Ends 24 Dec",
-      "heat": 115,
-      "url": "https://singpromos.com/dining-restaurants-food/kfc-spore-offers-chicken-wafflewich-breakfast-set-at-5-50-from-21-to-24-dec-311275/",
-      "source": {
-        "name": "SINGPromos",
-        "url": "https://singpromos.com/dining-restaurants-food/kfc-spore-offers-chicken-wafflewich-breakfast-set-at-5-50-from-21-to-24-dec-311275/"
-      },
-      "brand": "KFC",
-      "expires_at": "2026-12-24",
-      "upcoming": false,
-      "starts_at": "",
-      "first_seen": "2026-12-19",
-      "image": "images/deals/kfc-s-pore-offers-chicken-wafflewich-breakfast-set-at-5-50-f.jpg"
-    },
-    {
-      "id": "fairprice-3-for-25-ben-jerry-s-more-deals-till-23-dec-2026",
-      "title": "FairPrice 3 for $25 Ben & Jerry’s & More Deals Till 23 Dec 2026",
-      "store": "FairPrice",
-      "categories": [
-        "food"
-      ],
-      "icon": "🍜",
-      "badges": [
-        {
-          "type": "new",
-          "label": "FAIRPRICE"
-        },
-        {
-          "type": "free",
-          "label": "FREE"
-        }
-      ],
-      "access": {
-        "type": "app",
-        "label": "App or membership may be needed"
-      },
-      "desc": "Save 50% on New Zealand Natural ice cream with free Link membership",
-      "expiry": "Ends 23 Dec",
-      "heat": 125,
-      "url": "https://singpromos.com/dining-restaurants-food/fairprice-3-for-25-ben-jerrys-more-deals-till-23-dec-2026-311213/",
-      "source": {
-        "name": "SINGPromos",
-        "url": "https://singpromos.com/dining-restaurants-food/fairprice-3-for-25-ben-jerrys-more-deals-till-23-dec-2026-311213/"
-      },
-      "brand": "FairPrice",
-      "expires_at": "2026-12-23",
-      "upcoming": false,
-      "starts_at": "",
-      "first_seen": "2026-12-18",
-      "image": "images/deals/fairprice-3-for-25-ben-jerry-s-more-deals-till-23-dec-2026.jpg",
-      "status": "claimed"
     },
     {
       "id": "massive-muji-clearance-sale-with-up-to-70-off-clothes-homewa",
@@ -506,6 +606,38 @@
       "first_seen": "2026-12-15"
     },
     {
+      "id": "bank-of-china-s-pore-latest-sgd-time-deposit-offers-up-to-2-",
+      "title": "Bank of China S’pore Latest SGD Time Deposit Offers Up To 2.2% p.a. from 21 Dec 2026",
+      "store": "Bank of China",
+      "categories": [
+        "finance"
+      ],
+      "icon": "💳",
+      "badges": [
+        {
+          "type": "new",
+          "label": "NEW"
+        }
+      ],
+      "access": {
+        "type": "easy",
+        "label": "See source for how to redeem"
+      },
+      "desc": "Deposits from just S$500, with flexible tenors of up to 24 months",
+      "expiry": "Ongoing",
+      "heat": 105,
+      "url": "https://singpromos.com/banks-credit-cards/bank-of-china-spore-latest-sgd-time-deposit-offers-up-to-2-2-p-a-from-21-dec-2026-311417/",
+      "source": {
+        "name": "SINGPromos",
+        "url": "https://singpromos.com/banks-credit-cards/bank-of-china-spore-latest-sgd-time-deposit-offers-up-to-2-2-p-a-from-21-dec-2026-311417/"
+      },
+      "expires_at": "",
+      "upcoming": false,
+      "starts_at": "2026-12-21",
+      "first_seen": "2026-12-14",
+      "image": "images/deals/bank-of-china-s-pore-latest-sgd-time-deposit-offers-up-to-2-.jpg"
+    },
+    {
       "id": "jd-sports-year-end-sale-further-reductions-up-to-50-off-nike",
       "title": "JD Sports Year End Sale: Further Reductions, Up to 50% Off Nike, adidas and New Balance, Dec 2026 - https://www.missloba",
       "store": "Adidas",
@@ -576,42 +708,6 @@
       "upcoming": false,
       "starts_at": "",
       "first_seen": "2026-12-08"
-    },
-    {
-      "id": "burger-king-singapore-drops-6-free-snoopy-toys-with-king-jr-",
-      "title": "Burger King Singapore Drops 6 FREE Snoopy Toys With King Jr. Meals — Collect a New Design Every Week! - MoneyDigest",
-      "store": "Burger King",
-      "categories": [
-        "food"
-      ],
-      "icon": "🍜",
-      "badges": [
-        {
-          "type": "new",
-          "label": "BURGER KING"
-        },
-        {
-          "type": "free",
-          "label": "FREE"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "See source for how to redeem"
-      },
-      "desc": "Burger King Singapore Drops 6 FREE Snoopy Toys With King Jr. Meals — Collect a New Design Every Week! MoneyDigest",
-      "expiry": "Check link for dates",
-      "heat": 90,
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWWxPbEQ5a1JDRTZ2U2IwcUN2SUdadnJYLV9aOEVUUDRqTjJOQ1pKY1lPN2lscTBlRDdkRGhRX0d0S3ZITUVoSWhxa1lMbHg4a3RrMTRuTE5ORTk4TDMwcWtET1lFVXU3VWRBcW4xLW44MGhPYlZKWnpLc3c1eTRNbmJYdm9LYVNzd2l4LVlCaWpXb18ycUpVQWVDc1RkN2w3Y3lpVU9vWXdfalY1VU9CUkNuRVZLRlAyVWs3NW9jU043NFU?oc=5",
-      "source": {
-        "name": "MoneyDigest",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWWxPbEQ5a1JDRTZ2U2IwcUN2SUdadnJYLV9aOEVUUDRqTjJOQ1pKY1lPN2lscTBlRDdkRGhRX0d0S3ZITUVoSWhxa1lMbHg4a3RrMTRuTE5ORTk4TDMwcWtET1lFVXU3VWRBcW4xLW44MGhPYlZKWnpLc3c1eTRNbmJYdm9LYVNzd2l4LVlCaWpXb18ycUpVQWVDc1RkN2w3Y3lpVU9vWXdfalY1VU9CUkNuRVZLRlAyVWs3NW9jU043NFU?oc=5"
-      },
-      "brand": "Burger King",
-      "expires_at": "",
-      "upcoming": false,
-      "starts_at": "",
-      "first_seen": "2026-12-01"
     },
     {
       "id": "1-for-1-brewerkz-draft-beers-at-the-singapore-zoo-entrance-7",
@@ -720,6 +816,42 @@
       "upcoming": false,
       "starts_at": "",
       "first_seen": "2026-11-19"
+    },
+    {
+      "id": "muji-singapore-s-cacao-truffles-are-now-40-off-with-hazelnut",
+      "title": "MUJI Singapore’s Cacao Truffles Are Now 40% OFF, With Hazelnut, Salt Caramel and More - Great Deals Singapore",
+      "store": "Muji",
+      "categories": [
+        "home"
+      ],
+      "icon": "🏠",
+      "badges": [
+        {
+          "type": "new",
+          "label": "MUJI"
+        },
+        {
+          "type": "discount",
+          "label": "40% OFF"
+        }
+      ],
+      "access": {
+        "type": "easy",
+        "label": "See source for how to redeem"
+      },
+      "desc": "MUJI Singapore’s Cacao Truffles Are Now 40% OFF, With Hazelnut, Salt Caramel and More Great Deals Singapore",
+      "expiry": "Check link for dates",
+      "heat": 90,
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZUlDc3MyS1VPU2NGQlVWZXMxQWRZcVVrNGxGLTZDOGJvSXZYZk5NVVZhNW1LS1dCcFNaOVZEblMwMjM4NUFPY3lDVkhqRGJ3MXNqazE2WFNYUnRDSTBsQlZMXzA1aERROThabzNyT3pCcG5xMGNtVEtTWHNkdUI3bW5Yal8?oc=5",
+      "source": {
+        "name": "Great Deals Singapore",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZUlDc3MyS1VPU2NGQlVWZXMxQWRZcVVrNGxGLTZDOGJvSXZYZk5NVVZhNW1LS1dCcFNaOVZEblMwMjM4NUFPY3lDVkhqRGJ3MXNqazE2WFNYUnRDSTBsQlZMXzA1aERROThabzNyT3pCcG5xMGNtVEtTWHNkdUI3bW5Yal8?oc=5"
+      },
+      "brand": "Muji",
+      "expires_at": "",
+      "upcoming": false,
+      "starts_at": "",
+      "first_seen": "2026-11-18"
     },
     {
       "id": "uniqlo-singapore-giving-away-free-mini-fleece-jacket-charms-",
@@ -859,8 +991,7 @@
       "first_seen": "2026-11-03",
       "expires_at": "",
       "upcoming": false,
-      "starts_at": "",
-      "status": "claimed"
+      "starts_at": ""
     },
     {
       "id": "orchard-hotel-nationalday-drinks",
@@ -968,42 +1099,6 @@
       "first_seen": "2026-09-17"
     },
     {
-      "id": "decathlon-singapore-hosting-second-hand-bike-festival-with-r",
-      "title": "Decathlon Singapore hosting second-hand bike festival with refurbished bikes up to 80% off - CNA",
-      "store": "Decathlon",
-      "categories": [
-        "entertainment"
-      ],
-      "icon": "🎮",
-      "badges": [
-        {
-          "type": "new",
-          "label": "DECATHLON"
-        },
-        {
-          "type": "discount",
-          "label": "80% OFF"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "See source for how to redeem"
-      },
-      "desc": "Decathlon Singapore hosting second-hand bike festival with refurbished bikes up to 80% off CNA",
-      "expiry": "Check link for dates",
-      "heat": 90,
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQVUxTeE8xc2xLOF96TzdzLXBaNk83MU5EU2hqc0RUZXhtREIzb0E2ZDNQYjhjdkE0VnFrbVI2Sk9wLU5Gc3p3TWdCSE10cnhtd01SbHI0RzFSVHQ2NGk1QUVEdGdGYUZuemVUeC1iNVktVV9SbUpHcFgxMWpGZk1fSWVVN3pCT09NVDJOUmJpcw?oc=5",
-      "source": {
-        "name": "CNA",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQVUxTeE8xc2xLOF96TzdzLXBaNk83MU5EU2hqc0RUZXhtREIzb0E2ZDNQYjhjdkE0VnFrbVI2Sk9wLU5Gc3p3TWdCSE10cnhtd01SbHI0RzFSVHQ2NGk1QUVEdGdGYUZuemVUeC1iNVktVV9SbUpHcFgxMWpGZk1fSWVVN3pCT09NVDJOUmJpcw?oc=5"
-      },
-      "brand": "Decathlon",
-      "expires_at": "",
-      "upcoming": false,
-      "starts_at": "",
-      "first_seen": "2026-07-10"
-    },
-    {
       "id": "bestdenki-jackpot",
       "title": "Up to 20% off TVs + up to $700 off soundbars",
       "store": "BEST Denki · Storewide",
@@ -1033,8 +1128,7 @@
       "first_seen": "2026-07-05",
       "expires_at": "2027-07-10",
       "upcoming": false,
-      "starts_at": "",
-      "status": "claimed"
+      "starts_at": ""
     },
     {
       "id": "gaincity-jul-voucher",
@@ -1100,8 +1194,7 @@
       "expires_at": "2027-07-31",
       "upcoming": false,
       "starts_at": "",
-      "image": "images/deals/challenger-ms365.jpg",
-      "status": "claimed"
+      "image": "images/deals/challenger-ms365.jpg"
     },
     {
       "id": "courts-get7",
@@ -1200,8 +1293,7 @@
       "first_seen": "2026-07-05",
       "expires_at": "2027-07-09",
       "upcoming": false,
-      "starts_at": "2026-07-06",
-      "status": "claimed"
+      "starts_at": "2026-07-06"
     },
     {
       "id": "breadtalk-26th-anniversary",
@@ -1266,8 +1358,7 @@
       "first_seen": "2026-07-05",
       "expires_at": "2027-07-31",
       "upcoming": false,
-      "starts_at": "",
-      "status": "claimed"
+      "starts_at": ""
     },
     {
       "id": "euyansang-online-jul",
@@ -1300,8 +1391,7 @@
       "first_seen": "2026-07-05",
       "expires_at": "2027-07-08",
       "upcoming": false,
-      "starts_at": "2026-07-02",
-      "status": "claimed"
+      "starts_at": "2026-07-02"
     },
     {
       "id": "bestdenki-oppo-x9s",
@@ -1333,8 +1423,7 @@
       "first_seen": "2026-07-05",
       "expires_at": "2027-07-31",
       "upcoming": false,
-      "starts_at": "",
-      "status": "claimed"
+      "starts_at": ""
     },
     {
       "id": "yellowribbon-hellokitty-plush",
@@ -1366,8 +1455,7 @@
       "first_seen": "2026-07-05",
       "expires_at": "2027-07-31",
       "upcoming": false,
-      "starts_at": "",
-      "status": "claimed"
+      "starts_at": ""
     },
     {
       "id": "giant-durian-buffet",
@@ -1400,8 +1488,7 @@
       "expires_at": "2027-07-19",
       "upcoming": true,
       "starts_at": "2026-07-18",
-      "image": "images/up-giant-durian.jpg",
-      "status": "claimed"
+      "image": "images/up-giant-durian.jpg"
     },
     {
       "id": "harbourfront-summer-popup",
@@ -1433,8 +1520,7 @@
       "first_seen": "2026-07-05",
       "expires_at": "2027-07-26",
       "upcoming": false,
-      "starts_at": "",
-      "status": "claimed"
+      "starts_at": ""
     },
     {
       "id": "kfc-drivethru-voucher",
@@ -1466,8 +1552,7 @@
       "first_seen": "2026-07-05",
       "expires_at": "",
       "upcoming": false,
-      "starts_at": "",
-      "status": "claimed"
+      "starts_at": ""
     },
     {
       "id": "zenyum-sonic2-50off",
@@ -1499,8 +1584,7 @@
       "first_seen": "2026-07-05",
       "expires_at": "2027-07-12",
       "upcoming": false,
-      "starts_at": "",
-      "status": "claimed"
+      "starts_at": ""
     },
     {
       "id": "sushiro-myvillage-opening",
@@ -1631,8 +1715,7 @@
       "first_seen": "2026-07-05",
       "expires_at": "2027-07-15",
       "upcoming": false,
-      "starts_at": "",
-      "status": "claimed"
+      "starts_at": ""
     },
     {
       "id": "refash-go-green-market",
