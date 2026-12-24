@@ -116,13 +116,14 @@
     "4Fingers",
     "Adidas",
     "BEST Denki",
-    "Best Denki",
     "BreadTalk",
     "Challenger",
+    "Charles & Keith",
     "Cotton On",
     "Courts",
     "Decathlon",
     "Eu Yan Sang",
+    "FairPrice",
     "GOLDLION",
     "Gain City",
     "Giant",
@@ -139,6 +140,7 @@
     "Punggol GRC",
     "REFASH",
     "SUSHIRO",
+    "Sheng Siong",
     "Shihlin",
     "Singapore Zoo",
     "Sothys",
@@ -151,6 +153,229 @@
     "Zenyum"
   ],
   "deals": [
+    {
+      "id": "sheng-siong-4-days-special-with-48-off-ferrero-rocher-till-2",
+      "title": "Sheng Siong 4 Days Special with 48% Off Ferrero Rocher till 27 Dec 2026",
+      "store": "Sheng Siong",
+      "categories": [
+        "food"
+      ],
+      "icon": "🍜",
+      "badges": [
+        {
+          "type": "new",
+          "label": "SHENG SIONG"
+        },
+        {
+          "type": "discount",
+          "label": "1-FOR-1"
+        },
+        {
+          "type": "discount",
+          "label": "48% OFF"
+        }
+      ],
+      "access": {
+        "type": "easy",
+        "label": "See source for how to redeem"
+      },
+      "desc": "Save 48% on Ferrero Rocher, 43% on frozen fruit and enjoy a 1-for-1 canned corn deal",
+      "expiry": "Ends 27 Dec",
+      "heat": 175,
+      "url": "https://singpromos.com/dining-restaurants-food/sheng-siong-4-days-special-with-48-off-ferrero-rocher-till-27-dec-2026-311530/",
+      "source": {
+        "name": "SINGPromos",
+        "url": "https://singpromos.com/dining-restaurants-food/sheng-siong-4-days-special-with-48-off-ferrero-rocher-till-27-dec-2026-311530/"
+      },
+      "brand": "Sheng Siong",
+      "expires_at": "2026-12-27",
+      "upcoming": false,
+      "starts_at": "",
+      "first_seen": "2026-12-24",
+      "spotlight": true,
+      "image": "images/deals/sheng-siong-4-days-special-with-48-off-ferrero-rocher-till-2.jpg"
+    },
+    {
+      "id": "fairprice-offers-50-off-andersen-s-ice-cream-for-fairprice-a",
+      "title": "FairPrice offers 50% OFF Andersen’s Ice Cream for FairPrice app, NTUC & Link members till 30 Dec 2026",
+      "store": "FairPrice",
+      "categories": [
+        "food"
+      ],
+      "icon": "🍜",
+      "badges": [
+        {
+          "type": "new",
+          "label": "FAIRPRICE"
+        },
+        {
+          "type": "discount",
+          "label": "50% OFF"
+        }
+      ],
+      "access": {
+        "type": "easy",
+        "label": "Online — see source link to claim"
+      },
+      "desc": "Six flavours spotted online, plus Cornetto at $8.95 for two packs and blueberries at 53% off",
+      "expiry": "Ends 30 Dec",
+      "heat": 170,
+      "url": "https://singpromos.com/dining-restaurants-food/fairprice-offers-50-off-andersens-ice-cream-for-fairprice-app-ntuc-link-members-till-30-dec-2026-311516/",
+      "source": {
+        "name": "SINGPromos",
+        "url": "https://singpromos.com/dining-restaurants-food/fairprice-offers-50-off-andersens-ice-cream-for-fairprice-app-ntuc-link-members-till-30-dec-2026-311516/"
+      },
+      "brand": "FairPrice",
+      "expires_at": "2026-12-30",
+      "upcoming": false,
+      "starts_at": "",
+      "first_seen": "2026-12-24",
+      "image": "images/deals/fairprice-offers-50-off-andersen-s-ice-cream-for-fairprice-a.jpg"
+    },
+    {
+      "id": "giant-s-pore-offers-45-off-ben-jerry-s-ice-cream-and-more-de",
+      "title": "Giant S’pore Offers 45% Off Ben & Jerry’s Ice Cream and More Deals Till 30 Dec 2026",
+      "store": "Giant",
+      "categories": [
+        "food"
+      ],
+      "icon": "🍜",
+      "badges": [
+        {
+          "type": "discount",
+          "label": "1-FOR-1"
+        },
+        {
+          "type": "free",
+          "label": "FREE"
+        },
+        {
+          "type": "discount",
+          "label": "45% OFF"
+        }
+      ],
+      "access": {
+        "type": "easy",
+        "label": "See source for how to redeem"
+      },
+      "desc": "Just $8.33 per tub on average, plus buy 1 get 1 free deals and festive chocolate savings",
+      "expiry": "Ends 30 Dec",
+      "heat": 125,
+      "url": "https://singpromos.com/dining-restaurants-food/giant-spore-offers-45-off-ben-jerrys-ice-cream-and-more-deals-till-30-dec-2026-311509/",
+      "source": {
+        "name": "SINGPromos",
+        "url": "https://singpromos.com/dining-restaurants-food/giant-spore-offers-45-off-ben-jerrys-ice-cream-and-more-deals-till-30-dec-2026-311509/"
+      },
+      "expires_at": "2026-12-30",
+      "upcoming": false,
+      "starts_at": "",
+      "first_seen": "2026-12-24",
+      "image": "images/deals/giant-s-pore-offers-45-off-ben-jerry-s-ice-cream-and-more-de.jpg"
+    },
+    {
+      "id": "coe-dec-2026-2nd-bidding-sees-cat-b-plunge-s-38-988-to-nearl",
+      "title": "COE Dec 2026 2nd bidding sees Cat B plunge S$38,988 to nearly 3-year low of S$90,001",
+      "store": "COE Dec 2026 2nd",
+      "categories": [
+        "online"
+      ],
+      "icon": "🛒",
+      "badges": [
+        {
+          "type": "new",
+          "label": "NEW"
+        }
+      ],
+      "access": {
+        "type": "easy",
+        "label": "See source for how to redeem"
+      },
+      "desc": "Cat A and Open Category premiums tumble by over S$10,000 each as motorcycle COEs buck the trend",
+      "expiry": "Check link for dates",
+      "heat": 95,
+      "url": "https://singpromos.com/news/coe-dec-2026-2nd-bidding-sees-cat-b-plunge-s38988-to-nearly-3-year-low-of-s90001-311490/",
+      "source": {
+        "name": "SINGPromos",
+        "url": "https://singpromos.com/news/coe-dec-2026-2nd-bidding-sees-cat-b-plunge-s38988-to-nearly-3-year-low-of-s90001-311490/"
+      },
+      "expires_at": "",
+      "upcoming": false,
+      "starts_at": "",
+      "first_seen": "2026-12-24",
+      "image": "images/deals/coe-dec-2026-2nd-bidding-sees-cat-b-plunge-s-38-988-to-nearl.jpg"
+    },
+    {
+      "id": "charles-keith-end-of-season-sale-further-reductions-to-50-of",
+      "title": "Charles & Keith End-of-Season Sale: Further Reductions to 50% Off, Bags From S$34.90 (to 3 Jan 2027) - https://www.missl",
+      "store": "Charles & Keith",
+      "categories": [
+        "fashion"
+      ],
+      "icon": "👗",
+      "badges": [
+        {
+          "type": "new",
+          "label": "CHARLES & KEITH"
+        },
+        {
+          "type": "discount",
+          "label": "50% OFF"
+        }
+      ],
+      "access": {
+        "type": "easy",
+        "label": "See source for how to redeem"
+      },
+      "desc": "Charles & Keith End-of-Season Sale: Further Reductions to 50% Off, Bags From S$34.90 (to 3 Jan 2027) https://www.misslobang.com/",
+      "expiry": "Ends 3 Jan",
+      "heat": 90,
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVC1tZVE2aXp1TklXdGFlcUJfTVBNOTJDSmF4NDdJMGloMk9JaENKYlBCaGY2VHZVZlRoQnBhV3hnT1YzOTMwa3o3aHlwR0lxUjAwa0lvbmtUZGtPYzBiNXZuV0FRZlNydXF0ZWNvcjBoc05kMkNlTHlybXo0NzVRdkYySjNZeFhUNEs5aWRLTk1MVndLZHBlb0FpNXpBOGNBdjNJUQ?oc=5",
+      "source": {
+        "name": "https://www.misslobang.com/",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVC1tZVE2aXp1TklXdGFlcUJfTVBNOTJDSmF4NDdJMGloMk9JaENKYlBCaGY2VHZVZlRoQnBhV3hnT1YzOTMwa3o3aHlwR0lxUjAwa0lvbmtUZGtPYzBiNXZuV0FRZlNydXF0ZWNvcjBoc05kMkNlTHlybXo0NzVRdkYySjNZeFhUNEs5aWRLTk1MVndLZHBlb0FpNXpBOGNBdjNJUQ?oc=5"
+      },
+      "brand": "Charles & Keith",
+      "expires_at": "2027-01-03",
+      "upcoming": false,
+      "starts_at": "",
+      "first_seen": "2026-12-24"
+    },
+    {
+      "id": "thinking-of-what-to-do-this-ndp-weekend-here-s-how-you-can-b",
+      "title": "Thinking of what to do this NDP weekend? Here's how you can battle zombies & visit the S’pore Zoo at 20% off - Mothershi",
+      "store": "Singapore Zoo",
+      "categories": [
+        "entertainment"
+      ],
+      "icon": "🎮",
+      "badges": [
+        {
+          "type": "new",
+          "label": "SINGAPORE ZOO"
+        },
+        {
+          "type": "discount",
+          "label": "20% OFF"
+        }
+      ],
+      "access": {
+        "type": "easy",
+        "label": "See source for how to redeem"
+      },
+      "desc": "Thinking of what to do this NDP weekend? Here's how you can battle zombies & visit the S’pore Zoo at 20% off Mothership",
+      "expiry": "Check link for dates",
+      "heat": 90,
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5QU1BOQjZlQnAxTlZIYVplblpNb3UwTkVPM1pPUWxVRU1VSFZ1YzM0aU5veS0wcTRFM2RfOHJkbnFnNzVzS3dvQkpxXy1pcFRFZXprUDJyYVNpOVRtb0E?oc=5",
+      "source": {
+        "name": "Mothership",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5QU1BOQjZlQnAxTlZIYVplblpNb3UwTkVPM1pPUWxVRU1VSFZ1YzM0aU5veS0wcTRFM2RfOHJkbnFnNzVzS3dvQkpxXy1pcFRFZXprUDJyYVNpOVRtb0E?oc=5"
+      },
+      "brand": "Singapore Zoo",
+      "expires_at": "",
+      "upcoming": false,
+      "starts_at": "",
+      "first_seen": "2026-12-24"
+    },
     {
       "id": "kfc-s-pore-offers-2pc-sweet-purple-potato-cheese-mochi-for-j",
       "title": "KFC S’pore offers 2pc Sweet Purple Potato Cheese Mochi for just $2 till 27 Dec 2026",
@@ -171,7 +396,7 @@
       },
       "desc": "Save over 47% on this chewy cream cheese treat with no meal purchase required",
       "expiry": "Ends 27 Dec",
-      "heat": 140,
+      "heat": 120,
       "url": "https://singpromos.com/dining-restaurants-food/kfc-spore-offers-2pc-sweet-purple-potato-cheese-mochi-for-just-2-till-27-dec-2026-311451/",
       "source": {
         "name": "SINGPromos",
@@ -182,8 +407,7 @@
       "upcoming": false,
       "starts_at": "",
       "first_seen": "2026-12-23",
-      "image": "images/deals/kfc-s-pore-offers-2pc-sweet-purple-potato-cheese-mochi-for-j.jpg",
-      "spotlight": true
+      "image": "images/deals/kfc-s-pore-offers-2pc-sweet-purple-potato-cheese-mochi-for-j.jpg"
     },
     {
       "id": "nespresso-sg-boxing-day-sale-offers-up-to-40-off-coffee-mach",
@@ -205,7 +429,7 @@
       },
       "desc": "Two compact coffee machines at $199 each, just in time for the new year",
       "expiry": "Ends 31 Dec",
-      "heat": 135,
+      "heat": 110,
       "url": "https://singpromos.com/home-appliances/nespresso-sg-boxing-day-sale-offers-up-to-40-off-coffee-machines-from-199-26-31-dec-311481/",
       "source": {
         "name": "SINGPromos",
@@ -216,39 +440,6 @@
       "starts_at": "2026-12-26",
       "first_seen": "2026-12-23",
       "image": "images/deals/nespresso-sg-boxing-day-sale-offers-up-to-40-off-coffee-mach.jpg"
-    },
-    {
-      "id": "six-pa-heartland-countdown-celebrations-with-fireworks-acros",
-      "title": "Six PA heartland countdown celebrations with fireworks across Singapore on 31 Dec 2026",
-      "store": "Six PA heartland countdown",
-      "categories": [
-        "home"
-      ],
-      "icon": "🏠",
-      "badges": [
-        {
-          "type": "new",
-          "label": "NEW"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "See source for how to redeem"
-      },
-      "desc": "Celebrate New Year's Eve closer to home and create shared memories with your community",
-      "expiry": "Ends 31 Dec",
-      "heat": 105,
-      "url": "https://singpromos.com/happenings/six-pa-heartland-countdown-celebrations-with-fireworks-across-singapore-on-31-dec-2026-311462/",
-      "source": {
-        "name": "SINGPromos",
-        "url": "https://singpromos.com/happenings/six-pa-heartland-countdown-celebrations-with-fireworks-across-singapore-on-31-dec-2026-311462/"
-      },
-      "expires_at": "2026-12-31",
-      "upcoming": false,
-      "starts_at": "",
-      "first_seen": "2026-12-23",
-      "image": "images/deals/six-pa-heartland-countdown-celebrations-with-fireworks-acros.jpg",
-      "status": "claimed"
     },
     {
       "id": "decathlon-singapore-hosting-second-hand-bike-festival-with-r",
@@ -310,7 +501,7 @@
       },
       "desc": "Choose between sausage and chicken in this app-exclusive breakfast deal",
       "expiry": "Ends 24 Dec",
-      "heat": 145,
+      "heat": 125,
       "url": "https://singpromos.com/dining-restaurants-food/mcdonalds-spore-has-1-for-1-mcmuffin-app-deal-from-22-24-dec-pay-from-1-80-each-311408/",
       "source": {
         "name": "SINGPromos",
@@ -343,7 +534,7 @@
       },
       "desc": "Four dipping sauces included, with multiple boxes available at the promotional price",
       "expiry": "Ends 27 Dec",
-      "heat": 120,
+      "heat": 100,
       "url": "https://singpromos.com/dining-restaurants-food/mcdonalds-spore-20pc-mcnuggets-going-for-just-9-90-till-27-dec-2026-311398/",
       "source": {
         "name": "SINGPromos",
@@ -376,7 +567,7 @@
       },
       "desc": "Extra savings on selected sale items at four boutiques",
       "expiry": "Ends 25 Dec",
-      "heat": 115,
+      "heat": 95,
       "url": "https://singpromos.com/fashion-accessories/crocodile-spore-christmas-sale-30-off-1-or-40-off-2-regular-priced-items-till-25-dec-2026-311433/",
       "source": {
         "name": "SINGPromos",
@@ -408,7 +599,7 @@
       },
       "desc": "Prosperity meals from $8.95, new mushroom burgers, $8.80 blind boxes with meals and more",
       "expiry": "Ongoing",
-      "heat": 115,
+      "heat": 95,
       "url": "https://singpromos.com/dining-restaurants-food/mcdonalds-spore-prosperity-menu-returns-from-28-dec-2026-311373/",
       "source": {
         "name": "SINGPromos",
@@ -459,43 +650,6 @@
       "image": "images/deals/mcdonald-s-celebrates-christmas-with-1-for-1-breakfast-desse.jpg"
     },
     {
-      "id": "mcdonald-s-s-pore-6-50-mcspicy-meal-promotion-from-21-27-dec",
-      "title": "McDonald’s S’pore $6.50 McSpicy® Meal Promotion from 21 – 27 Dec 2026",
-      "store": "McDonald's",
-      "categories": [
-        "food"
-      ],
-      "icon": "🍜",
-      "badges": [
-        {
-          "type": "new",
-          "label": "MCDONALD'S"
-        },
-        {
-          "type": "discount",
-          "label": "1-FOR-1"
-        }
-      ],
-      "access": {
-        "type": "app",
-        "label": "App or membership may be needed"
-      },
-      "desc": "Save at least $1.80 on a fiery favourite, plus enjoy festive 1-for-1 app deals",
-      "expiry": "Ends 27 Dec",
-      "heat": 130,
-      "url": "https://singpromos.com/dining-restaurants-food/mcdonalds-spore-6-50-mcspicy-meal-promotion-from-21-27-dec-2026-311360/",
-      "source": {
-        "name": "SINGPromos",
-        "url": "https://singpromos.com/dining-restaurants-food/mcdonalds-spore-6-50-mcspicy-meal-promotion-from-21-27-dec-2026-311360/"
-      },
-      "brand": "McDonald's",
-      "expires_at": "2026-12-27",
-      "upcoming": false,
-      "starts_at": "2026-12-21",
-      "first_seen": "2026-12-21",
-      "image": "images/deals/mcdonald-s-s-pore-6-50-mcspicy-meal-promotion-from-21-27-dec.jpg"
-    },
-    {
       "id": "massive-muji-clearance-sale-with-up-to-70-off-clothes-homewa",
       "title": "MASSIVE MUJI CLEARANCE SALE WITH UP TO 70% OFF CLOTHES, HOMEWARE, BEDDING, FOOTWEAR & MORE AT JEWEL CHANGI AIRPORT! - Sh",
       "store": "Muji",
@@ -530,42 +684,6 @@
       "upcoming": false,
       "starts_at": "",
       "first_seen": "2026-12-17"
-    },
-    {
-      "id": "best-denki-warehouse-stock-clearance-has-up-to-90-off-tvs-la",
-      "title": "BEST Denki Warehouse Stock Clearance Has Up to 90% Off TVs, Laptops, Smartphones, Headphones & More - MoneyDigest",
-      "store": "Best Denki",
-      "categories": [
-        "electronics"
-      ],
-      "icon": "💻",
-      "badges": [
-        {
-          "type": "new",
-          "label": "BEST DENKI"
-        },
-        {
-          "type": "discount",
-          "label": "90% OFF"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "See source for how to redeem"
-      },
-      "desc": "BEST Denki Warehouse Stock Clearance Has Up to 90% Off TVs, Laptops, Smartphones, Headphones & More MoneyDigest",
-      "expiry": "Check link for dates",
-      "heat": 90,
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWU9jZERGdFlJeWN5bksteUtDTEVHNVpnTjFJYS0zTU91dXhISkdGR3VIRGkyUzVxQWVncFRxVHdvRTZfc3pnb1o0MUVnWmhIQUlhcjd0WWxORWZPeHpWRGJBQTgzV0c4THJnUW1yWHVva3RmdkFQU2VOMUE0RnF6ekx5LTNZLUNVTDByaDN4WXpqUEhoWHpocWVYQU0tTFE3VFZEbV9jSDkyNl9tdnh1S1ZIeGRqdGRQZFloUjd3?oc=5",
-      "source": {
-        "name": "MoneyDigest",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWU9jZERGdFlJeWN5bksteUtDTEVHNVpnTjFJYS0zTU91dXhISkdGR3VIRGkyUzVxQWVncFRxVHdvRTZfc3pnb1o0MUVnWmhIQUlhcjd0WWxORWZPeHpWRGJBQTgzV0c4THJnUW1yWHVva3RmdkFQU2VOMUE0RnF6ekx5LTNZLUNVTDByaDN4WXpqUEhoWHpocWVYQU0tTFE3VFZEbV9jSDkyNl9tdnh1S1ZIeGRqdGRQZFloUjd3?oc=5"
-      },
-      "brand": "Best Denki",
-      "expires_at": "",
-      "upcoming": false,
-      "starts_at": "",
-      "first_seen": "2026-12-16"
     },
     {
       "id": "uss-has-1-for-1-tickets-for-safra-members-hometeamns-members",
@@ -640,38 +758,6 @@
       "first_seen": "2026-12-15"
     },
     {
-      "id": "bank-of-china-s-pore-latest-sgd-time-deposit-offers-up-to-2-",
-      "title": "Bank of China S’pore Latest SGD Time Deposit Offers Up To 2.2% p.a. from 21 Dec 2026",
-      "store": "Bank of China",
-      "categories": [
-        "finance"
-      ],
-      "icon": "💳",
-      "badges": [
-        {
-          "type": "new",
-          "label": "NEW"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "See source for how to redeem"
-      },
-      "desc": "Deposits from just S$500, with flexible tenors of up to 24 months",
-      "expiry": "Ongoing",
-      "heat": 90,
-      "url": "https://singpromos.com/banks-credit-cards/bank-of-china-spore-latest-sgd-time-deposit-offers-up-to-2-2-p-a-from-21-dec-2026-311417/",
-      "source": {
-        "name": "SINGPromos",
-        "url": "https://singpromos.com/banks-credit-cards/bank-of-china-spore-latest-sgd-time-deposit-offers-up-to-2-2-p-a-from-21-dec-2026-311417/"
-      },
-      "expires_at": "",
-      "upcoming": false,
-      "starts_at": "2026-12-21",
-      "first_seen": "2026-12-14",
-      "image": "images/deals/bank-of-china-s-pore-latest-sgd-time-deposit-offers-up-to-2-.jpg"
-    },
-    {
       "id": "jd-sports-year-end-sale-further-reductions-up-to-50-off-nike",
       "title": "JD Sports Year End Sale: Further Reductions, Up to 50% Off Nike, adidas and New Balance, Dec 2026 - https://www.missloba",
       "store": "Adidas",
@@ -742,42 +828,6 @@
       "upcoming": false,
       "starts_at": "",
       "first_seen": "2026-12-08"
-    },
-    {
-      "id": "1-for-1-brewerkz-draft-beers-at-the-singapore-zoo-entrance-7",
-      "title": "1-for-1 Brewerkz Draft Beers at the Singapore Zoo Entrance (7 Aug – 30 Sep) — Weekdays 5–8pm at Owa Bistro, and You Do N",
-      "store": "Singapore Zoo",
-      "categories": [
-        "entertainment"
-      ],
-      "icon": "🎮",
-      "badges": [
-        {
-          "type": "new",
-          "label": "SINGAPORE ZOO"
-        },
-        {
-          "type": "discount",
-          "label": "1-FOR-1"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "See source for how to redeem"
-      },
-      "desc": "1-for-1 Brewerkz Draft Beers at the Singapore Zoo Entrance (7 Aug – 30 Sep) — Weekdays 5–8pm at Owa Bistro, and You Do Not Need a Zoo Ticket to Get In www.misslobang.com",
-      "expiry": "Ends 30 Sep",
-      "heat": 90,
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPaVJKaDdNRnZvYWdkV2xUQVRELTJ6Q3hQVDZYTWNwRzMtWlEzZUNVM0VkM1VUYWxKNmV5aWtid09iWWlqYWpjSUUwSjNlYzZWN1hGaU13Z3ZqYVlmZ1NVWWtkcEJDczllM3FBWDk3TzJ0TnlqM0N2RTZ3NURla240ZGxhV1h3NjF2RENVWk9oWVhDUQ?oc=5",
-      "source": {
-        "name": "www.misslobang.com",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPaVJKaDdNRnZvYWdkV2xUQVRELTJ6Q3hQVDZYTWNwRzMtWlEzZUNVM0VkM1VUYWxKNmV5aWtid09iWWlqYWpjSUUwSjNlYzZWN1hGaU13Z3ZqYVlmZ1NVWWtkcEJDczllM3FBWDk3TzJ0TnlqM0N2RTZ3NURla240ZGxhV1h3NjF2RENVWk9oWVhDUQ?oc=5"
-      },
-      "brand": "Singapore Zoo",
-      "expires_at": "2027-09-30",
-      "upcoming": false,
-      "starts_at": "",
-      "first_seen": "2026-11-30"
     },
     {
       "id": "mcdonald-s-singapore-launching-new-spicy-chicken-tenders-wit",
@@ -924,6 +974,42 @@
       "first_seen": "2026-11-11"
     },
     {
+      "id": "cotton-on-reaffirms-singapore-presence-with-free-matcha-trea",
+      "title": "Cotton On Reaffirms Singapore Presence With FREE Matcha Treat at 5 Stores on April 4–5 - Great Deals Singapore",
+      "store": "Cotton On",
+      "categories": [
+        "food"
+      ],
+      "icon": "🍜",
+      "badges": [
+        {
+          "type": "new",
+          "label": "COTTON ON"
+        },
+        {
+          "type": "free",
+          "label": "FREE"
+        }
+      ],
+      "access": {
+        "type": "easy",
+        "label": "See source for how to redeem"
+      },
+      "desc": "Cotton On Reaffirms Singapore Presence With FREE Matcha Treat at 5 Stores on April 4–5 Great Deals Singapore",
+      "expiry": "Check link for dates",
+      "heat": 90,
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcWpFOXlUZ2lGSV9EOW9vekNCQkYwOEU5Z3M5Q24zc2EyLWhxeGY3SzVCYlNUSTVqZXJsOXJBcGhqVHhmdDhoaC0wZ25Mb0NLSUpXd19OZU1mNkpyeTdsWjJRR1g5OHFhMmJnd3RMcExzZ0x6TDIzOFB0WU1EWmFWWlFwZFFPUQ?oc=5",
+      "source": {
+        "name": "Great Deals Singapore",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcWpFOXlUZ2lGSV9EOW9vekNCQkYwOEU5Z3M5Q24zc2EyLWhxeGY3SzVCYlNUSTVqZXJsOXJBcGhqVHhmdDhoaC0wZ25Mb0NLSUpXd19OZU1mNkpyeTdsWjJRR1g5OHFhMmJnd3RMcExzZ0x6TDIzOFB0WU1EWmFWWlFwZFFPUQ?oc=5"
+      },
+      "brand": "Cotton On",
+      "expires_at": "",
+      "upcoming": false,
+      "starts_at": "",
+      "first_seen": "2026-11-09"
+    },
+    {
       "id": "sothys-july-skincare",
       "title": "10% off + gifts worth up to $106",
       "store": "Sothys Singapore",
@@ -1025,6 +1111,38 @@
       "first_seen": "2026-10-31"
     },
     {
+      "id": "state-bank-of-india-s-pore-sgd-time-deposit-promo-offers-up-",
+      "title": "State Bank of India S’pore SGD Time Deposit Promo Offers Up to 2.15% p.a. as at 24 Dec 2026",
+      "store": "State Bank of India",
+      "categories": [
+        "finance"
+      ],
+      "icon": "💳",
+      "badges": [
+        {
+          "type": "new",
+          "label": "NEW"
+        }
+      ],
+      "access": {
+        "type": "easy",
+        "label": "See source for how to redeem"
+      },
+      "desc": "Both six- and 12-month rates have risen, with fresh funds and renewals accepted",
+      "expiry": "Ends 24 Dec",
+      "heat": 100,
+      "url": "https://singpromos.com/banks-credit-cards/state-bank-of-india-spore-sgd-time-deposit-promo-offers-up-to-2-15-p-a-as-at-24-dec-2026-311498/",
+      "source": {
+        "name": "SINGPromos",
+        "url": "https://singpromos.com/banks-credit-cards/state-bank-of-india-spore-sgd-time-deposit-promo-offers-up-to-2-15-p-a-as-at-24-dec-2026-311498/"
+      },
+      "expires_at": "2026-12-24",
+      "upcoming": false,
+      "starts_at": "",
+      "first_seen": "2026-10-02",
+      "image": "images/deals/state-bank-of-india-s-pore-sgd-time-deposit-promo-offers-up-.jpg"
+    },
+    {
       "id": "smeg-appliances-are-going-at-up-to-50-off-at-harvey-norman-s",
       "title": "SMEG Appliances Are Going At Up To 50% Off At Harvey Norman’s Carpark Sale From 18–20 September - MoneyDigest",
       "store": "Harvey Norman",
@@ -1090,8 +1208,7 @@
       "first_seen": "2026-07-05",
       "expires_at": "2027-07-10",
       "upcoming": false,
-      "starts_at": "",
-      "status": "claimed"
+      "starts_at": ""
     },
     {
       "id": "gaincity-jul-voucher",
@@ -1157,8 +1274,7 @@
       "expires_at": "2027-07-31",
       "upcoming": false,
       "starts_at": "",
-      "image": "images/deals/challenger-ms365.jpg",
-      "status": "claimed"
+      "image": "images/deals/challenger-ms365.jpg"
     },
     {
       "id": "courts-get7",
