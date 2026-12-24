@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "categories": [
     {
       "id": "all",
@@ -142,7 +142,6 @@
     "Shihlin",
     "Singapore Zoo",
     "Sothys",
-    "Starbucks",
     "Swensen's",
     "TANGS",
     "Toys“R”Us",
@@ -217,38 +216,6 @@
       "starts_at": "2026-12-26",
       "first_seen": "2026-12-23",
       "image": "images/deals/nespresso-sg-boxing-day-sale-offers-up-to-40-off-coffee-mach.jpg"
-    },
-    {
-      "id": "tai-cheong-bakery-s-pore-selling-4-egg-tarts-for-8-on-23-dec",
-      "title": "Tai Cheong Bakery S’pore Selling 4 Egg Tarts for $8 on 23 Dec 2026",
-      "store": "Tai Cheong Bakery",
-      "categories": [
-        "food"
-      ],
-      "icon": "🍜",
-      "badges": [
-        {
-          "type": "new",
-          "label": "NEW"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "See source for how to redeem"
-      },
-      "desc": "Enjoy 16.7% savings on a buttery Hong Kong-style favourite for one day only",
-      "expiry": "Ends 23 Dec",
-      "heat": 110,
-      "url": "https://singpromos.com/dining-restaurants-food/tai-cheong-bakery-spore-selling-4-egg-tarts-for-8-on-23-dec-2026-311457/",
-      "source": {
-        "name": "SINGPromos",
-        "url": "https://singpromos.com/dining-restaurants-food/tai-cheong-bakery-spore-selling-4-egg-tarts-for-8-on-23-dec-2026-311457/"
-      },
-      "expires_at": "2026-12-23",
-      "upcoming": false,
-      "starts_at": "",
-      "first_seen": "2026-12-23",
-      "image": "images/deals/tai-cheong-bakery-s-pore-selling-4-egg-tarts-for-8-on-23-dec.jpg"
     },
     {
       "id": "six-pa-heartland-countdown-celebrations-with-fireworks-acros",
@@ -527,39 +494,6 @@
       "starts_at": "2026-12-21",
       "first_seen": "2026-12-21",
       "image": "images/deals/mcdonald-s-s-pore-6-50-mcspicy-meal-promotion-from-21-27-dec.jpg"
-    },
-    {
-      "id": "starbucks-s-pore-offers-tall-drinks-at-just-s-4-90-each-min-",
-      "title": "Starbucks S’pore Offers Tall Drinks at Just S$4.90 Each (Min. 2) from 21-23 Dec 2026",
-      "store": "Starbucks",
-      "categories": [
-        "food"
-      ],
-      "icon": "🍜",
-      "badges": [
-        {
-          "type": "new",
-          "label": "STARBUCKS"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "See source for how to redeem"
-      },
-      "desc": "Redeem up to three vouchers and enjoy festive favourites at a bargain",
-      "expiry": "Ends 23 Dec",
-      "heat": 95,
-      "url": "https://singpromos.com/dining-restaurants-food/starbucks-spore-offers-tall-drinks-at-just-s4-90-each-min-2-from-21-23-dec-2026-311283/",
-      "source": {
-        "name": "SINGPromos",
-        "url": "https://singpromos.com/dining-restaurants-food/starbucks-spore-offers-tall-drinks-at-just-s4-90-each-min-2-from-21-23-dec-2026-311283/"
-      },
-      "brand": "Starbucks",
-      "expires_at": "2026-12-23",
-      "upcoming": false,
-      "starts_at": "2026-12-21",
-      "first_seen": "2026-12-20",
-      "image": "images/deals/starbucks-s-pore-offers-tall-drinks-at-just-s-4-90-each-min-.jpg"
     },
     {
       "id": "massive-muji-clearance-sale-with-up-to-70-off-clothes-homewa",
