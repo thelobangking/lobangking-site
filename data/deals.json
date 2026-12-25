@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "categories": [
     {
       "id": "all",
@@ -476,43 +476,6 @@
       "upcoming": false,
       "starts_at": "",
       "first_seen": "2026-12-23"
-    },
-    {
-      "id": "mcdonald-s-s-pore-has-1-for-1-mcmuffin-app-deal-from-22-24-d",
-      "title": "McDonald’s S’pore Has 1-for-1 McMuffin® App Deal from 22 – 24 Dec, Pay from $1.80 Each",
-      "store": "McDonald's",
-      "categories": [
-        "food"
-      ],
-      "icon": "🍜",
-      "badges": [
-        {
-          "type": "new",
-          "label": "MCDONALD'S"
-        },
-        {
-          "type": "discount",
-          "label": "1-FOR-1"
-        }
-      ],
-      "access": {
-        "type": "app",
-        "label": "App or membership may be needed"
-      },
-      "desc": "Choose between sausage and chicken in this app-exclusive breakfast deal",
-      "expiry": "Ends 24 Dec",
-      "heat": 125,
-      "url": "https://singpromos.com/dining-restaurants-food/mcdonalds-spore-has-1-for-1-mcmuffin-app-deal-from-22-24-dec-pay-from-1-80-each-311408/",
-      "source": {
-        "name": "SINGPromos",
-        "url": "https://singpromos.com/dining-restaurants-food/mcdonalds-spore-has-1-for-1-mcmuffin-app-deal-from-22-24-dec-pay-from-1-80-each-311408/"
-      },
-      "brand": "McDonald's",
-      "expires_at": "2026-12-24",
-      "upcoming": false,
-      "starts_at": "2026-12-22",
-      "first_seen": "2026-12-22",
-      "image": "images/deals/mcdonald-s-s-pore-has-1-for-1-mcmuffin-app-deal-from-22-24-d.jpg"
     },
     {
       "id": "mcdonald-s-s-pore-20pc-mcnuggets-going-for-just-9-90-till-27",
@@ -1109,38 +1072,6 @@
       "upcoming": false,
       "starts_at": "",
       "first_seen": "2026-10-31"
-    },
-    {
-      "id": "state-bank-of-india-s-pore-sgd-time-deposit-promo-offers-up-",
-      "title": "State Bank of India S’pore SGD Time Deposit Promo Offers Up to 2.15% p.a. as at 24 Dec 2026",
-      "store": "State Bank of India",
-      "categories": [
-        "finance"
-      ],
-      "icon": "💳",
-      "badges": [
-        {
-          "type": "new",
-          "label": "NEW"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "See source for how to redeem"
-      },
-      "desc": "Both six- and 12-month rates have risen, with fresh funds and renewals accepted",
-      "expiry": "Ends 24 Dec",
-      "heat": 100,
-      "url": "https://singpromos.com/banks-credit-cards/state-bank-of-india-spore-sgd-time-deposit-promo-offers-up-to-2-15-p-a-as-at-24-dec-2026-311498/",
-      "source": {
-        "name": "SINGPromos",
-        "url": "https://singpromos.com/banks-credit-cards/state-bank-of-india-spore-sgd-time-deposit-promo-offers-up-to-2-15-p-a-as-at-24-dec-2026-311498/"
-      },
-      "expires_at": "2026-12-24",
-      "upcoming": false,
-      "starts_at": "",
-      "first_seen": "2026-10-02",
-      "image": "images/deals/state-bank-of-india-s-pore-sgd-time-deposit-promo-offers-up-.jpg"
     },
     {
       "id": "smeg-appliances-are-going-at-up-to-50-off-at-harvey-norman-s",
