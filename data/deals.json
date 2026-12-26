@@ -156,6 +156,80 @@
   ],
   "deals": [
     {
+      "id": "nike-s-pore-end-of-season-sale-offers-up-to-40-off-till-1-ja",
+      "title": "Nike S’pore End of Season Sale Offers Up to 40% Off Till 1 Jan 2027",
+      "store": "Nike",
+      "categories": [
+        "fashion"
+      ],
+      "icon": "👗",
+      "badges": [
+        {
+          "type": "new",
+          "label": "NIKE"
+        },
+        {
+          "type": "free",
+          "label": "FREE"
+        },
+        {
+          "type": "discount",
+          "label": "40% OFF"
+        }
+      ],
+      "access": {
+        "type": "app",
+        "label": "App or membership may be needed"
+      },
+      "desc": "Free standard delivery for members, plus automatic markdowns on selected styles",
+      "expiry": "Ends 1 Jan",
+      "heat": 170,
+      "url": "https://singpromos.com/department-stores/nike-spore-end-of-season-sale-offers-up-to-40-off-till-1-jan-2027-311599/",
+      "source": {
+        "name": "SINGPromos",
+        "url": "https://singpromos.com/department-stores/nike-spore-end-of-season-sale-offers-up-to-40-off-till-1-jan-2027-311599/"
+      },
+      "brand": "Nike",
+      "expires_at": "2027-01-01",
+      "upcoming": false,
+      "starts_at": "",
+      "first_seen": "2026-12-26",
+      "spotlight": true,
+      "image": "images/deals/nike-s-pore-end-of-season-sale-offers-up-to-40-off-till-1-ja.jpg"
+    },
+    {
+      "id": "luckin-coffee-s-pore-1-for-1-payday-coffee-deal-till-31-dec-",
+      "title": "Luckin Coffee S’pore 1-for-1 Payday Coffee Deal Till 31 Dec 2026",
+      "store": "Luckin Coffee",
+      "categories": [
+        "food"
+      ],
+      "icon": "🍜",
+      "badges": [
+        {
+          "type": "discount",
+          "label": "1-FOR-1"
+        }
+      ],
+      "access": {
+        "type": "easy",
+        "label": "See source for how to redeem"
+      },
+      "desc": "Get two iced lattes for S$7 or mix and match different flavours for a year-end treat",
+      "expiry": "Ends 31 Dec",
+      "heat": 135,
+      "url": "https://singpromos.com/dining-restaurants-food/luckin-coffee-spore-1-for-1-payday-coffee-deal-till-31-dec-2026-311605/",
+      "source": {
+        "name": "SINGPromos",
+        "url": "https://singpromos.com/dining-restaurants-food/luckin-coffee-spore-1-for-1-payday-coffee-deal-till-31-dec-2026-311605/"
+      },
+      "expires_at": "2026-12-31",
+      "upcoming": false,
+      "starts_at": "",
+      "first_seen": "2026-12-26",
+      "image": "images/deals/luckin-coffee-s-pore-1-for-1-payday-coffee-deal-till-31-dec-.jpg"
+    },
+    {
       "id": "starbucks-s-pore-shopee-1-for-1-more-deals-from-25-dec-2026",
       "title": "Starbucks S’pore Shopee 1-for-1 & More Deals from 25 Dec 2026",
       "store": "Starbucks",
@@ -179,7 +253,7 @@
       },
       "desc": "Enjoy Venti Frappuccinos from $4.75 each or two Tall drinks for $12.12 at 120 locations",
       "expiry": "Ongoing",
-      "heat": 175,
+      "heat": 165,
       "url": "https://singpromos.com/dining-restaurants-food/starbucks-spore-shopee-1-for-1-more-deals-from-25-dec-2026-311594/",
       "source": {
         "name": "SINGPromos",
@@ -190,8 +264,7 @@
       "upcoming": false,
       "starts_at": "2026-12-25",
       "first_seen": "2026-12-25",
-      "image": "images/deals/starbucks-s-pore-shopee-1-for-1-more-deals-from-25-dec-2026.jpg",
-      "spotlight": true
+      "image": "images/deals/starbucks-s-pore-shopee-1-for-1-more-deals-from-25-dec-2026.jpg"
     },
     {
       "id": "mcdonald-s-s-pore-1-for-1-oreo-mcflurry-from-25-27-dec-2026",
@@ -217,7 +290,7 @@
       },
       "desc": "Enjoy two desserts for the price of one with no additional purchase required via the app",
       "expiry": "Ends 27 Dec",
-      "heat": 165,
+      "heat": 155,
       "url": "https://singpromos.com/dining-restaurants-food/mcdonalds-spore-1-for-1-oreo-mcflurry-from-25-27-dec-2026-311562/",
       "source": {
         "name": "SINGPromos",
@@ -250,7 +323,7 @@
       },
       "desc": "Save up to 71% on laundry capsules, plus Ferrero Rocher at $11.95 and Hokkaido scallops at $28.95",
       "expiry": "Ends 27 Dec",
-      "heat": 150,
+      "heat": 140,
       "url": "https://singpromos.com/dining-restaurants-food/fairprice-3-day-specials-has-ferrero-rocher-nescafe-lays-ocean-fresh-delite-more-till-27-dec-311576/",
       "source": {
         "name": "SINGPromos",
@@ -287,7 +360,7 @@
       },
       "desc": "Save over S$314 on a HyperX microphone, plus free PC gifts and an extra 3% off",
       "expiry": "Ends 3 Jan",
-      "heat": 115,
+      "heat": 110,
       "url": "https://singpromos.com/computers-pc/hp-spore-online-offers-up-to-70-off-in-boxing-day-sale-till-3-jan-2027-311538/",
       "source": {
         "name": "SINGPromos",
@@ -327,7 +400,7 @@
       },
       "desc": "Save 48% on Ferrero Rocher, 43% on frozen fruit and enjoy a 1-for-1 canned corn deal",
       "expiry": "Ends 27 Dec",
-      "heat": 150,
+      "heat": 145,
       "url": "https://singpromos.com/dining-restaurants-food/sheng-siong-4-days-special-with-48-off-ferrero-rocher-till-27-dec-2026-311530/",
       "source": {
         "name": "SINGPromos",
@@ -364,7 +437,7 @@
       },
       "desc": "Six flavours spotted online, plus Cornetto at $8.95 for two packs and blueberries at 53% off",
       "expiry": "Ends 30 Dec",
-      "heat": 145,
+      "heat": 140,
       "url": "https://singpromos.com/dining-restaurants-food/fairprice-offers-50-off-andersens-ice-cream-for-fairprice-app-ntuc-link-members-till-30-dec-2026-311516/",
       "source": {
         "name": "SINGPromos",
@@ -405,7 +478,7 @@
       },
       "desc": "Just $8.33 per tub on average, plus buy 1 get 1 free deals and festive chocolate savings",
       "expiry": "Ends 30 Dec",
-      "heat": 100,
+      "heat": 95,
       "url": "https://singpromos.com/dining-restaurants-food/giant-spore-offers-45-off-ben-jerrys-ice-cream-and-more-deals-till-30-dec-2026-311509/",
       "source": {
         "name": "SINGPromos",
@@ -452,71 +525,6 @@
       "upcoming": false,
       "starts_at": "",
       "first_seen": "2026-12-24"
-    },
-    {
-      "id": "kfc-s-pore-offers-2pc-sweet-purple-potato-cheese-mochi-for-j",
-      "title": "KFC S’pore offers 2pc Sweet Purple Potato Cheese Mochi for just $2 till 27 Dec 2026",
-      "store": "KFC",
-      "categories": [
-        "food"
-      ],
-      "icon": "🍜",
-      "badges": [
-        {
-          "type": "new",
-          "label": "KFC"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "See source for how to redeem"
-      },
-      "desc": "Save over 47% on this chewy cream cheese treat with no meal purchase required",
-      "expiry": "Ends 27 Dec",
-      "heat": 100,
-      "url": "https://singpromos.com/dining-restaurants-food/kfc-spore-offers-2pc-sweet-purple-potato-cheese-mochi-for-just-2-till-27-dec-2026-311451/",
-      "source": {
-        "name": "SINGPromos",
-        "url": "https://singpromos.com/dining-restaurants-food/kfc-spore-offers-2pc-sweet-purple-potato-cheese-mochi-for-just-2-till-27-dec-2026-311451/"
-      },
-      "brand": "KFC",
-      "expires_at": "2026-12-27",
-      "upcoming": false,
-      "starts_at": "",
-      "first_seen": "2026-12-23",
-      "image": "images/deals/kfc-s-pore-offers-2pc-sweet-purple-potato-cheese-mochi-for-j.jpg"
-    },
-    {
-      "id": "nespresso-sg-boxing-day-sale-offers-up-to-40-off-coffee-mach",
-      "title": "Nespresso SG Boxing Day Sale Offers Up to 40% Off Coffee Machines from $199 (26 – 31 Dec)",
-      "store": "Nespresso",
-      "categories": [
-        "home"
-      ],
-      "icon": "🏠",
-      "badges": [
-        {
-          "type": "discount",
-          "label": "40% OFF"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "See source for how to redeem"
-      },
-      "desc": "Two compact coffee machines at $199 each, just in time for the new year",
-      "expiry": "Ends 31 Dec",
-      "heat": 90,
-      "url": "https://singpromos.com/home-appliances/nespresso-sg-boxing-day-sale-offers-up-to-40-off-coffee-machines-from-199-26-31-dec-311481/",
-      "source": {
-        "name": "SINGPromos",
-        "url": "https://singpromos.com/home-appliances/nespresso-sg-boxing-day-sale-offers-up-to-40-off-coffee-machines-from-199-26-31-dec-311481/"
-      },
-      "expires_at": "2026-12-31",
-      "upcoming": true,
-      "starts_at": "2026-12-26",
-      "first_seen": "2026-12-23",
-      "image": "images/deals/nespresso-sg-boxing-day-sale-offers-up-to-40-off-coffee-mach.jpg"
     },
     {
       "id": "decathlon-singapore-hosting-second-hand-bike-festival-with-r",
@@ -688,10 +696,10 @@
       "desc": "USS Has 1-For-1 Tickets For SAFRA Members, HomeTeamNS Members & Servicemen Till End-Dec 2026 TheSmartLocal",
       "expiry": "Check link for dates",
       "heat": 90,
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNOUozN0JVOHV3QzF6YlkwcUl4bFYwcjZfMUxZMVQwd2tISlh0dXliSGVSZ1pIbVd5UEYxWU5xck5kS0RqRHBhZVFRejdUNG96dHF5My1VRUNhZXpleEhQcW1XNWVzQzE4Uy1jMmxURUY2OHRQMTA1WWZVWHp6bWFVbdIBhgFBVV95cUxQRXBnZmhBN2tVZGZ5WjhoTmdid0Nnb0NEcnlWWDJEU05UWmVmYkdTWFBMaGpaX3VVdmkzTkhMYU9PbU1YMVc1NWRHOUhPeXJUZ19qSUppYmZFNlR6dVVVcmttRmZmT2hzS3o1X3E0UGdIWHhoalM3Sy1BdzB0bXJoOG4yZW5DUQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNOUozN0JVOHV3QzF6YlkwcUl4bFYwcjZfMUxZMVQwd2tISlh0dXliSGVSZ1pIbVd5UEYxWU5xck5kS0RqRHBhZVFRejdUNG96dHF5My1VRUNhZXpleEhQcW1XNWVzQzE4Uy1jMmxURUY2OHRQMTA1WWZVWHp6bWFVbdIBoAFBVV95cUxNX19YR1pUbEFQakdfUlp3al9aYUw1dEtoNlBpVXdNWTVHd1BoX004aWEwSHpSYkwyLVZyemY5cnJoX3c2c2VvR0tWS0FiZGFYNnRYaGdUNVBBQ3Vqdzl3R1J3LW9qRWdfYWg1anNRMkpYWmpxMU4tTWxtX3VqM1N3cDVUV0dsSktjS3NhaDNNdy02NWFtVGVhblBYc1JfQU1r?oc=5",
       "source": {
         "name": "TheSmartLocal",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNOUozN0JVOHV3QzF6YlkwcUl4bFYwcjZfMUxZMVQwd2tISlh0dXliSGVSZ1pIbVd5UEYxWU5xck5kS0RqRHBhZVFRejdUNG96dHF5My1VRUNhZXpleEhQcW1XNWVzQzE4Uy1jMmxURUY2OHRQMTA1WWZVWHp6bWFVbdIBhgFBVV95cUxQRXBnZmhBN2tVZGZ5WjhoTmdid0Nnb0NEcnlWWDJEU05UWmVmYkdTWFBMaGpaX3VVdmkzTkhMYU9PbU1YMVc1NWRHOUhPeXJUZ19qSUppYmZFNlR6dVVVcmttRmZmT2hzS3o1X3E0UGdIWHhoalM3Sy1BdzB0bXJoOG4yZW5DUQ?oc=5"
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNOUozN0JVOHV3QzF6YlkwcUl4bFYwcjZfMUxZMVQwd2tISlh0dXliSGVSZ1pIbVd5UEYxWU5xck5kS0RqRHBhZVFRejdUNG96dHF5My1VRUNhZXpleEhQcW1XNWVzQzE4Uy1jMmxURUY2OHRQMTA1WWZVWHp6bWFVbdIBoAFBVV95cUxNX19YR1pUbEFQakdfUlp3al9aYUw1dEtoNlBpVXdNWTVHd1BoX004aWEwSHpSYkwyLVZyemY5cnJoX3c2c2VvR0tWS0FiZGFYNnRYaGdUNVBBQ3Vqdzl3R1J3LW9qRWdfYWg1anNRMkpYWmpxMU4tTWxtX3VqM1N3cDVUV0dsSktjS3NhaDNNdy02NWFtVGVhblBYc1JfQU1r?oc=5"
       },
       "brand": "Universal Studios Singapore",
       "expires_at": "",
@@ -809,7 +817,7 @@
     },
     {
       "id": "1-for-1-brewerkz-draft-beers-at-the-singapore-zoo-entrance-7",
-      "title": "1-for-1 Brewerkz Draft Beers at the Singapore Zoo Entrance (7 Aug – 30 Sep) — Weekdays 5–8pm at Owa Bistro, and You Do N",
+      "title": "1-for-1 Brewerkz Draft Beers at the Singapore Zoo Entrance (7 Aug: 30 Sep): Weekdays 5–8pm at Owa Bistro, and You Do Not",
       "store": "Singapore Zoo",
       "categories": [
         "entertainment"
@@ -829,7 +837,7 @@
         "type": "easy",
         "label": "See source for how to redeem"
       },
-      "desc": "1-for-1 Brewerkz Draft Beers at the Singapore Zoo Entrance (7 Aug – 30 Sep) — Weekdays 5–8pm at Owa Bistro, and You Do Not Need a Zoo Ticket to Get In www.misslobang.com",
+      "desc": "1-for-1 Brewerkz Draft Beers at the Singapore Zoo Entrance (7 Aug: 30 Sep): Weekdays 5–8pm at Owa Bistro, and You Do Not Need a Zoo Ticket to Get In www.misslobang.com",
       "expiry": "Ends 30 Sep",
       "heat": 90,
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPaVJKaDdNRnZvYWdkV2xUQVRELTJ6Q3hQVDZYTWNwRzMtWlEzZUNVM0VkM1VUYWxKNmV5aWtid09iWWlqYWpjSUUwSjNlYzZWN1hGaU13Z3ZqYVlmZ1NVWWtkcEJDczllM3FBWDk3TzJ0TnlqM0N2RTZ3NURla240ZGxhV1h3NjF2RENVWk9oWVhDUQ?oc=5",
@@ -1125,42 +1133,6 @@
       "first_seen": "2026-10-31"
     },
     {
-      "id": "smeg-appliances-are-going-at-up-to-50-off-at-harvey-norman-s",
-      "title": "SMEG Appliances Are Going At Up To 50% Off At Harvey Norman’s Carpark Sale From 18–20 September - MoneyDigest",
-      "store": "Harvey Norman",
-      "categories": [
-        "home"
-      ],
-      "icon": "🏠",
-      "badges": [
-        {
-          "type": "new",
-          "label": "HARVEY NORMAN"
-        },
-        {
-          "type": "discount",
-          "label": "50% OFF"
-        }
-      ],
-      "access": {
-        "type": "app",
-        "label": "App or membership may be needed"
-      },
-      "desc": "SMEG Appliances Are Going At Up To 50% Off At Harvey Norman’s Carpark Sale From 18–20 September MoneyDigest",
-      "expiry": "Ends 20 Sep",
-      "heat": 90,
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMC1Oa3V6NFJndVdHRkxIQXdKdGRIMWNlQk4tOVBOY1RBOWpyazA2amxyZzk5WGw1bzNRbTc4UmRIQnd2OWJqRG93RDRoRUQ2Z1VTeGM0TUo0ZEkySjZyVUN3RE1GcEdVLVc5ajBsUU1FcUhnOXh6ZkYxR0dKNTZXWVo0VGlBZUl6alF0SEt3V21hek5vNzJlc1hMYXl2T0NHeEozZlY2OXoyMFA0MlJSOWs0aktyV0R6ZDBsa1hR?oc=5",
-      "source": {
-        "name": "MoneyDigest",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMC1Oa3V6NFJndVdHRkxIQXdKdGRIMWNlQk4tOVBOY1RBOWpyazA2amxyZzk5WGw1bzNRbTc4UmRIQnd2OWJqRG93RDRoRUQ2Z1VTeGM0TUo0ZEkySjZyVUN3RE1GcEdVLVc5ajBsUU1FcUhnOXh6ZkYxR0dKNTZXWVo0VGlBZUl6alF0SEt3V21hek5vNzJlc1hMYXl2T0NHeEozZlY2OXoyMFA0MlJSOWs0aktyV0R6ZDBsa1hR?oc=5"
-      },
-      "brand": "Harvey Norman",
-      "expires_at": "2027-09-20",
-      "upcoming": true,
-      "starts_at": "2027-09-18",
-      "first_seen": "2026-09-17"
-    },
-    {
       "id": "bestdenki-jackpot",
       "title": "Up to 20% off TVs + up to $700 off soundbars",
       "store": "BEST Denki · Storewide",
@@ -1190,8 +1162,7 @@
       "first_seen": "2026-07-05",
       "expires_at": "2027-07-10",
       "upcoming": false,
-      "starts_at": "",
-      "status": "claimed"
+      "starts_at": ""
     },
     {
       "id": "gaincity-jul-voucher",
@@ -1257,8 +1228,7 @@
       "expires_at": "2027-07-31",
       "upcoming": false,
       "starts_at": "",
-      "image": "images/deals/challenger-ms365.jpg",
-      "status": "claimed"
+      "image": "images/deals/challenger-ms365.jpg"
     },
     {
       "id": "courts-get7",
