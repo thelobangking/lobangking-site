@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "categories": [
     {
       "id": "all",
@@ -262,38 +262,6 @@
       "starts_at": "",
       "first_seen": "2026-12-25",
       "image": "images/deals/fairprice-3-day-specials-has-ferrero-rocher-nescafe-lay-s-oc.jpg"
-    },
-    {
-      "id": "sm-oy-s-pore-1-for-1-classic-frozen-yoghurt-cups-on-christma",
-      "title": "Smöoy S’pore 1-for-1 Classic Frozen Yoghurt Cups on Christmas Day, 25 Dec 2026",
-      "store": "Smöoy",
-      "categories": [
-        "food"
-      ],
-      "icon": "🍜",
-      "badges": [
-        {
-          "type": "discount",
-          "label": "1-FOR-1"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "See source for how to redeem"
-      },
-      "desc": "Double the festive indulgence at seven outlets islandwide",
-      "expiry": "Ends 25 Dec",
-      "heat": 120,
-      "url": "https://singpromos.com/dining-restaurants-food/smooy-spore-1-for-1-classic-frozen-yoghurt-cups-on-christmas-day-25-dec-2026-311556/",
-      "source": {
-        "name": "SINGPromos",
-        "url": "https://singpromos.com/dining-restaurants-food/smooy-spore-1-for-1-classic-frozen-yoghurt-cups-on-christmas-day-25-dec-2026-311556/"
-      },
-      "expires_at": "2026-12-25",
-      "upcoming": false,
-      "starts_at": "",
-      "first_seen": "2026-12-25",
-      "image": "images/deals/sm-oy-s-pore-1-for-1-classic-frozen-yoghurt-cups-on-christma.jpg"
     },
     {
       "id": "hp-s-pore-online-offers-up-to-70-off-in-boxing-day-sale-till",
