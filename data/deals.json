@@ -114,20 +114,20 @@
   ],
   "brands_today": [
     "4Fingers",
-    "Adidas",
     "BEST Denki",
-    "Best Denki",
     "BreadTalk",
     "Challenger",
     "Charles & Keith",
     "Cotton On",
     "Courts",
     "Decathlon",
+    "Don Don Donki",
     "Eu Yan Sang",
     "FairPrice",
     "GOLDLION",
     "Gain City",
     "Giant",
+    "H&M",
     "HarbourFront Centre",
     "Harvey Norman",
     "KFC",
@@ -156,6 +156,76 @@
   ],
   "deals": [
     {
+      "id": "starbucks-s-pore-launches-6-new-ube-matcha-hojicha-drinks-fr",
+      "title": "Starbucks S’pore launches 6 new Ube Matcha & Hojicha drinks from 30 Dec 2026",
+      "store": "Starbucks",
+      "categories": [
+        "food"
+      ],
+      "icon": "🍜",
+      "badges": [
+        {
+          "type": "new",
+          "label": "STARBUCKS"
+        }
+      ],
+      "access": {
+        "type": "easy",
+        "label": "See source for how to redeem"
+      },
+      "desc": "Sweet, nutty purple yam meets creamy cold foam in hot, iced and blended treats",
+      "expiry": "Ongoing",
+      "heat": 155,
+      "url": "https://singpromos.com/dining-restaurants-food/starbucks-spore-launches-6-new-ube-matcha-hojicha-drinks-from-30-dec-2026-311618/",
+      "source": {
+        "name": "SINGPromos",
+        "url": "https://singpromos.com/dining-restaurants-food/starbucks-spore-launches-6-new-ube-matcha-hojicha-drinks-from-30-dec-2026-311618/"
+      },
+      "brand": "Starbucks",
+      "expires_at": "",
+      "upcoming": true,
+      "starts_at": "2026-12-30",
+      "first_seen": "2026-12-27",
+      "spotlight": true,
+      "image": "images/deals/starbucks-s-pore-launches-6-new-ube-matcha-hojicha-drinks-fr.jpg"
+    },
+    {
+      "id": "h-m-sale-up-to-70-off-to-10-jan-2027-and-the-nex-store-close",
+      "title": "H&M Sale: Up to 70% Off to 10 Jan 2027, and the NEX Store Closes on 7 Jan - https://www.misslobang.com/",
+      "store": "H&M",
+      "categories": [
+        "fashion"
+      ],
+      "icon": "👗",
+      "badges": [
+        {
+          "type": "new",
+          "label": "H&M"
+        },
+        {
+          "type": "discount",
+          "label": "70% OFF"
+        }
+      ],
+      "access": {
+        "type": "easy",
+        "label": "See source for how to redeem"
+      },
+      "desc": "H&M Sale: Up to 70% Off to 10 Jan 2027, and the NEX Store Closes on 7 Jan https://www.misslobang.com/",
+      "expiry": "Ends 7 Jan",
+      "heat": 90,
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOYURXR1hRdUV4YUhuOGRyaG0tX1o4NUZFTlpYenZPWVdnRlBXUHpwSnlyX1FwY2xPOEpLbU5LMTlNZ3k4dFRUT3RmQXhqbTlPTkZlMjE4b29mWDRZcWtXRzZiMlUxT1RDSW5Ca2twd042cFB4M0dHcHh6dFB5S1lDcVZ3?oc=5",
+      "source": {
+        "name": "https://www.misslobang.com/",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOYURXR1hRdUV4YUhuOGRyaG0tX1o4NUZFTlpYenZPWVdnRlBXUHpwSnlyX1FwY2xPOEpLbU5LMTlNZ3k4dFRUT3RmQXhqbTlPTkZlMjE4b29mWDRZcWtXRzZiMlUxT1RDSW5Ca2twd042cFB4M0dHcHh6dFB5S1lDcVZ3?oc=5"
+      },
+      "brand": "H&M",
+      "expires_at": "2027-01-07",
+      "upcoming": false,
+      "starts_at": "",
+      "first_seen": "2026-12-27"
+    },
+    {
       "id": "nike-s-pore-end-of-season-sale-offers-up-to-40-off-till-1-ja",
       "title": "Nike S’pore End of Season Sale Offers Up to 40% Off Till 1 Jan 2027",
       "store": "Nike",
@@ -183,7 +253,7 @@
       },
       "desc": "Free standard delivery for members, plus automatic markdowns on selected styles",
       "expiry": "Ends 1 Jan",
-      "heat": 170,
+      "heat": 165,
       "url": "https://singpromos.com/department-stores/nike-spore-end-of-season-sale-offers-up-to-40-off-till-1-jan-2027-311599/",
       "source": {
         "name": "SINGPromos",
@@ -194,8 +264,7 @@
       "upcoming": false,
       "starts_at": "",
       "first_seen": "2026-12-26",
-      "image": "images/deals/nike-s-pore-end-of-season-sale-offers-up-to-40-off-till-1-ja.jpg",
-      "spotlight": true
+      "image": "images/deals/nike-s-pore-end-of-season-sale-offers-up-to-40-off-till-1-ja.jpg"
     },
     {
       "id": "luckin-coffee-s-pore-1-for-1-payday-coffee-deal-till-31-dec-",
@@ -217,7 +286,7 @@
       },
       "desc": "Get two iced lattes for S$7 or mix and match different flavours for a year-end treat",
       "expiry": "Ends 31 Dec",
-      "heat": 135,
+      "heat": 130,
       "url": "https://singpromos.com/dining-restaurants-food/luckin-coffee-spore-1-for-1-payday-coffee-deal-till-31-dec-2026-311605/",
       "source": {
         "name": "SINGPromos",
@@ -253,7 +322,7 @@
       },
       "desc": "Enjoy Venti Frappuccinos from $4.75 each or two Tall drinks for $12.12 at 120 locations",
       "expiry": "Ongoing",
-      "heat": 165,
+      "heat": 160,
       "url": "https://singpromos.com/dining-restaurants-food/starbucks-spore-shopee-1-for-1-more-deals-from-25-dec-2026-311594/",
       "source": {
         "name": "SINGPromos",
@@ -290,7 +359,7 @@
       },
       "desc": "Enjoy two desserts for the price of one with no additional purchase required via the app",
       "expiry": "Ends 27 Dec",
-      "heat": 155,
+      "heat": 150,
       "url": "https://singpromos.com/dining-restaurants-food/mcdonalds-spore-1-for-1-oreo-mcflurry-from-25-27-dec-2026-311562/",
       "source": {
         "name": "SINGPromos",
@@ -323,7 +392,7 @@
       },
       "desc": "Save up to 71% on laundry capsules, plus Ferrero Rocher at $11.95 and Hokkaido scallops at $28.95",
       "expiry": "Ends 27 Dec",
-      "heat": 140,
+      "heat": 135,
       "url": "https://singpromos.com/dining-restaurants-food/fairprice-3-day-specials-has-ferrero-rocher-nescafe-lays-ocean-fresh-delite-more-till-27-dec-311576/",
       "source": {
         "name": "SINGPromos",
@@ -360,7 +429,7 @@
       },
       "desc": "Save over S$314 on a HyperX microphone, plus free PC gifts and an extra 3% off",
       "expiry": "Ends 3 Jan",
-      "heat": 110,
+      "heat": 105,
       "url": "https://singpromos.com/computers-pc/hp-spore-online-offers-up-to-70-off-in-boxing-day-sale-till-3-jan-2027-311538/",
       "source": {
         "name": "SINGPromos",
@@ -400,7 +469,7 @@
       },
       "desc": "Save 48% on Ferrero Rocher, 43% on frozen fruit and enjoy a 1-for-1 canned corn deal",
       "expiry": "Ends 27 Dec",
-      "heat": 145,
+      "heat": 140,
       "url": "https://singpromos.com/dining-restaurants-food/sheng-siong-4-days-special-with-48-off-ferrero-rocher-till-27-dec-2026-311530/",
       "source": {
         "name": "SINGPromos",
@@ -437,7 +506,7 @@
       },
       "desc": "Six flavours spotted online, plus Cornetto at $8.95 for two packs and blueberries at 53% off",
       "expiry": "Ends 30 Dec",
-      "heat": 140,
+      "heat": 135,
       "url": "https://singpromos.com/dining-restaurants-food/fairprice-offers-50-off-andersens-ice-cream-for-fairprice-app-ntuc-link-members-till-30-dec-2026-311516/",
       "source": {
         "name": "SINGPromos",
@@ -478,7 +547,7 @@
       },
       "desc": "Just $8.33 per tub on average, plus buy 1 get 1 free deals and festive chocolate savings",
       "expiry": "Ends 30 Dec",
-      "heat": 95,
+      "heat": 90,
       "url": "https://singpromos.com/dining-restaurants-food/giant-spore-offers-45-off-ben-jerrys-ice-cream-and-more-deals-till-30-dec-2026-311509/",
       "source": {
         "name": "SINGPromos",
@@ -563,43 +632,6 @@
       "first_seen": "2026-12-23"
     },
     {
-      "id": "mcdonald-s-celebrates-christmas-with-1-for-1-breakfast-desse",
-      "title": "McDonald’s Celebrates Christmas With 1-FOR-1 Breakfast & Dessert Deals, McSpicy Meals at $6.50",
-      "store": "McDonald's",
-      "categories": [
-        "food"
-      ],
-      "icon": "🍜",
-      "badges": [
-        {
-          "type": "new",
-          "label": "MCDONALD'S"
-        },
-        {
-          "type": "discount",
-          "label": "1-FOR-1"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "See source for how to redeem"
-      },
-      "desc": "A whole week of McDonald’s festive deals.",
-      "expiry": "Check link for dates",
-      "heat": 90,
-      "url": "https://www.greatdeals.com.sg/2026/12/21/mcdonalds-christmas-1-for-1-deals-december-2026",
-      "source": {
-        "name": "Great Deals Singapore",
-        "url": "https://www.greatdeals.com.sg/2026/12/21/mcdonalds-christmas-1-for-1-deals-december-2026"
-      },
-      "brand": "McDonald's",
-      "expires_at": "",
-      "upcoming": false,
-      "starts_at": "",
-      "first_seen": "2026-12-22",
-      "image": "images/deals/mcdonald-s-celebrates-christmas-with-1-for-1-breakfast-desse.jpg"
-    },
-    {
       "id": "massive-muji-clearance-sale-with-up-to-70-off-clothes-homewa",
       "title": "MASSIVE MUJI CLEARANCE SALE WITH UP TO 70% OFF CLOTHES, HOMEWARE, BEDDING, FOOTWEAR & MORE AT JEWEL CHANGI AIRPORT! - Sh",
       "store": "Muji",
@@ -634,42 +666,6 @@
       "upcoming": false,
       "starts_at": "",
       "first_seen": "2026-12-17"
-    },
-    {
-      "id": "best-denki-warehouse-stock-clearance-has-up-to-90-off-tvs-la",
-      "title": "BEST Denki Warehouse Stock Clearance Has Up to 90% Off TVs, Laptops, Smartphones, Headphones & More - MoneyDigest",
-      "store": "Best Denki",
-      "categories": [
-        "electronics"
-      ],
-      "icon": "💻",
-      "badges": [
-        {
-          "type": "new",
-          "label": "BEST DENKI"
-        },
-        {
-          "type": "discount",
-          "label": "90% OFF"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "See source for how to redeem"
-      },
-      "desc": "BEST Denki Warehouse Stock Clearance Has Up to 90% Off TVs, Laptops, Smartphones, Headphones & More MoneyDigest",
-      "expiry": "Check link for dates",
-      "heat": 90,
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWU9jZERGdFlJeWN5bksteUtDTEVHNVpnTjFJYS0zTU91dXhISkdGR3VIRGkyUzVxQWVncFRxVHdvRTZfc3pnb1o0MUVnWmhIQUlhcjd0WWxORWZPeHpWRGJBQTgzV0c4THJnUW1yWHVva3RmdkFQU2VOMUE0RnF6ekx5LTNZLUNVTDByaDN4WXpqUEhoWHpocWVYQU0tTFE3VFZEbV9jSDkyNl9tdnh1S1ZIeGRqdGRQZFloUjd3?oc=5",
-      "source": {
-        "name": "MoneyDigest",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWU9jZERGdFlJeWN5bksteUtDTEVHNVpnTjFJYS0zTU91dXhISkdGR3VIRGkyUzVxQWVncFRxVHdvRTZfc3pnb1o0MUVnWmhIQUlhcjd0WWxORWZPeHpWRGJBQTgzV0c4THJnUW1yWHVva3RmdkFQU2VOMUE0RnF6ekx5LTNZLUNVTDByaDN4WXpqUEhoWHpocWVYQU0tTFE3VFZEbV9jSDkyNl9tdnh1S1ZIeGRqdGRQZFloUjd3?oc=5"
-      },
-      "brand": "Best Denki",
-      "expires_at": "",
-      "upcoming": false,
-      "starts_at": "",
-      "first_seen": "2026-12-16"
     },
     {
       "id": "uss-has-1-for-1-tickets-for-safra-members-hometeamns-members",
@@ -746,7 +742,7 @@
     {
       "id": "jd-sports-year-end-sale-further-reductions-up-to-50-off-nike",
       "title": "JD Sports Year End Sale: Further Reductions, Up to 50% Off Nike, adidas and New Balance, Dec 2026 - https://www.missloba",
-      "store": "Adidas",
+      "store": "Nike",
       "categories": [
         "fashion"
       ],
@@ -773,7 +769,7 @@
         "name": "https://www.misslobang.com/",
         "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPeWpFUklZTnZhNF91VXNLcjRnazdyLXNwdnhGRTJwVUN0c21HSUdzRFhnNlE1Nk02elR1YXhpaFd3Z2xxM0lBNC1ZdFotVVRWRlItSEhfSFVudldzQjFkMENyOGpvXy1vaXNGdG5NWXkyaVNRcjEySUxzTlhhMElPQUxzTXBhQWtXNC1DQUd3V2trTzQxTVBrTFlIYXR5TndI?oc=5"
       },
-      "brand": "Adidas",
+      "brand": "Nike",
       "expires_at": "",
       "upcoming": false,
       "starts_at": "",
@@ -960,6 +956,42 @@
       "first_seen": "2026-11-17"
     },
     {
+      "id": "up-to-70-off-selected-items-at-don-don-donki-till-19-jul-set",
+      "title": "Up to 70% off selected items at Don Don Donki till 19 Jul - SETHLUI.com",
+      "store": "Don Don Donki",
+      "categories": [
+        "food"
+      ],
+      "icon": "🍜",
+      "badges": [
+        {
+          "type": "new",
+          "label": "DON DON DONKI"
+        },
+        {
+          "type": "discount",
+          "label": "70% OFF"
+        }
+      ],
+      "access": {
+        "type": "easy",
+        "label": "See source for how to redeem"
+      },
+      "desc": "Up to 70% off selected items at Don Don Donki till 19 Jul SETHLUI.com",
+      "expiry": "Ends 19 Jul",
+      "heat": 90,
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWWpDTG1lbHVncC1TRkl6RkpvU2JBY2hmZjlqQ0R0RmFhLUNjOXFZUm16QVd4Vklnc3JJOEdzS1RWRk9TWWt3Y3I3TWhxSEkzbmlaV2xBaVhCSUdFTklyVkt4ZU5oTVZSa3hWWF9zMlVNd3dXclBrMVJpSTBtMmVpU3ZDOHBSaU0?oc=5",
+      "source": {
+        "name": "SETHLUI.com",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWWpDTG1lbHVncC1TRkl6RkpvU2JBY2hmZjlqQ0R0RmFhLUNjOXFZUm16QVd4Vklnc3JJOEdzS1RWRk9TWWt3Y3I3TWhxSEkzbmlaV2xBaVhCSUdFTklyVkt4ZU5oTVZSa3hWWF9zMlVNd3dXclBrMVJpSTBtMmVpU3ZDOHBSaU0?oc=5"
+      },
+      "brand": "Don Don Donki",
+      "expires_at": "2027-07-19",
+      "upcoming": false,
+      "starts_at": "",
+      "first_seen": "2026-11-14"
+    },
+    {
       "id": "cotton-on-reaffirms-singapore-presence-with-free-matcha-trea",
       "title": "Cotton On Reaffirms Singapore Presence With FREE Matcha Treat at 5 Stores on April 4–5 - Great Deals Singapore",
       "store": "Cotton On",
@@ -1126,8 +1158,7 @@
       "first_seen": "2026-07-05",
       "expires_at": "2027-07-10",
       "upcoming": false,
-      "starts_at": "",
-      "status": "claimed"
+      "starts_at": ""
     },
     {
       "id": "gaincity-jul-voucher",
@@ -1193,8 +1224,7 @@
       "expires_at": "2027-07-31",
       "upcoming": false,
       "starts_at": "",
-      "image": "images/deals/challenger-ms365.jpg",
-      "status": "claimed"
+      "image": "images/deals/challenger-ms365.jpg"
     },
     {
       "id": "courts-get7",
