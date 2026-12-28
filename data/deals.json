@@ -115,13 +115,13 @@
   "brands_today": [
     "4Fingers",
     "BEST Denki",
+    "Best Denki",
     "BreadTalk",
     "Challenger",
     "Charles & Keith",
     "Cotton On",
     "Courts",
     "Decathlon",
-    "Don Don Donki",
     "Eu Yan Sang",
     "FairPrice",
     "GOLDLION",
@@ -154,6 +154,140 @@
   ],
   "deals": [
     {
+      "id": "kfc-s-pore-6-50-original-recipe-burger-meal-app-deal-on-28-d",
+      "title": "KFC S’pore $6.50 Original Recipe Burger Meal App Deal on 28 Dec 2026",
+      "store": "KFC",
+      "categories": [
+        "food"
+      ],
+      "icon": "🍜",
+      "badges": [
+        {
+          "type": "new",
+          "label": "KFC"
+        }
+      ],
+      "access": {
+        "type": "app",
+        "label": "App or membership may be needed"
+      },
+      "desc": "Save over 22% and get a complete meal for 50 cents less than the burger alone",
+      "expiry": "Ends 28 Dec",
+      "heat": 145,
+      "url": "https://singpromos.com/dining-restaurants-food/kfc-spore-6-50-original-recipe-burger-meal-app-deal-on-28-dec-2026-311630/",
+      "source": {
+        "name": "SINGPromos",
+        "url": "https://singpromos.com/dining-restaurants-food/kfc-spore-6-50-original-recipe-burger-meal-app-deal-on-28-dec-2026-311630/"
+      },
+      "brand": "KFC",
+      "expires_at": "2026-12-28",
+      "upcoming": false,
+      "starts_at": "",
+      "first_seen": "2026-12-28",
+      "spotlight": true,
+      "image": "images/deals/kfc-s-pore-6-50-original-recipe-burger-meal-app-deal-on-28-d.jpg"
+    },
+    {
+      "id": "kappa-s-pore-warehouse-sale-up-to-80-off-with-prices-from-5-",
+      "title": "Kappa S’pore Warehouse Sale Up to 80% Off with Prices from $5, 30 Dec 2026 – 3 Jan 2027",
+      "store": "Kappa",
+      "categories": [
+        "online"
+      ],
+      "icon": "🛒",
+      "badges": [
+        {
+          "type": "discount",
+          "label": "80% OFF"
+        }
+      ],
+      "access": {
+        "type": "app",
+        "label": "App or membership may be needed"
+      },
+      "desc": "Savings on sportswear and more",
+      "expiry": "Ends 3 Jan",
+      "heat": 130,
+      "url": "https://singpromos.com/warehouse-sales/kappa-spore-warehouse-sale-up-to-80-off-with-prices-from-5-30-dec-2026-3-jan-2027-311641/",
+      "source": {
+        "name": "SINGPromos",
+        "url": "https://singpromos.com/warehouse-sales/kappa-spore-warehouse-sale-up-to-80-off-with-prices-from-5-30-dec-2026-3-jan-2027-311641/"
+      },
+      "expires_at": "2027-01-03",
+      "upcoming": true,
+      "starts_at": "2027-01-26",
+      "first_seen": "2026-12-28",
+      "image": "images/deals/kappa-s-pore-warehouse-sale-up-to-80-off-with-prices-from-5-.jpg"
+    },
+    {
+      "id": "coffee-bean-s-pore-offers-two-peppermint-drinks-for-10-via-a",
+      "title": "Coffee Bean S’pore Offers Two Peppermint Drinks for $10 via App till 30 Dec",
+      "store": "Coffee Bean",
+      "categories": [
+        "food"
+      ],
+      "icon": "🍜",
+      "badges": [
+        {
+          "type": "new",
+          "label": "NEW"
+        }
+      ],
+      "access": {
+        "type": "app",
+        "label": "App or membership may be needed"
+      },
+      "desc": "Two vouchers per member for up to four drinks",
+      "expiry": "Ends 30 Dec",
+      "heat": 100,
+      "url": "https://singpromos.com/dining-restaurants-food/coffee-bean-spore-offers-two-peppermint-drinks-for-10-via-app-till-30-dec-311634/",
+      "source": {
+        "name": "SINGPromos",
+        "url": "https://singpromos.com/dining-restaurants-food/coffee-bean-spore-offers-two-peppermint-drinks-for-10-via-app-till-30-dec-311634/"
+      },
+      "expires_at": "2026-12-30",
+      "upcoming": false,
+      "starts_at": "",
+      "first_seen": "2026-12-28",
+      "image": "images/deals/coffee-bean-s-pore-offers-two-peppermint-drinks-for-10-via-a.jpg"
+    },
+    {
+      "id": "gain-city-opens-new-bigger-tampines-megastore-shoppers-can-e",
+      "title": "Gain City opens new & bigger Tampines megastore, shoppers can enjoy deals from S$9 & free parking - Must Share News",
+      "store": "Gain City",
+      "categories": [
+        "transport"
+      ],
+      "icon": "🚗",
+      "badges": [
+        {
+          "type": "new",
+          "label": "GAIN CITY"
+        },
+        {
+          "type": "free",
+          "label": "FREE"
+        }
+      ],
+      "access": {
+        "type": "easy",
+        "label": "See source for how to redeem"
+      },
+      "desc": "Gain City opens new & bigger Tampines megastore, shoppers can enjoy deals from S$9 & free parking Must Share News",
+      "expiry": "Check link for dates",
+      "heat": 90,
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE92UDlCRk9KSllDS0VvbFU0LW1PVXBWRUdTQm9oaWhBYVgwLVpfLU81MlRBMy0ySUdvRFEzd284cHN2dG9JQWROYnhXTGhVNS1NQ3lfTHMwdXnSAV5BVV95cUxNc1JKV2RBQUVVNFVuMC1hZlZudUVwRmdvMFU0eGY3a2JOckRESE5HQ3Jmci1SdDJVRkxLdnQyZWk1Yi1vUjNMbUc1VVRrNG40dnRUWTJkWUtXeGpiOFdn?oc=5",
+      "source": {
+        "name": "Must Share News",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE92UDlCRk9KSllDS0VvbFU0LW1PVXBWRUdTQm9oaWhBYVgwLVpfLU81MlRBMy0ySUdvRFEzd284cHN2dG9JQWROYnhXTGhVNS1NQ3lfTHMwdXnSAV5BVV95cUxNc1JKV2RBQUVVNFVuMC1hZlZudUVwRmdvMFU0eGY3a2JOckRESE5HQ3Jmci1SdDJVRkxLdnQyZWk1Yi1vUjNMbUc1VVRrNG40dnRUWTJkWUtXeGpiOFdn?oc=5"
+      },
+      "brand": "Gain City",
+      "expires_at": "",
+      "upcoming": false,
+      "starts_at": "",
+      "first_seen": "2026-12-28"
+    },
+    {
       "id": "starbucks-s-pore-launches-6-new-ube-matcha-hojicha-drinks-fr",
       "title": "Starbucks S’pore launches 6 new Ube Matcha & Hojicha drinks from 30 Dec 2026",
       "store": "Starbucks",
@@ -173,7 +307,7 @@
       },
       "desc": "Sweet, nutty purple yam meets creamy cold foam in hot, iced and blended treats",
       "expiry": "Ongoing",
-      "heat": 155,
+      "heat": 135,
       "url": "https://singpromos.com/dining-restaurants-food/starbucks-spore-launches-6-new-ube-matcha-hojicha-drinks-from-30-dec-2026-311618/",
       "source": {
         "name": "SINGPromos",
@@ -184,8 +318,7 @@
       "upcoming": true,
       "starts_at": "2026-12-30",
       "first_seen": "2026-12-27",
-      "image": "images/deals/starbucks-s-pore-launches-6-new-ube-matcha-hojicha-drinks-fr.jpg",
-      "spotlight": true
+      "image": "images/deals/starbucks-s-pore-launches-6-new-ube-matcha-hojicha-drinks-fr.jpg"
     },
     {
       "id": "h-m-sale-up-to-70-off-to-10-jan-2027-and-the-nex-store-close",
@@ -251,7 +384,7 @@
       },
       "desc": "Free standard delivery for members, plus automatic markdowns on selected styles",
       "expiry": "Ends 1 Jan",
-      "heat": 165,
+      "heat": 145,
       "url": "https://singpromos.com/department-stores/nike-spore-end-of-season-sale-offers-up-to-40-off-till-1-jan-2027-311599/",
       "source": {
         "name": "SINGPromos",
@@ -284,7 +417,7 @@
       },
       "desc": "Get two iced lattes for S$7 or mix and match different flavours for a year-end treat",
       "expiry": "Ends 31 Dec",
-      "heat": 130,
+      "heat": 110,
       "url": "https://singpromos.com/dining-restaurants-food/luckin-coffee-spore-1-for-1-payday-coffee-deal-till-31-dec-2026-311605/",
       "source": {
         "name": "SINGPromos",
@@ -320,7 +453,7 @@
       },
       "desc": "Enjoy Venti Frappuccinos from $4.75 each or two Tall drinks for $12.12 at 120 locations",
       "expiry": "Ongoing",
-      "heat": 160,
+      "heat": 140,
       "url": "https://singpromos.com/dining-restaurants-food/starbucks-spore-shopee-1-for-1-more-deals-from-25-dec-2026-311594/",
       "source": {
         "name": "SINGPromos",
@@ -357,7 +490,7 @@
       },
       "desc": "Save over S$314 on a HyperX microphone, plus free PC gifts and an extra 3% off",
       "expiry": "Ends 3 Jan",
-      "heat": 105,
+      "heat": 95,
       "url": "https://singpromos.com/computers-pc/hp-spore-online-offers-up-to-70-off-in-boxing-day-sale-till-3-jan-2027-311538/",
       "source": {
         "name": "SINGPromos",
@@ -393,7 +526,7 @@
       },
       "desc": "Six flavours spotted online, plus Cornetto at $8.95 for two packs and blueberries at 53% off",
       "expiry": "Ends 30 Dec",
-      "heat": 135,
+      "heat": 130,
       "url": "https://singpromos.com/dining-restaurants-food/fairprice-offers-50-off-andersens-ice-cream-for-fairprice-app-ntuc-link-members-till-30-dec-2026-311516/",
       "source": {
         "name": "SINGPromos",
@@ -405,46 +538,6 @@
       "starts_at": "",
       "first_seen": "2026-12-24",
       "image": "images/deals/fairprice-offers-50-off-andersen-s-ice-cream-for-fairprice-a.jpg"
-    },
-    {
-      "id": "giant-s-pore-offers-45-off-ben-jerry-s-ice-cream-and-more-de",
-      "title": "Giant S’pore Offers 45% Off Ben & Jerry’s Ice Cream and More Deals Till 30 Dec 2026",
-      "store": "Giant",
-      "categories": [
-        "food"
-      ],
-      "icon": "🍜",
-      "badges": [
-        {
-          "type": "discount",
-          "label": "1-FOR-1"
-        },
-        {
-          "type": "free",
-          "label": "FREE"
-        },
-        {
-          "type": "discount",
-          "label": "45% OFF"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "See source for how to redeem"
-      },
-      "desc": "Just $8.33 per tub on average, plus buy 1 get 1 free deals and festive chocolate savings",
-      "expiry": "Ends 30 Dec",
-      "heat": 90,
-      "url": "https://singpromos.com/dining-restaurants-food/giant-spore-offers-45-off-ben-jerrys-ice-cream-and-more-deals-till-30-dec-2026-311509/",
-      "source": {
-        "name": "SINGPromos",
-        "url": "https://singpromos.com/dining-restaurants-food/giant-spore-offers-45-off-ben-jerrys-ice-cream-and-more-deals-till-30-dec-2026-311509/"
-      },
-      "expires_at": "2026-12-30",
-      "upcoming": false,
-      "starts_at": "",
-      "first_seen": "2026-12-24",
-      "image": "images/deals/giant-s-pore-offers-45-off-ben-jerry-s-ice-cream-and-more-de.jpg"
     },
     {
       "id": "charles-keith-end-of-season-sale-further-reductions-to-50-of",
@@ -478,6 +571,42 @@
       },
       "brand": "Charles & Keith",
       "expires_at": "2027-01-03",
+      "upcoming": false,
+      "starts_at": "",
+      "first_seen": "2026-12-24"
+    },
+    {
+      "id": "thinking-of-what-to-do-this-ndp-weekend-here-s-how-you-can-b",
+      "title": "Thinking of what to do this NDP weekend? Here's how you can battle zombies & visit the S’pore Zoo at 20% off - Mothershi",
+      "store": "Singapore Zoo",
+      "categories": [
+        "entertainment"
+      ],
+      "icon": "🎮",
+      "badges": [
+        {
+          "type": "new",
+          "label": "SINGAPORE ZOO"
+        },
+        {
+          "type": "discount",
+          "label": "20% OFF"
+        }
+      ],
+      "access": {
+        "type": "easy",
+        "label": "See source for how to redeem"
+      },
+      "desc": "Thinking of what to do this NDP weekend? Here's how you can battle zombies & visit the S’pore Zoo at 20% off Mothership",
+      "expiry": "Check link for dates",
+      "heat": 90,
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5QU1BOQjZlQnAxTlZIYVplblpNb3UwTkVPM1pPUWxVRU1VSFZ1YzM0aU5veS0wcTRFM2RfOHJkbnFnNzVzS3dvQkpxXy1pcFRFZXprUDJyYVNpOVRtb0E?oc=5",
+      "source": {
+        "name": "Mothership",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5QU1BOQjZlQnAxTlZIYVplblpNb3UwTkVPM1pPUWxVRU1VSFZ1YzM0aU5veS0wcTRFM2RfOHJkbnFnNzVzS3dvQkpxXy1pcFRFZXprUDJyYVNpOVRtb0E?oc=5"
+      },
+      "brand": "Singapore Zoo",
+      "expires_at": "",
       "upcoming": false,
       "starts_at": "",
       "first_seen": "2026-12-24"
@@ -555,40 +684,40 @@
       "first_seen": "2026-12-17"
     },
     {
-      "id": "uss-has-1-for-1-tickets-for-safra-members-hometeamns-members",
-      "title": "USS Has 1-For-1 Tickets For SAFRA Members, HomeTeamNS Members & Servicemen Till End-Dec 2026 - TheSmartLocal",
-      "store": "Universal Studios Singapore",
+      "id": "best-denki-warehouse-stock-clearance-has-up-to-90-off-tvs-la",
+      "title": "BEST Denki Warehouse Stock Clearance Has Up to 90% Off TVs, Laptops, Smartphones, Headphones & More - MoneyDigest",
+      "store": "Best Denki",
       "categories": [
-        "entertainment"
+        "electronics"
       ],
-      "icon": "🎮",
+      "icon": "💻",
       "badges": [
         {
           "type": "new",
-          "label": "UNIVERSAL STUDIOS SINGAPORE"
+          "label": "BEST DENKI"
         },
         {
           "type": "discount",
-          "label": "1-FOR-1"
+          "label": "90% OFF"
         }
       ],
       "access": {
-        "type": "app",
-        "label": "App or membership may be needed"
+        "type": "easy",
+        "label": "See source for how to redeem"
       },
-      "desc": "USS Has 1-For-1 Tickets For SAFRA Members, HomeTeamNS Members & Servicemen Till End-Dec 2026 TheSmartLocal",
+      "desc": "BEST Denki Warehouse Stock Clearance Has Up to 90% Off TVs, Laptops, Smartphones, Headphones & More MoneyDigest",
       "expiry": "Check link for dates",
       "heat": 90,
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNOUozN0JVOHV3QzF6YlkwcUl4bFYwcjZfMUxZMVQwd2tISlh0dXliSGVSZ1pIbVd5UEYxWU5xck5kS0RqRHBhZVFRejdUNG96dHF5My1VRUNhZXpleEhQcW1XNWVzQzE4Uy1jMmxURUY2OHRQMTA1WWZVWHp6bWFVbdIBoAFBVV95cUxNX19YR1pUbEFQakdfUlp3al9aYUw1dEtoNlBpVXdNWTVHd1BoX004aWEwSHpSYkwyLVZyemY5cnJoX3c2c2VvR0tWS0FiZGFYNnRYaGdUNVBBQ3Vqdzl3R1J3LW9qRWdfYWg1anNRMkpYWmpxMU4tTWxtX3VqM1N3cDVUV0dsSktjS3NhaDNNdy02NWFtVGVhblBYc1JfQU1r?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWU9jZERGdFlJeWN5bksteUtDTEVHNVpnTjFJYS0zTU91dXhISkdGR3VIRGkyUzVxQWVncFRxVHdvRTZfc3pnb1o0MUVnWmhIQUlhcjd0WWxORWZPeHpWRGJBQTgzV0c4THJnUW1yWHVva3RmdkFQU2VOMUE0RnF6ekx5LTNZLUNVTDByaDN4WXpqUEhoWHpocWVYQU0tTFE3VFZEbV9jSDkyNl9tdnh1S1ZIeGRqdGRQZFloUjd3?oc=5",
       "source": {
-        "name": "TheSmartLocal",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNOUozN0JVOHV3QzF6YlkwcUl4bFYwcjZfMUxZMVQwd2tISlh0dXliSGVSZ1pIbVd5UEYxWU5xck5kS0RqRHBhZVFRejdUNG96dHF5My1VRUNhZXpleEhQcW1XNWVzQzE4Uy1jMmxURUY2OHRQMTA1WWZVWHp6bWFVbdIBoAFBVV95cUxNX19YR1pUbEFQakdfUlp3al9aYUw1dEtoNlBpVXdNWTVHd1BoX004aWEwSHpSYkwyLVZyemY5cnJoX3c2c2VvR0tWS0FiZGFYNnRYaGdUNVBBQ3Vqdzl3R1J3LW9qRWdfYWg1anNRMkpYWmpxMU4tTWxtX3VqM1N3cDVUV0dsSktjS3NhaDNNdy02NWFtVGVhblBYc1JfQU1r?oc=5"
+        "name": "MoneyDigest",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWU9jZERGdFlJeWN5bksteUtDTEVHNVpnTjFJYS0zTU91dXhISkdGR3VIRGkyUzVxQWVncFRxVHdvRTZfc3pnb1o0MUVnWmhIQUlhcjd0WWxORWZPeHpWRGJBQTgzV0c4THJnUW1yWHVva3RmdkFQU2VOMUE0RnF6ekx5LTNZLUNVTDByaDN4WXpqUEhoWHpocWVYQU0tTFE3VFZEbV9jSDkyNl9tdnh1S1ZIeGRqdGRQZFloUjd3?oc=5"
       },
-      "brand": "Universal Studios Singapore",
+      "brand": "Best Denki",
       "expires_at": "",
       "upcoming": false,
       "starts_at": "",
-      "first_seen": "2026-12-15"
+      "first_seen": "2026-12-16"
     },
     {
       "id": "harvey-norman-factory-outlet-s-biggest-price-smash-ever-has-",
@@ -625,6 +754,38 @@
       "upcoming": false,
       "starts_at": "",
       "first_seen": "2026-12-15"
+    },
+    {
+      "id": "bank-of-china-s-pore-latest-sgd-time-deposit-offers-up-to-2-",
+      "title": "Bank of China S’pore Latest SGD Time Deposit Offers Up To 2.15% p.a. from 28 Dec 2026",
+      "store": "Bank of China",
+      "categories": [
+        "finance"
+      ],
+      "icon": "💳",
+      "badges": [
+        {
+          "type": "new",
+          "label": "NEW"
+        }
+      ],
+      "access": {
+        "type": "easy",
+        "label": "See source for how to redeem"
+      },
+      "desc": "Start from just S$500, with a choice of tenors ranging from one to 24 months",
+      "expiry": "Ongoing",
+      "heat": 115,
+      "url": "https://singpromos.com/banks-credit-cards/bank-of-china-spore-latest-sgd-time-deposit-offers-up-to-2-15-p-a-from-28-dec-2026-311652/",
+      "source": {
+        "name": "SINGPromos",
+        "url": "https://singpromos.com/banks-credit-cards/bank-of-china-spore-latest-sgd-time-deposit-offers-up-to-2-15-p-a-from-28-dec-2026-311652/"
+      },
+      "expires_at": "",
+      "upcoming": false,
+      "starts_at": "2026-12-28",
+      "first_seen": "2026-12-14",
+      "image": "images/deals/bank-of-china-s-pore-latest-sgd-time-deposit-offers-up-to-2-.jpg"
     },
     {
       "id": "jd-sports-year-end-sale-further-reductions-up-to-50-off-nike",
@@ -697,42 +858,6 @@
       "upcoming": false,
       "starts_at": "",
       "first_seen": "2026-12-08"
-    },
-    {
-      "id": "1-for-1-brewerkz-draft-beers-at-the-singapore-zoo-entrance-7",
-      "title": "1-for-1 Brewerkz Draft Beers at the Singapore Zoo Entrance (7 Aug: 30 Sep): Weekdays 5–8pm at Owa Bistro, and You Do Not",
-      "store": "Singapore Zoo",
-      "categories": [
-        "entertainment"
-      ],
-      "icon": "🎮",
-      "badges": [
-        {
-          "type": "new",
-          "label": "SINGAPORE ZOO"
-        },
-        {
-          "type": "discount",
-          "label": "1-FOR-1"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "See source for how to redeem"
-      },
-      "desc": "1-for-1 Brewerkz Draft Beers at the Singapore Zoo Entrance (7 Aug: 30 Sep): Weekdays 5–8pm at Owa Bistro, and You Do Not Need a Zoo Ticket to Get In www.misslobang.com",
-      "expiry": "Ends 30 Sep",
-      "heat": 90,
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPaVJKaDdNRnZvYWdkV2xUQVRELTJ6Q3hQVDZYTWNwRzMtWlEzZUNVM0VkM1VUYWxKNmV5aWtid09iWWlqYWpjSUUwSjNlYzZWN1hGaU13Z3ZqYVlmZ1NVWWtkcEJDczllM3FBWDk3TzJ0TnlqM0N2RTZ3NURla240ZGxhV1h3NjF2RENVWk9oWVhDUQ?oc=5",
-      "source": {
-        "name": "www.misslobang.com",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPaVJKaDdNRnZvYWdkV2xUQVRELTJ6Q3hQVDZYTWNwRzMtWlEzZUNVM0VkM1VUYWxKNmV5aWtid09iWWlqYWpjSUUwSjNlYzZWN1hGaU13Z3ZqYVlmZ1NVWWtkcEJDczllM3FBWDk3TzJ0TnlqM0N2RTZ3NURla240ZGxhV1h3NjF2RENVWk9oWVhDUQ?oc=5"
-      },
-      "brand": "Singapore Zoo",
-      "expires_at": "2027-09-30",
-      "upcoming": false,
-      "starts_at": "",
-      "first_seen": "2026-11-30"
     },
     {
       "id": "mcdonald-s-singapore-launching-new-spicy-chicken-tenders-wit",
@@ -841,42 +966,6 @@
       "upcoming": false,
       "starts_at": "",
       "first_seen": "2026-11-17"
-    },
-    {
-      "id": "up-to-70-off-selected-items-at-don-don-donki-till-19-jul-set",
-      "title": "Up to 70% off selected items at Don Don Donki till 19 Jul - SETHLUI.com",
-      "store": "Don Don Donki",
-      "categories": [
-        "food"
-      ],
-      "icon": "🍜",
-      "badges": [
-        {
-          "type": "new",
-          "label": "DON DON DONKI"
-        },
-        {
-          "type": "discount",
-          "label": "70% OFF"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "See source for how to redeem"
-      },
-      "desc": "Up to 70% off selected items at Don Don Donki till 19 Jul SETHLUI.com",
-      "expiry": "Ends 19 Jul",
-      "heat": 90,
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWWpDTG1lbHVncC1TRkl6RkpvU2JBY2hmZjlqQ0R0RmFhLUNjOXFZUm16QVd4Vklnc3JJOEdzS1RWRk9TWWt3Y3I3TWhxSEkzbmlaV2xBaVhCSUdFTklyVkt4ZU5oTVZSa3hWWF9zMlVNd3dXclBrMVJpSTBtMmVpU3ZDOHBSaU0?oc=5",
-      "source": {
-        "name": "SETHLUI.com",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWWpDTG1lbHVncC1TRkl6RkpvU2JBY2hmZjlqQ0R0RmFhLUNjOXFZUm16QVd4Vklnc3JJOEdzS1RWRk9TWWt3Y3I3TWhxSEkzbmlaV2xBaVhCSUdFTklyVkt4ZU5oTVZSa3hWWF9zMlVNd3dXclBrMVJpSTBtMmVpU3ZDOHBSaU0?oc=5"
-      },
-      "brand": "Don Don Donki",
-      "expires_at": "2027-07-19",
-      "upcoming": false,
-      "starts_at": "",
-      "first_seen": "2026-11-14"
     },
     {
       "id": "cotton-on-reaffirms-singapore-presence-with-free-matcha-trea",
@@ -1016,6 +1105,42 @@
       "first_seen": "2026-10-31"
     },
     {
+      "id": "klook-drops-50-off-singapore-oceanarium-universal-studios-si",
+      "title": "Klook Drops 50% Off Singapore Oceanarium & Universal Studios Singapore Tickets From 23–25 October - MoneyDigest",
+      "store": "Universal Studios Singapore",
+      "categories": [
+        "travel"
+      ],
+      "icon": "✈️",
+      "badges": [
+        {
+          "type": "new",
+          "label": "UNIVERSAL STUDIOS SINGAPORE"
+        },
+        {
+          "type": "discount",
+          "label": "50% OFF"
+        }
+      ],
+      "access": {
+        "type": "easy",
+        "label": "See source for how to redeem"
+      },
+      "desc": "Klook Drops 50% Off Singapore Oceanarium & Universal Studios Singapore Tickets From 23–25 October MoneyDigest",
+      "expiry": "Ends 25 Oct",
+      "heat": 90,
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOT0tBUUlDY0xiZkY1eXRIdWkzZENYOGo0U1NOOXZtaEJYQXBYTjV0SFZFTUJDY0tpOGZuVzVyVjl1NFZ1ajJHU3ZCNmVwVmkwZkRBclBOUXY1RzVMakE0WHhmQkFHV1d1cm9UN1NJVGhMbS11TVRDTEJfYXFla1AzUFJ1NHZLUG9QSWV1STZQeC1FdjBuVVZUb3plS0dqQVg4TUxpamJELUtWQmZnUDZXRXNXaTQ1MUtjS2ROOEIzUQ?oc=5",
+      "source": {
+        "name": "MoneyDigest",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOT0tBUUlDY0xiZkY1eXRIdWkzZENYOGo0U1NOOXZtaEJYQXBYTjV0SFZFTUJDY0tpOGZuVzVyVjl1NFZ1ajJHU3ZCNmVwVmkwZkRBclBOUXY1RzVMakE0WHhmQkFHV1d1cm9UN1NJVGhMbS11TVRDTEJfYXFla1AzUFJ1NHZLUG9QSWV1STZQeC1FdjBuVVZUb3plS0dqQVg4TUxpamJELUtWQmZnUDZXRXNXaTQ1MUtjS2ROOEIzUQ?oc=5"
+      },
+      "brand": "Universal Studios Singapore",
+      "expires_at": "2027-10-25",
+      "upcoming": true,
+      "starts_at": "2027-10-23",
+      "first_seen": "2026-10-23"
+    },
+    {
       "id": "bestdenki-jackpot",
       "title": "Up to 20% off TVs + up to $700 off soundbars",
       "store": "BEST Denki · Storewide",
@@ -1045,8 +1170,7 @@
       "first_seen": "2026-07-05",
       "expires_at": "2027-07-10",
       "upcoming": false,
-      "starts_at": "",
-      "status": "claimed"
+      "starts_at": ""
     },
     {
       "id": "gaincity-jul-voucher",
@@ -1112,8 +1236,7 @@
       "expires_at": "2027-07-31",
       "upcoming": false,
       "starts_at": "",
-      "image": "images/deals/challenger-ms365.jpg",
-      "status": "claimed"
+      "image": "images/deals/challenger-ms365.jpg"
     },
     {
       "id": "courts-get7",

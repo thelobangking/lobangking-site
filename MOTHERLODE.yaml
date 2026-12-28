@@ -201,6 +201,6 @@ inventory:
     js: 11
     scripts: 22
   generated:
-    per_deal_pages: 42
-    category_pages: 7
+    per_deal_pages: 41
+    category_pages: 8
     history_snapshots: 60
