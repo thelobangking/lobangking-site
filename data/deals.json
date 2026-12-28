@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "categories": [
     {
       "id": "all",
@@ -131,7 +131,6 @@
     "HarbourFront Centre",
     "Harvey Norman",
     "KFC",
-    "McDonald's",
     "Moley Apparels",
     "Muji",
     "Nike",
@@ -141,7 +140,6 @@
     "Punggol GRC",
     "REFASH",
     "SUSHIRO",
-    "Sheng Siong",
     "Shihlin",
     "Singapore Zoo",
     "Sothys",
@@ -336,76 +334,6 @@
       "image": "images/deals/starbucks-s-pore-shopee-1-for-1-more-deals-from-25-dec-2026.jpg"
     },
     {
-      "id": "mcdonald-s-s-pore-1-for-1-oreo-mcflurry-from-25-27-dec-2026",
-      "title": "McDonald’s S’pore 1-for-1 OREO® McFlurry® from 25-27 Dec 2026",
-      "store": "McDonald's",
-      "categories": [
-        "food"
-      ],
-      "icon": "🍜",
-      "badges": [
-        {
-          "type": "new",
-          "label": "MCDONALD'S"
-        },
-        {
-          "type": "discount",
-          "label": "1-FOR-1"
-        }
-      ],
-      "access": {
-        "type": "app",
-        "label": "App or membership may be needed"
-      },
-      "desc": "Enjoy two desserts for the price of one with no additional purchase required via the app",
-      "expiry": "Ends 27 Dec",
-      "heat": 150,
-      "url": "https://singpromos.com/dining-restaurants-food/mcdonalds-spore-1-for-1-oreo-mcflurry-from-25-27-dec-2026-311562/",
-      "source": {
-        "name": "SINGPromos",
-        "url": "https://singpromos.com/dining-restaurants-food/mcdonalds-spore-1-for-1-oreo-mcflurry-from-25-27-dec-2026-311562/"
-      },
-      "brand": "McDonald's",
-      "expires_at": "2026-12-27",
-      "upcoming": false,
-      "starts_at": "2026-12-25",
-      "first_seen": "2026-12-25",
-      "image": "images/deals/mcdonald-s-s-pore-1-for-1-oreo-mcflurry-from-25-27-dec-2026.jpg"
-    },
-    {
-      "id": "fairprice-3-day-specials-has-ferrero-rocher-nescafe-lay-s-oc",
-      "title": "FairPrice 3-Day Specials Has Ferrero Rocher, Nescafe, Lay’s, Ocean Fresh Delite & More Till 27 Dec",
-      "store": "FairPrice",
-      "categories": [
-        "food"
-      ],
-      "icon": "🍜",
-      "badges": [
-        {
-          "type": "new",
-          "label": "FAIRPRICE"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "See source for how to redeem"
-      },
-      "desc": "Save up to 71% on laundry capsules, plus Ferrero Rocher at $11.95 and Hokkaido scallops at $28.95",
-      "expiry": "Ends 27 Dec",
-      "heat": 135,
-      "url": "https://singpromos.com/dining-restaurants-food/fairprice-3-day-specials-has-ferrero-rocher-nescafe-lays-ocean-fresh-delite-more-till-27-dec-311576/",
-      "source": {
-        "name": "SINGPromos",
-        "url": "https://singpromos.com/dining-restaurants-food/fairprice-3-day-specials-has-ferrero-rocher-nescafe-lays-ocean-fresh-delite-more-till-27-dec-311576/"
-      },
-      "brand": "FairPrice",
-      "expires_at": "2026-12-27",
-      "upcoming": false,
-      "starts_at": "",
-      "first_seen": "2026-12-25",
-      "image": "images/deals/fairprice-3-day-specials-has-ferrero-rocher-nescafe-lay-s-oc.jpg"
-    },
-    {
       "id": "hp-s-pore-online-offers-up-to-70-off-in-boxing-day-sale-till",
       "title": "HP S’pore online offers up to 70% off in Boxing Day Sale till 3 Jan 2027",
       "store": "HP",
@@ -440,47 +368,6 @@
       "starts_at": "",
       "first_seen": "2026-12-25",
       "image": "images/deals/hp-s-pore-online-offers-up-to-70-off-in-boxing-day-sale-till.jpg"
-    },
-    {
-      "id": "sheng-siong-4-days-special-with-48-off-ferrero-rocher-till-2",
-      "title": "Sheng Siong 4 Days Special with 48% Off Ferrero Rocher till 27 Dec 2026",
-      "store": "Sheng Siong",
-      "categories": [
-        "food"
-      ],
-      "icon": "🍜",
-      "badges": [
-        {
-          "type": "new",
-          "label": "SHENG SIONG"
-        },
-        {
-          "type": "discount",
-          "label": "1-FOR-1"
-        },
-        {
-          "type": "discount",
-          "label": "48% OFF"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "See source for how to redeem"
-      },
-      "desc": "Save 48% on Ferrero Rocher, 43% on frozen fruit and enjoy a 1-for-1 canned corn deal",
-      "expiry": "Ends 27 Dec",
-      "heat": 140,
-      "url": "https://singpromos.com/dining-restaurants-food/sheng-siong-4-days-special-with-48-off-ferrero-rocher-till-27-dec-2026-311530/",
-      "source": {
-        "name": "SINGPromos",
-        "url": "https://singpromos.com/dining-restaurants-food/sheng-siong-4-days-special-with-48-off-ferrero-rocher-till-27-dec-2026-311530/"
-      },
-      "brand": "Sheng Siong",
-      "expires_at": "2026-12-27",
-      "upcoming": false,
-      "starts_at": "",
-      "first_seen": "2026-12-24",
-      "image": "images/deals/sheng-siong-4-days-special-with-48-off-ferrero-rocher-till-2.jpg"
     },
     {
       "id": "fairprice-offers-50-off-andersen-s-ice-cream-for-fairprice-a",
