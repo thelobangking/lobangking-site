@@ -123,7 +123,6 @@
     "Courts",
     "Decathlon",
     "Eu Yan Sang",
-    "FairPrice",
     "GOLDLION",
     "Gain City",
     "Giant",
@@ -154,6 +153,139 @@
   ],
   "deals": [
     {
+      "id": "new-balance-sale-at-takashimaya-with-up-to-70-off-till-11-ja",
+      "title": "New Balance Sale at Takashimaya with Up to 70% Off till 11 Jan 2027",
+      "store": "New Balance Sale at",
+      "categories": [
+        "fashion"
+      ],
+      "icon": "👗",
+      "badges": [
+        {
+          "type": "discount",
+          "label": "70% OFF"
+        }
+      ],
+      "access": {
+        "type": "easy",
+        "label": "See source for how to redeem"
+      },
+      "desc": "Refresh the footwear collection with daily trainers, lifestyle sneakers and more.",
+      "expiry": "Ends 11 Jan",
+      "heat": 130,
+      "url": "https://singpromos.com/footwear/new-balance-sale-at-takashimaya-with-up-to-70-off-till-11-jan-2027-311675/",
+      "source": {
+        "name": "SINGPromos",
+        "url": "https://singpromos.com/footwear/new-balance-sale-at-takashimaya-with-up-to-70-off-till-11-jan-2027-311675/"
+      },
+      "expires_at": "2027-01-11",
+      "upcoming": false,
+      "starts_at": "",
+      "first_seen": "2026-12-29",
+      "spotlight": true,
+      "image": "images/deals/new-balance-sale-at-takashimaya-with-up-to-70-off-till-11-ja.jpg"
+    },
+    {
+      "id": "dunkin-s-pore-payday-deals-from-28-dec-2026-buy-5-donuts-get",
+      "title": "Dunkin’ S’pore Payday Deals from 28 Dec 2026 – Buy 5 Donuts Get 2 Free & 1-for-1 Drinks",
+      "store": "Dunkin’",
+      "categories": [
+        "food"
+      ],
+      "icon": "🍜",
+      "badges": [
+        {
+          "type": "discount",
+          "label": "1-FOR-1"
+        },
+        {
+          "type": "free",
+          "label": "FREE"
+        }
+      ],
+      "access": {
+        "type": "easy",
+        "label": "See source for how to redeem"
+      },
+      "desc": "Sweeten year-end gatherings with treats to share and all-day beverage specials",
+      "expiry": "Ongoing",
+      "heat": 125,
+      "url": "https://singpromos.com/dining-restaurants-food/dunkin-spore-payday-deals-from-28-dec-2026-buy-5-donuts-get-2-free-1-for-1-drinks-311667/",
+      "source": {
+        "name": "SINGPromos",
+        "url": "https://singpromos.com/dining-restaurants-food/dunkin-spore-payday-deals-from-28-dec-2026-buy-5-donuts-get-2-free-1-for-1-drinks-311667/"
+      },
+      "expires_at": "",
+      "upcoming": false,
+      "starts_at": "2026-12-28",
+      "first_seen": "2026-12-29",
+      "image": "images/deals/dunkin-s-pore-payday-deals-from-28-dec-2026-buy-5-donuts-get.jpg"
+    },
+    {
+      "id": "pepper-lunch-s-pore-8-student-meals-with-drinks-from-4-jan-2",
+      "title": "Pepper Lunch S’pore $8 Student Meals with Drinks from 4 Jan 2027",
+      "store": "Pepper Lunch",
+      "categories": [
+        "food"
+      ],
+      "icon": "🍜",
+      "badges": [
+        {
+          "type": "new",
+          "label": "NEW"
+        }
+      ],
+      "access": {
+        "type": "easy",
+        "label": "See source for how to redeem"
+      },
+      "desc": "Weekday hotplate favourites available until 5pm, including beef pepper rice and creamy risotto",
+      "expiry": "Ongoing",
+      "heat": 115,
+      "url": "https://singpromos.com/dining-restaurants-food/pepper-lunch-spore-8-student-meals-with-drinks-from-4-jan-2027-311681/",
+      "source": {
+        "name": "SINGPromos",
+        "url": "https://singpromos.com/dining-restaurants-food/pepper-lunch-spore-8-student-meals-with-drinks-from-4-jan-2027-311681/"
+      },
+      "expires_at": "",
+      "upcoming": true,
+      "starts_at": "2027-01-04",
+      "first_seen": "2026-12-29",
+      "image": "images/deals/pepper-lunch-s-pore-8-student-meals-with-drinks-from-4-jan-2.jpg"
+    },
+    {
+      "id": "4fingers-s-pore-offers-4pcs-wingettes-drumettes-for-just-s-4",
+      "title": "4FINGERS S’pore offers 4pcs Wingettes & Drumettes for just S$4 on 4 Jan 2027",
+      "store": "4FINGERS",
+      "categories": [
+        "food"
+      ],
+      "icon": "🍜",
+      "badges": [
+        {
+          "type": "new",
+          "label": "NEW"
+        }
+      ],
+      "access": {
+        "type": "easy",
+        "label": "See source for how to redeem"
+      },
+      "desc": "Choose Soy Garlic or Hot Sauce and complete the meal with a drink and side for S$4 more",
+      "expiry": "Ends 4 Jan",
+      "heat": 100,
+      "url": "https://singpromos.com/dining-restaurants-food/4fingers-spore-offers-4pcs-wingettes-drumettes-for-just-s4-on-4-jan-2027-311659/",
+      "source": {
+        "name": "SINGPromos",
+        "url": "https://singpromos.com/dining-restaurants-food/4fingers-spore-offers-4pcs-wingettes-drumettes-for-just-s4-on-4-jan-2027-311659/"
+      },
+      "expires_at": "2027-01-04",
+      "upcoming": false,
+      "starts_at": "",
+      "first_seen": "2026-12-29",
+      "image": "images/deals/4fingers-s-pore-offers-4pcs-wingettes-drumettes-for-just-s-4.jpg"
+    },
+    {
       "id": "kappa-s-pore-warehouse-sale-up-to-80-off-with-prices-from-5-",
       "title": "Kappa S’pore Warehouse Sale Up to 80% Off with Prices from $5, 30 Dec 2026 – 3 Jan 2027",
       "store": "Kappa",
@@ -173,7 +305,7 @@
       },
       "desc": "Savings on sportswear and more",
       "expiry": "Ends 3 Jan",
-      "heat": 130,
+      "heat": 110,
       "url": "https://singpromos.com/warehouse-sales/kappa-spore-warehouse-sale-up-to-80-off-with-prices-from-5-30-dec-2026-3-jan-2027-311641/",
       "source": {
         "name": "SINGPromos",
@@ -183,76 +315,7 @@
       "upcoming": true,
       "starts_at": "2027-01-26",
       "first_seen": "2026-12-28",
-      "image": "images/deals/kappa-s-pore-warehouse-sale-up-to-80-off-with-prices-from-5-.jpg",
-      "spotlight": true
-    },
-    {
-      "id": "coffee-bean-s-pore-offers-two-peppermint-drinks-for-10-via-a",
-      "title": "Coffee Bean S’pore Offers Two Peppermint Drinks for $10 via App till 30 Dec",
-      "store": "Coffee Bean",
-      "categories": [
-        "food"
-      ],
-      "icon": "🍜",
-      "badges": [
-        {
-          "type": "new",
-          "label": "NEW"
-        }
-      ],
-      "access": {
-        "type": "app",
-        "label": "App or membership may be needed"
-      },
-      "desc": "Two vouchers per member for up to four drinks",
-      "expiry": "Ends 30 Dec",
-      "heat": 100,
-      "url": "https://singpromos.com/dining-restaurants-food/coffee-bean-spore-offers-two-peppermint-drinks-for-10-via-app-till-30-dec-311634/",
-      "source": {
-        "name": "SINGPromos",
-        "url": "https://singpromos.com/dining-restaurants-food/coffee-bean-spore-offers-two-peppermint-drinks-for-10-via-app-till-30-dec-311634/"
-      },
-      "expires_at": "2026-12-30",
-      "upcoming": false,
-      "starts_at": "",
-      "first_seen": "2026-12-28",
-      "image": "images/deals/coffee-bean-s-pore-offers-two-peppermint-drinks-for-10-via-a.jpg"
-    },
-    {
-      "id": "gain-city-opens-new-bigger-tampines-megastore-shoppers-can-e",
-      "title": "Gain City opens new & bigger Tampines megastore, shoppers can enjoy deals from S$9 & free parking - Must Share News",
-      "store": "Gain City",
-      "categories": [
-        "transport"
-      ],
-      "icon": "🚗",
-      "badges": [
-        {
-          "type": "new",
-          "label": "GAIN CITY"
-        },
-        {
-          "type": "free",
-          "label": "FREE"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "See source for how to redeem"
-      },
-      "desc": "Gain City opens new & bigger Tampines megastore, shoppers can enjoy deals from S$9 & free parking Must Share News",
-      "expiry": "Check link for dates",
-      "heat": 90,
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE92UDlCRk9KSllDS0VvbFU0LW1PVXBWRUdTQm9oaWhBYVgwLVpfLU81MlRBMy0ySUdvRFEzd284cHN2dG9JQWROYnhXTGhVNS1NQ3lfTHMwdXnSAV5BVV95cUxNc1JKV2RBQUVVNFVuMC1hZlZudUVwRmdvMFU0eGY3a2JOckRESE5HQ3Jmci1SdDJVRkxLdnQyZWk1Yi1vUjNMbUc1VVRrNG40dnRUWTJkWUtXeGpiOFdn?oc=5",
-      "source": {
-        "name": "Must Share News",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE92UDlCRk9KSllDS0VvbFU0LW1PVXBWRUdTQm9oaWhBYVgwLVpfLU81MlRBMy0ySUdvRFEzd284cHN2dG9JQWROYnhXTGhVNS1NQ3lfTHMwdXnSAV5BVV95cUxNc1JKV2RBQUVVNFVuMC1hZlZudUVwRmdvMFU0eGY3a2JOckRESE5HQ3Jmci1SdDJVRkxLdnQyZWk1Yi1vUjNMbUc1VVRrNG40dnRUWTJkWUtXeGpiOFdn?oc=5"
-      },
-      "brand": "Gain City",
-      "expires_at": "",
-      "upcoming": false,
-      "starts_at": "",
-      "first_seen": "2026-12-28"
+      "image": "images/deals/kappa-s-pore-warehouse-sale-up-to-80-off-with-prices-from-5-.jpg"
     },
     {
       "id": "starbucks-s-pore-launches-6-new-ube-matcha-hojicha-drinks-fr",
@@ -274,7 +337,7 @@
       },
       "desc": "Sweet, nutty purple yam meets creamy cold foam in hot, iced and blended treats",
       "expiry": "Ongoing",
-      "heat": 135,
+      "heat": 120,
       "url": "https://singpromos.com/dining-restaurants-food/starbucks-spore-launches-6-new-ube-matcha-hojicha-drinks-from-30-dec-2026-311618/",
       "source": {
         "name": "SINGPromos",
@@ -351,7 +414,7 @@
       },
       "desc": "Free standard delivery for members, plus automatic markdowns on selected styles",
       "expiry": "Ends 1 Jan",
-      "heat": 145,
+      "heat": 130,
       "url": "https://singpromos.com/department-stores/nike-spore-end-of-season-sale-offers-up-to-40-off-till-1-jan-2027-311599/",
       "source": {
         "name": "SINGPromos",
@@ -384,7 +447,7 @@
       },
       "desc": "Get two iced lattes for S$7 or mix and match different flavours for a year-end treat",
       "expiry": "Ends 31 Dec",
-      "heat": 110,
+      "heat": 95,
       "url": "https://singpromos.com/dining-restaurants-food/luckin-coffee-spore-1-for-1-payday-coffee-deal-till-31-dec-2026-311605/",
       "source": {
         "name": "SINGPromos",
@@ -420,7 +483,7 @@
       },
       "desc": "Enjoy Venti Frappuccinos from $4.75 each or two Tall drinks for $12.12 at 120 locations",
       "expiry": "Ongoing",
-      "heat": 140,
+      "heat": 125,
       "url": "https://singpromos.com/dining-restaurants-food/starbucks-spore-shopee-1-for-1-more-deals-from-25-dec-2026-311594/",
       "source": {
         "name": "SINGPromos",
@@ -432,79 +495,6 @@
       "starts_at": "2026-12-25",
       "first_seen": "2026-12-25",
       "image": "images/deals/starbucks-s-pore-shopee-1-for-1-more-deals-from-25-dec-2026.jpg"
-    },
-    {
-      "id": "hp-s-pore-online-offers-up-to-70-off-in-boxing-day-sale-till",
-      "title": "HP S’pore online offers up to 70% off in Boxing Day Sale till 3 Jan 2027",
-      "store": "HP",
-      "categories": [
-        "electronics"
-      ],
-      "icon": "💻",
-      "badges": [
-        {
-          "type": "free",
-          "label": "FREE"
-        },
-        {
-          "type": "discount",
-          "label": "70% OFF"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "Online — see source link to claim"
-      },
-      "desc": "Save over S$314 on a HyperX microphone, plus free PC gifts and an extra 3% off",
-      "expiry": "Ends 3 Jan",
-      "heat": 95,
-      "url": "https://singpromos.com/computers-pc/hp-spore-online-offers-up-to-70-off-in-boxing-day-sale-till-3-jan-2027-311538/",
-      "source": {
-        "name": "SINGPromos",
-        "url": "https://singpromos.com/computers-pc/hp-spore-online-offers-up-to-70-off-in-boxing-day-sale-till-3-jan-2027-311538/"
-      },
-      "expires_at": "2027-01-03",
-      "upcoming": false,
-      "starts_at": "",
-      "first_seen": "2026-12-25",
-      "image": "images/deals/hp-s-pore-online-offers-up-to-70-off-in-boxing-day-sale-till.jpg"
-    },
-    {
-      "id": "fairprice-offers-50-off-andersen-s-ice-cream-for-fairprice-a",
-      "title": "FairPrice offers 50% OFF Andersen’s Ice Cream for FairPrice app, NTUC & Link members till 30 Dec 2026",
-      "store": "FairPrice",
-      "categories": [
-        "food"
-      ],
-      "icon": "🍜",
-      "badges": [
-        {
-          "type": "new",
-          "label": "FAIRPRICE"
-        },
-        {
-          "type": "discount",
-          "label": "50% OFF"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "Online — see source link to claim"
-      },
-      "desc": "Six flavours spotted online, plus Cornetto at $8.95 for two packs and blueberries at 53% off",
-      "expiry": "Ends 30 Dec",
-      "heat": 130,
-      "url": "https://singpromos.com/dining-restaurants-food/fairprice-offers-50-off-andersens-ice-cream-for-fairprice-app-ntuc-link-members-till-30-dec-2026-311516/",
-      "source": {
-        "name": "SINGPromos",
-        "url": "https://singpromos.com/dining-restaurants-food/fairprice-offers-50-off-andersens-ice-cream-for-fairprice-app-ntuc-link-members-till-30-dec-2026-311516/"
-      },
-      "brand": "FairPrice",
-      "expires_at": "2026-12-30",
-      "upcoming": false,
-      "starts_at": "",
-      "first_seen": "2026-12-24",
-      "image": "images/deals/fairprice-offers-50-off-andersen-s-ice-cream-for-fairprice-a.jpg"
     },
     {
       "id": "charles-keith-end-of-season-sale-further-reductions-to-50-of",
@@ -742,7 +732,7 @@
       },
       "desc": "Start from just S$500, with a choice of tenors ranging from one to 24 months",
       "expiry": "Ongoing",
-      "heat": 115,
+      "heat": 95,
       "url": "https://singpromos.com/banks-credit-cards/bank-of-china-spore-latest-sgd-time-deposit-offers-up-to-2-15-p-a-from-28-dec-2026-311652/",
       "source": {
         "name": "SINGPromos",
@@ -861,42 +851,6 @@
       "upcoming": false,
       "starts_at": "",
       "first_seen": "2026-11-24"
-    },
-    {
-      "id": "uniqlo-free-mini-fluffy-fleece-charm-spend-s-120-with-a-dbs-",
-      "title": "UNIQLO Free Mini Fluffy Fleece Charm: Spend S$120 With a DBS/POSB Card at 4 Stores, to 3 Jan 2027 - https://www.missloba",
-      "store": "Uniqlo",
-      "categories": [
-        "finance"
-      ],
-      "icon": "💳",
-      "badges": [
-        {
-          "type": "new",
-          "label": "UNIQLO"
-        },
-        {
-          "type": "free",
-          "label": "FREE"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "See source for how to redeem"
-      },
-      "desc": "UNIQLO Free Mini Fluffy Fleece Charm: Spend S$120 With a DBS/POSB Card at 4 Stores, to 3 Jan 2027 https://www.misslobang.com/",
-      "expiry": "Ends 3 Jan",
-      "heat": 90,
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOclI4X1dGUi1DQUNjb1YzejVKTlRZLUxtUmZKdXFTbWxlWDJjWTVRMkhDVlMtQjNPcnVwVjVKa18yaUJLVUI1cExmSmhaOFo4a0pBX1ZYZ2YtMUszVDZ4MHVnZHN0TXZROVYtSWJNLUUybUVZd1BDMHhnSnFlb3Bmak1JczN2bGRHT2Y0TnRsUTJiWC1GT0JLZnlYRnFNelk?oc=5",
-      "source": {
-        "name": "https://www.misslobang.com/",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOclI4X1dGUi1DQUNjb1YzejVKTlRZLUxtUmZKdXFTbWxlWDJjWTVRMkhDVlMtQjNPcnVwVjVKa18yaUJLVUI1cExmSmhaOFo4a0pBX1ZYZ2YtMUszVDZ4MHVnZHN0TXZROVYtSWJNLUUybUVZd1BDMHhnSnFlb3Bmak1JczN2bGRHT2Y0TnRsUTJiWC1GT0JLZnlYRnFNelk?oc=5"
-      },
-      "brand": "Uniqlo",
-      "expires_at": "2027-01-03",
-      "upcoming": false,
-      "starts_at": "",
-      "first_seen": "2026-11-19"
     },
     {
       "id": "uniqlo-singapore-giving-away-free-mini-fleece-jacket-charms-",
@@ -1108,6 +1062,42 @@
       "first_seen": "2026-10-23"
     },
     {
+      "id": "smeg-appliances-are-going-at-up-to-50-off-at-harvey-norman-s",
+      "title": "SMEG Appliances Are Going At Up To 50% Off At Harvey Norman’s Carpark Sale From 18–20 September - MoneyDigest",
+      "store": "Harvey Norman",
+      "categories": [
+        "home"
+      ],
+      "icon": "🏠",
+      "badges": [
+        {
+          "type": "new",
+          "label": "HARVEY NORMAN"
+        },
+        {
+          "type": "discount",
+          "label": "50% OFF"
+        }
+      ],
+      "access": {
+        "type": "app",
+        "label": "App or membership may be needed"
+      },
+      "desc": "SMEG Appliances Are Going At Up To 50% Off At Harvey Norman’s Carpark Sale From 18–20 September MoneyDigest",
+      "expiry": "Ends 20 Sep",
+      "heat": 90,
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMC1Oa3V6NFJndVdHRkxIQXdKdGRIMWNlQk4tOVBOY1RBOWpyazA2amxyZzk5WGw1bzNRbTc4UmRIQnd2OWJqRG93RDRoRUQ2Z1VTeGM0TUo0ZEkySjZyVUN3RE1GcEdVLVc5ajBsUU1FcUhnOXh6ZkYxR0dKNTZXWVo0VGlBZUl6alF0SEt3V21hek5vNzJlc1hMYXl2T0NHeEozZlY2OXoyMFA0MlJSOWs0aktyV0R6ZDBsa1hR?oc=5",
+      "source": {
+        "name": "MoneyDigest",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMC1Oa3V6NFJndVdHRkxIQXdKdGRIMWNlQk4tOVBOY1RBOWpyazA2amxyZzk5WGw1bzNRbTc4UmRIQnd2OWJqRG93RDRoRUQ2Z1VTeGM0TUo0ZEkySjZyVUN3RE1GcEdVLVc5ajBsUU1FcUhnOXh6ZkYxR0dKNTZXWVo0VGlBZUl6alF0SEt3V21hek5vNzJlc1hMYXl2T0NHeEozZlY2OXoyMFA0MlJSOWs0aktyV0R6ZDBsa1hR?oc=5"
+      },
+      "brand": "Harvey Norman",
+      "expires_at": "2027-09-20",
+      "upcoming": true,
+      "starts_at": "2027-09-18",
+      "first_seen": "2026-09-17"
+    },
+    {
       "id": "bestdenki-jackpot",
       "title": "Up to 20% off TVs + up to $700 off soundbars",
       "store": "BEST Denki · Storewide",
@@ -1137,8 +1127,7 @@
       "first_seen": "2026-07-05",
       "expires_at": "2027-07-10",
       "upcoming": false,
-      "starts_at": "",
-      "status": "claimed"
+      "starts_at": ""
     },
     {
       "id": "gaincity-jul-voucher",
@@ -1204,8 +1193,7 @@
       "expires_at": "2027-07-31",
       "upcoming": false,
       "starts_at": "",
-      "image": "images/deals/challenger-ms365.jpg",
-      "status": "claimed"
+      "image": "images/deals/challenger-ms365.jpg"
     },
     {
       "id": "courts-get7",
