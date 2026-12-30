@@ -118,7 +118,6 @@
     "Best Denki",
     "BreadTalk",
     "Challenger",
-    "Charles & Keith",
     "Cotton On",
     "Courts",
     "Decathlon",
@@ -153,6 +152,39 @@
   ],
   "deals": [
     {
+      "id": "singapore-2027-budget-statement-to-be-delivered-on-12-feb-20",
+      "title": "Singapore 2027 Budget Statement to be delivered on 12 Feb 2027",
+      "store": "Singapore 2027 Budget Statement",
+      "categories": [
+        "online"
+      ],
+      "icon": "🛒",
+      "badges": [
+        {
+          "type": "new",
+          "label": "NEW"
+        }
+      ],
+      "access": {
+        "type": "easy",
+        "label": "See source for how to redeem"
+      },
+      "desc": "Submit feedback by 6 Jan 2027 and catch the Budget speech live in February",
+      "expiry": "Ends 6 Jan",
+      "heat": 115,
+      "url": "https://singpromos.com/news/singapore-2027-budget-statement-to-be-delivered-on-12-feb-2027-311687/",
+      "source": {
+        "name": "SINGPromos",
+        "url": "https://singpromos.com/news/singapore-2027-budget-statement-to-be-delivered-on-12-feb-2027-311687/"
+      },
+      "expires_at": "2027-01-06",
+      "upcoming": false,
+      "starts_at": "",
+      "first_seen": "2026-12-30",
+      "spotlight": true,
+      "image": "images/deals/singapore-2027-budget-statement-to-be-delivered-on-12-feb-20.jpg"
+    },
+    {
       "id": "new-balance-sale-at-takashimaya-with-up-to-70-off-till-11-ja",
       "title": "New Balance Sale at Takashimaya with Up to 70% Off till 11 Jan 2027",
       "store": "New Balance Sale at",
@@ -172,7 +204,7 @@
       },
       "desc": "Refresh the footwear collection with daily trainers, lifestyle sneakers and more.",
       "expiry": "Ends 11 Jan",
-      "heat": 130,
+      "heat": 125,
       "url": "https://singpromos.com/footwear/new-balance-sale-at-takashimaya-with-up-to-70-off-till-11-jan-2027-311675/",
       "source": {
         "name": "SINGPromos",
@@ -182,8 +214,7 @@
       "upcoming": false,
       "starts_at": "",
       "first_seen": "2026-12-29",
-      "image": "images/deals/new-balance-sale-at-takashimaya-with-up-to-70-off-till-11-ja.jpg",
-      "spotlight": true
+      "image": "images/deals/new-balance-sale-at-takashimaya-with-up-to-70-off-till-11-ja.jpg"
     },
     {
       "id": "dunkin-s-pore-payday-deals-from-28-dec-2026-buy-5-donuts-get",
@@ -209,7 +240,7 @@
       },
       "desc": "Sweeten year-end gatherings with treats to share and all-day beverage specials",
       "expiry": "Ongoing",
-      "heat": 125,
+      "heat": 120,
       "url": "https://singpromos.com/dining-restaurants-food/dunkin-spore-payday-deals-from-28-dec-2026-buy-5-donuts-get-2-free-1-for-1-drinks-311667/",
       "source": {
         "name": "SINGPromos",
@@ -241,7 +272,7 @@
       },
       "desc": "Weekday hotplate favourites available until 5pm, including beef pepper rice and creamy risotto",
       "expiry": "Ongoing",
-      "heat": 115,
+      "heat": 110,
       "url": "https://singpromos.com/dining-restaurants-food/pepper-lunch-spore-8-student-meals-with-drinks-from-4-jan-2027-311681/",
       "source": {
         "name": "SINGPromos",
@@ -273,7 +304,7 @@
       },
       "desc": "Choose Soy Garlic or Hot Sauce and complete the meal with a drink and side for S$4 more",
       "expiry": "Ends 4 Jan",
-      "heat": 100,
+      "heat": 95,
       "url": "https://singpromos.com/dining-restaurants-food/4fingers-spore-offers-4pcs-wingettes-drumettes-for-just-s4-on-4-jan-2027-311659/",
       "source": {
         "name": "SINGPromos",
@@ -305,7 +336,7 @@
       },
       "desc": "Savings on sportswear and more",
       "expiry": "Ends 3 Jan",
-      "heat": 110,
+      "heat": 105,
       "url": "https://singpromos.com/warehouse-sales/kappa-spore-warehouse-sale-up-to-80-off-with-prices-from-5-30-dec-2026-3-jan-2027-311641/",
       "source": {
         "name": "SINGPromos",
@@ -337,7 +368,7 @@
       },
       "desc": "Sweet, nutty purple yam meets creamy cold foam in hot, iced and blended treats",
       "expiry": "Ongoing",
-      "heat": 120,
+      "heat": 115,
       "url": "https://singpromos.com/dining-restaurants-food/starbucks-spore-launches-6-new-ube-matcha-hojicha-drinks-from-30-dec-2026-311618/",
       "source": {
         "name": "SINGPromos",
@@ -345,7 +376,7 @@
       },
       "brand": "Starbucks",
       "expires_at": "",
-      "upcoming": true,
+      "upcoming": false,
       "starts_at": "2026-12-30",
       "first_seen": "2026-12-27",
       "image": "images/deals/starbucks-s-pore-launches-6-new-ube-matcha-hojicha-drinks-fr.jpg"
@@ -414,7 +445,7 @@
       },
       "desc": "Free standard delivery for members, plus automatic markdowns on selected styles",
       "expiry": "Ends 1 Jan",
-      "heat": 130,
+      "heat": 125,
       "url": "https://singpromos.com/department-stores/nike-spore-end-of-season-sale-offers-up-to-40-off-till-1-jan-2027-311599/",
       "source": {
         "name": "SINGPromos",
@@ -447,7 +478,7 @@
       },
       "desc": "Get two iced lattes for S$7 or mix and match different flavours for a year-end treat",
       "expiry": "Ends 31 Dec",
-      "heat": 95,
+      "heat": 90,
       "url": "https://singpromos.com/dining-restaurants-food/luckin-coffee-spore-1-for-1-payday-coffee-deal-till-31-dec-2026-311605/",
       "source": {
         "name": "SINGPromos",
@@ -483,7 +514,7 @@
       },
       "desc": "Enjoy Venti Frappuccinos from $4.75 each or two Tall drinks for $12.12 at 120 locations",
       "expiry": "Ongoing",
-      "heat": 125,
+      "heat": 120,
       "url": "https://singpromos.com/dining-restaurants-food/starbucks-spore-shopee-1-for-1-more-deals-from-25-dec-2026-311594/",
       "source": {
         "name": "SINGPromos",
@@ -495,42 +526,6 @@
       "starts_at": "2026-12-25",
       "first_seen": "2026-12-25",
       "image": "images/deals/starbucks-s-pore-shopee-1-for-1-more-deals-from-25-dec-2026.jpg"
-    },
-    {
-      "id": "charles-keith-end-of-season-sale-further-reductions-to-50-of",
-      "title": "Charles & Keith End-of-Season Sale: Further Reductions to 50% Off, Bags From S$34.90 (to 3 Jan 2027) - misslobang.com",
-      "store": "Charles & Keith",
-      "categories": [
-        "fashion"
-      ],
-      "icon": "👗",
-      "badges": [
-        {
-          "type": "new",
-          "label": "CHARLES & KEITH"
-        },
-        {
-          "type": "discount",
-          "label": "50% OFF"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "See source for how to redeem"
-      },
-      "desc": "Charles & Keith End-of-Season Sale: Further Reductions to 50% Off, Bags From S$34.90 (to 3 Jan 2027) misslobang.com",
-      "expiry": "Ends 3 Jan",
-      "heat": 90,
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVC1tZVE2aXp1TklXdGFlcUJfTVBNOTJDSmF4NDdJMGloMk9JaENKYlBCaGY2VHZVZlRoQnBhV3hnT1YzOTMwa3o3aHlwR0lxUjAwa0lvbmtUZGtPYzBiNXZuV0FRZlNydXF0ZWNvcjBoc05kMkNlTHlybXo0NzVRdkYySjNZeFhUNEs5aWRLTk1MVndLZHBlb0FpNXpBOGNBdjNJUQ?oc=5",
-      "source": {
-        "name": "misslobang.com",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVC1tZVE2aXp1TklXdGFlcUJfTVBNOTJDSmF4NDdJMGloMk9JaENKYlBCaGY2VHZVZlRoQnBhV3hnT1YzOTMwa3o3aHlwR0lxUjAwa0lvbmtUZGtPYzBiNXZuV0FRZlNydXF0ZWNvcjBoc05kMkNlTHlybXo0NzVRdkYySjNZeFhUNEs5aWRLTk1MVndLZHBlb0FpNXpBOGNBdjNJUQ?oc=5"
-      },
-      "brand": "Charles & Keith",
-      "expires_at": "2027-01-03",
-      "upcoming": false,
-      "starts_at": "",
-      "first_seen": "2026-12-24"
     },
     {
       "id": "thinking-of-what-to-do-this-ndp-weekend-here-s-how-you-can-b",
@@ -732,7 +727,7 @@
       },
       "desc": "Start from just S$500, with a choice of tenors ranging from one to 24 months",
       "expiry": "Ongoing",
-      "heat": 95,
+      "heat": 90,
       "url": "https://singpromos.com/banks-credit-cards/bank-of-china-spore-latest-sgd-time-deposit-offers-up-to-2-15-p-a-from-28-dec-2026-311652/",
       "source": {
         "name": "SINGPromos",
@@ -815,42 +810,6 @@
       "upcoming": false,
       "starts_at": "",
       "first_seen": "2026-12-08"
-    },
-    {
-      "id": "mcdonald-s-singapore-launching-new-spicy-chicken-tenders-wit",
-      "title": "McDonald’s Singapore Launching New Spicy Chicken Tenders with FREE Sampling on Feb 12 & 13 - Great Deals Singapore",
-      "store": "Cotton On",
-      "categories": [
-        "food"
-      ],
-      "icon": "🍜",
-      "badges": [
-        {
-          "type": "new",
-          "label": "MCDONALD'S"
-        },
-        {
-          "type": "free",
-          "label": "FREE"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "See source for how to redeem"
-      },
-      "desc": "McDonald’s Singapore Launching New Spicy Chicken Tenders with FREE Sampling on Feb 12 & 13 Great Deals Singapore",
-      "expiry": "Check link for dates",
-      "heat": 90,
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTzN1bXpqWjhWWDJzdng2cnNiRGRvSl9TTkd5Y2xiQVNTTGdDWGZzeGdpcWlBVmp5VXJHdlo3X1JoVDVZVm0zdTM3SFFNcDBObFVnY3ZfYV95TXlQQjk1dkk4Y25CbzM5bWpRTTBaaGQta1F0ejN4QlhWMDhDU2o0VjlCRjQxWUlPQXlpN1VhRUZQcmNXUWU3YmhVNA?oc=5",
-      "source": {
-        "name": "Great Deals Singapore",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTzN1bXpqWjhWWDJzdng2cnNiRGRvSl9TTkd5Y2xiQVNTTGdDWGZzeGdpcWlBVmp5VXJHdlo3X1JoVDVZVm0zdTM3SFFNcDBObFVnY3ZfYV95TXlQQjk1dkk4Y25CbzM5bWpRTTBaaGQta1F0ejN4QlhWMDhDU2o0VjlCRjQxWUlPQXlpN1VhRUZQcmNXUWU3YmhVNA?oc=5"
-      },
-      "brand": "Cotton On",
-      "expires_at": "",
-      "upcoming": false,
-      "starts_at": "",
-      "first_seen": "2026-11-24"
     },
     {
       "id": "uniqlo-singapore-giving-away-free-mini-fleece-jacket-charms-",
@@ -1127,8 +1086,7 @@
       "first_seen": "2026-07-05",
       "expires_at": "2027-07-10",
       "upcoming": false,
-      "starts_at": "",
-      "status": "claimed"
+      "starts_at": ""
     },
     {
       "id": "gaincity-jul-voucher",
@@ -1194,8 +1152,7 @@
       "expires_at": "2027-07-31",
       "upcoming": false,
       "starts_at": "",
-      "image": "images/deals/challenger-ms365.jpg",
-      "status": "claimed"
+      "image": "images/deals/challenger-ms365.jpg"
     },
     {
       "id": "courts-get7",
