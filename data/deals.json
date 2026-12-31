@@ -122,6 +122,7 @@
     "Courts",
     "Decathlon",
     "Eu Yan Sang",
+    "FairPrice",
     "GOLDLION",
     "Gain City",
     "Giant",
@@ -138,6 +139,8 @@
     "Punggol GRC",
     "REFASH",
     "SUSHIRO",
+    "Sephora",
+    "Sheng Siong",
     "Shihlin",
     "Singapore Zoo",
     "Sothys",
@@ -151,6 +154,223 @@
     "Zenyum"
   ],
   "deals": [
+    {
+      "id": "sheng-siong-back-to-school-special-with-1-for-1-deals-and-sa",
+      "title": "Sheng Siong Back-to-School Special with 1-for-1 Deals and Savings till 6 Jan 2027",
+      "store": "Sheng Siong",
+      "categories": [
+        "food"
+      ],
+      "icon": "🍜",
+      "badges": [
+        {
+          "type": "new",
+          "label": "SHENG SIONG"
+        },
+        {
+          "type": "discount",
+          "label": "1-FOR-1"
+        }
+      ],
+      "access": {
+        "type": "easy",
+        "label": "See source for how to redeem"
+      },
+      "desc": "Stock up on breakfast essentials, lunchbox snacks, milk and more at all supermarkets",
+      "expiry": "Ends 6 Jan",
+      "heat": 175,
+      "url": "https://singpromos.com/dining-restaurants-food/sheng-siong-back-to-school-special-with-1-for-1-deals-and-savings-till-6-jan-2027-311752/",
+      "source": {
+        "name": "SINGPromos",
+        "url": "https://singpromos.com/dining-restaurants-food/sheng-siong-back-to-school-special-with-1-for-1-deals-and-savings-till-6-jan-2027-311752/"
+      },
+      "brand": "Sheng Siong",
+      "expires_at": "2027-01-06",
+      "upcoming": false,
+      "starts_at": "",
+      "first_seen": "2026-12-31",
+      "spotlight": true,
+      "image": "images/deals/sheng-siong-back-to-school-special-with-1-for-1-deals-and-sa.jpg"
+    },
+    {
+      "id": "fairprice-50-off-sunkist-ice-cream-for-members-h-agen-dazs-a",
+      "title": "FairPrice 50% off Sunkist Ice Cream for Members, Häagen-Dazs at $9.90 & More till 6 Jan 2027",
+      "store": "FairPrice",
+      "categories": [
+        "food"
+      ],
+      "icon": "🍜",
+      "badges": [
+        {
+          "type": "new",
+          "label": "FAIRPRICE"
+        },
+        {
+          "type": "discount",
+          "label": "50% OFF"
+        }
+      ],
+      "access": {
+        "type": "app",
+        "label": "App or membership may be needed"
+      },
+      "desc": "Two lemon ice cream tubs for $9.64, plus 63% off New Moon abalone at three cans for $50",
+      "expiry": "Ends 6 Jan",
+      "heat": 170,
+      "url": "https://singpromos.com/dining-restaurants-food/fairprice-50-off-sunkist-ice-cream-for-members-haagen-dazs-at-9-90-more-till-6-jan-2027-311733/",
+      "source": {
+        "name": "SINGPromos",
+        "url": "https://singpromos.com/dining-restaurants-food/fairprice-50-off-sunkist-ice-cream-for-members-haagen-dazs-at-9-90-more-till-6-jan-2027-311733/"
+      },
+      "brand": "FairPrice",
+      "expires_at": "2027-01-06",
+      "upcoming": false,
+      "starts_at": "",
+      "first_seen": "2026-12-31",
+      "image": "images/deals/fairprice-50-off-sunkist-ice-cream-for-members-h-agen-dazs-a.jpg"
+    },
+    {
+      "id": "fairprice-cinnamoroll-my-melody-collection-up-to-71-off-with",
+      "title": "FairPrice Cinnamoroll & My Melody Collection Up to 71% Off with Bonus Points from 31 Dec 2026",
+      "store": "FairPrice",
+      "categories": [
+        "food"
+      ],
+      "icon": "🍜",
+      "badges": [
+        {
+          "type": "new",
+          "label": "FAIRPRICE"
+        },
+        {
+          "type": "discount",
+          "label": "71% OFF"
+        }
+      ],
+      "access": {
+        "type": "app",
+        "label": "App or membership may be needed"
+      },
+      "desc": "Redeem from $19.90 with 3 Bonus Points, earn 1 per $30 spent and catch character appearances",
+      "expiry": "Ongoing",
+      "heat": 160,
+      "url": "https://singpromos.com/department-stores/fairprice-cinnamoroll-my-melody-collection-up-to-71-off-with-bonus-points-from-31-dec-2026-311716/",
+      "source": {
+        "name": "SINGPromos",
+        "url": "https://singpromos.com/department-stores/fairprice-cinnamoroll-my-melody-collection-up-to-71-off-with-bonus-points-from-31-dec-2026-311716/"
+      },
+      "brand": "FairPrice",
+      "expires_at": "",
+      "upcoming": false,
+      "starts_at": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "image": "images/deals/fairprice-cinnamoroll-my-melody-collection-up-to-71-off-with.jpg"
+    },
+    {
+      "id": "sheng-siong-extends-4-senior-citizen-discount-until-31-dec-2",
+      "title": "Sheng Siong Extends 4% Senior Citizen Discount Until 31 Dec 2027 and 6% CHAS Discount Until 26 Feb 2027",
+      "store": "Sheng Siong",
+      "categories": [
+        "food"
+      ],
+      "icon": "🍜",
+      "badges": [
+        {
+          "type": "new",
+          "label": "SHENG SIONG"
+        }
+      ],
+      "access": {
+        "type": "easy",
+        "label": "See source for how to redeem"
+      },
+      "desc": "Additional savings on groceries, household essentials and everyday necessities",
+      "expiry": "Ends 31 Dec",
+      "heat": 135,
+      "url": "https://singpromos.com/dining-restaurants-food/sheng-siong-extends-4-senior-citizen-discount-until-31-dec-2027-and-6-chas-discount-until-26-feb-2027-311711/",
+      "source": {
+        "name": "SINGPromos",
+        "url": "https://singpromos.com/dining-restaurants-food/sheng-siong-extends-4-senior-citizen-discount-until-31-dec-2027-and-6-chas-discount-until-26-feb-2027-311711/"
+      },
+      "brand": "Sheng Siong",
+      "expires_at": "2027-12-31",
+      "upcoming": false,
+      "starts_at": "",
+      "first_seen": "2026-12-31",
+      "image": "images/deals/sheng-siong-extends-4-senior-citizen-discount-until-31-dec-2.jpg"
+    },
+    {
+      "id": "baskin-robbins-s-pore-31-off-handpacked-ice-cream-until-31-d",
+      "title": "Baskin-Robbins S’pore 31% OFF Handpacked Ice Cream until 31 Dec 2026",
+      "store": "Baskin-Robbins",
+      "categories": [
+        "food"
+      ],
+      "icon": "🍜",
+      "badges": [
+        {
+          "type": "discount",
+          "label": "31% OFF"
+        }
+      ],
+      "access": {
+        "type": "easy",
+        "label": "See source for how to redeem"
+      },
+      "desc": "Mix and match favourite flavours in three handpacked sizes for a sweeter New Year celebration",
+      "expiry": "Ends 31 Dec",
+      "heat": 125,
+      "url": "https://singpromos.com/dining-restaurants-food/baskin-robbins-spore-31-off-handpacked-ice-cream-until-31-dec-2026-311728/",
+      "source": {
+        "name": "SINGPromos",
+        "url": "https://singpromos.com/dining-restaurants-food/baskin-robbins-spore-31-off-handpacked-ice-cream-until-31-dec-2026-311728/"
+      },
+      "expires_at": "2026-12-31",
+      "upcoming": false,
+      "starts_at": "",
+      "first_seen": "2026-12-31",
+      "image": "images/deals/baskin-robbins-s-pore-31-off-handpacked-ice-cream-until-31-d.jpg"
+    },
+    {
+      "id": "sephora-s-national-day-campaign-runs-on-two-clocks-15-off-wi",
+      "title": "Sephora's National Day Campaign Runs on TWO Clocks: 15% Off With $100 Spend + a Heart-Shaped Sling Bag at $200 (BEAUTY P",
+      "store": "Sephora",
+      "categories": [
+        "fashion"
+      ],
+      "icon": "👗",
+      "badges": [
+        {
+          "type": "new",
+          "label": "SEPHORA"
+        },
+        {
+          "type": "free",
+          "label": "FREE"
+        },
+        {
+          "type": "discount",
+          "label": "15% OFF"
+        }
+      ],
+      "access": {
+        "type": "easy",
+        "label": "See source for how to redeem"
+      },
+      "desc": "Sephora's National Day Campaign Runs on TWO Clocks: 15% Off With $100 Spend + a Heart-Shaped Sling Bag at $200 (BEAUTY PASS, TILL 11 AUG): Then the Free 'Orh Orh' Enamel Cup at $120 Runs All the Way t",
+      "expiry": "Ends 11 Aug",
+      "heat": 90,
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcDlVU3p2T1FPV3ZIYVVMZmYwVGJ2LWRuRi0zWmhFRDdFMkZjSEF2dEpxZ2dRZm1PMDVUSXNHWHF0THVBRG9YZ1ZUTHpyaGRsUU1kcXBkaTZQTTFjNTZDMHVNeWVGc1FMV0FERHYyU19HanlENk5adkhKR01wejY2a3IwVW1MNnM?oc=5",
+      "source": {
+        "name": "www.misslobang.com",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcDlVU3p2T1FPV3ZIYVVMZmYwVGJ2LWRuRi0zWmhFRDdFMkZjSEF2dEpxZ2dRZm1PMDVUSXNHWHF0THVBRG9YZ1ZUTHpyaGRsUU1kcXBkaTZQTTFjNTZDMHVNeWVGc1FMV0FERHYyU19HanlENk5adkhKR01wejY2a3IwVW1MNnM?oc=5"
+      },
+      "brand": "Sephora",
+      "expires_at": "2027-08-11",
+      "upcoming": false,
+      "starts_at": "",
+      "first_seen": "2026-12-31"
+    },
     {
       "id": "singapore-2027-budget-statement-to-be-delivered-on-12-feb-20",
       "title": "Singapore 2027 Budget Statement to be delivered on 12 Feb 2027",
@@ -171,7 +391,7 @@
       },
       "desc": "Submit feedback by 6 Jan 2027 and catch the Budget speech live in February",
       "expiry": "Ends 6 Jan",
-      "heat": 115,
+      "heat": 90,
       "url": "https://singpromos.com/news/singapore-2027-budget-statement-to-be-delivered-on-12-feb-2027-311687/",
       "source": {
         "name": "SINGPromos",
@@ -181,8 +401,7 @@
       "upcoming": false,
       "starts_at": "",
       "first_seen": "2026-12-30",
-      "image": "images/deals/singapore-2027-budget-statement-to-be-delivered-on-12-feb-20.jpg",
-      "spotlight": true
+      "image": "images/deals/singapore-2027-budget-statement-to-be-delivered-on-12-feb-20.jpg"
     },
     {
       "id": "new-balance-sale-at-takashimaya-with-up-to-70-off-till-11-ja",
@@ -204,7 +423,7 @@
       },
       "desc": "Refresh the footwear collection with daily trainers, lifestyle sneakers and more.",
       "expiry": "Ends 11 Jan",
-      "heat": 125,
+      "heat": 100,
       "url": "https://singpromos.com/footwear/new-balance-sale-at-takashimaya-with-up-to-70-off-till-11-jan-2027-311675/",
       "source": {
         "name": "SINGPromos",
@@ -240,7 +459,7 @@
       },
       "desc": "Sweeten year-end gatherings with treats to share and all-day beverage specials",
       "expiry": "Ongoing",
-      "heat": 120,
+      "heat": 95,
       "url": "https://singpromos.com/dining-restaurants-food/dunkin-spore-payday-deals-from-28-dec-2026-buy-5-donuts-get-2-free-1-for-1-drinks-311667/",
       "source": {
         "name": "SINGPromos",
@@ -251,102 +470,6 @@
       "starts_at": "2026-12-28",
       "first_seen": "2026-12-29",
       "image": "images/deals/dunkin-s-pore-payday-deals-from-28-dec-2026-buy-5-donuts-get.jpg"
-    },
-    {
-      "id": "pepper-lunch-s-pore-8-student-meals-with-drinks-from-4-jan-2",
-      "title": "Pepper Lunch S’pore $8 Student Meals with Drinks from 4 Jan 2027",
-      "store": "Pepper Lunch",
-      "categories": [
-        "food"
-      ],
-      "icon": "🍜",
-      "badges": [
-        {
-          "type": "new",
-          "label": "NEW"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "See source for how to redeem"
-      },
-      "desc": "Weekday hotplate favourites available until 5pm, including beef pepper rice and creamy risotto",
-      "expiry": "Ongoing",
-      "heat": 110,
-      "url": "https://singpromos.com/dining-restaurants-food/pepper-lunch-spore-8-student-meals-with-drinks-from-4-jan-2027-311681/",
-      "source": {
-        "name": "SINGPromos",
-        "url": "https://singpromos.com/dining-restaurants-food/pepper-lunch-spore-8-student-meals-with-drinks-from-4-jan-2027-311681/"
-      },
-      "expires_at": "",
-      "upcoming": true,
-      "starts_at": "2027-01-04",
-      "first_seen": "2026-12-29",
-      "image": "images/deals/pepper-lunch-s-pore-8-student-meals-with-drinks-from-4-jan-2.jpg"
-    },
-    {
-      "id": "4fingers-s-pore-offers-4pcs-wingettes-drumettes-for-just-s-4",
-      "title": "4FINGERS S’pore offers 4pcs Wingettes & Drumettes for just S$4 on 4 Jan 2027",
-      "store": "4FINGERS",
-      "categories": [
-        "food"
-      ],
-      "icon": "🍜",
-      "badges": [
-        {
-          "type": "new",
-          "label": "NEW"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "See source for how to redeem"
-      },
-      "desc": "Choose Soy Garlic or Hot Sauce and complete the meal with a drink and side for S$4 more",
-      "expiry": "Ends 4 Jan",
-      "heat": 95,
-      "url": "https://singpromos.com/dining-restaurants-food/4fingers-spore-offers-4pcs-wingettes-drumettes-for-just-s4-on-4-jan-2027-311659/",
-      "source": {
-        "name": "SINGPromos",
-        "url": "https://singpromos.com/dining-restaurants-food/4fingers-spore-offers-4pcs-wingettes-drumettes-for-just-s4-on-4-jan-2027-311659/"
-      },
-      "expires_at": "2027-01-04",
-      "upcoming": false,
-      "starts_at": "",
-      "first_seen": "2026-12-29",
-      "image": "images/deals/4fingers-s-pore-offers-4pcs-wingettes-drumettes-for-just-s-4.jpg"
-    },
-    {
-      "id": "kappa-s-pore-warehouse-sale-up-to-80-off-with-prices-from-5-",
-      "title": "Kappa S’pore Warehouse Sale Up to 80% Off with Prices from $5, 30 Dec 2026 – 3 Jan 2027",
-      "store": "Kappa",
-      "categories": [
-        "online"
-      ],
-      "icon": "🛒",
-      "badges": [
-        {
-          "type": "discount",
-          "label": "80% OFF"
-        }
-      ],
-      "access": {
-        "type": "app",
-        "label": "App or membership may be needed"
-      },
-      "desc": "Savings on sportswear and more",
-      "expiry": "Ends 3 Jan",
-      "heat": 105,
-      "url": "https://singpromos.com/warehouse-sales/kappa-spore-warehouse-sale-up-to-80-off-with-prices-from-5-30-dec-2026-3-jan-2027-311641/",
-      "source": {
-        "name": "SINGPromos",
-        "url": "https://singpromos.com/warehouse-sales/kappa-spore-warehouse-sale-up-to-80-off-with-prices-from-5-30-dec-2026-3-jan-2027-311641/"
-      },
-      "expires_at": "2027-01-03",
-      "upcoming": true,
-      "starts_at": "2027-01-26",
-      "first_seen": "2026-12-28",
-      "image": "images/deals/kappa-s-pore-warehouse-sale-up-to-80-off-with-prices-from-5-.jpg"
     },
     {
       "id": "starbucks-s-pore-launches-6-new-ube-matcha-hojicha-drinks-fr",
@@ -368,7 +491,7 @@
       },
       "desc": "Sweet, nutty purple yam meets creamy cold foam in hot, iced and blended treats",
       "expiry": "Ongoing",
-      "heat": 115,
+      "heat": 95,
       "url": "https://singpromos.com/dining-restaurants-food/starbucks-spore-launches-6-new-ube-matcha-hojicha-drinks-from-30-dec-2026-311618/",
       "source": {
         "name": "SINGPromos",
@@ -416,116 +539,6 @@
       "upcoming": false,
       "starts_at": "",
       "first_seen": "2026-12-27"
-    },
-    {
-      "id": "nike-s-pore-end-of-season-sale-offers-up-to-40-off-till-1-ja",
-      "title": "Nike S’pore End of Season Sale Offers Up to 40% Off Till 1 Jan 2027",
-      "store": "Nike",
-      "categories": [
-        "fashion"
-      ],
-      "icon": "👗",
-      "badges": [
-        {
-          "type": "new",
-          "label": "NIKE"
-        },
-        {
-          "type": "free",
-          "label": "FREE"
-        },
-        {
-          "type": "discount",
-          "label": "40% OFF"
-        }
-      ],
-      "access": {
-        "type": "app",
-        "label": "App or membership may be needed"
-      },
-      "desc": "Free standard delivery for members, plus automatic markdowns on selected styles",
-      "expiry": "Ends 1 Jan",
-      "heat": 125,
-      "url": "https://singpromos.com/department-stores/nike-spore-end-of-season-sale-offers-up-to-40-off-till-1-jan-2027-311599/",
-      "source": {
-        "name": "SINGPromos",
-        "url": "https://singpromos.com/department-stores/nike-spore-end-of-season-sale-offers-up-to-40-off-till-1-jan-2027-311599/"
-      },
-      "brand": "Nike",
-      "expires_at": "2027-01-01",
-      "upcoming": false,
-      "starts_at": "",
-      "first_seen": "2026-12-26",
-      "image": "images/deals/nike-s-pore-end-of-season-sale-offers-up-to-40-off-till-1-ja.jpg"
-    },
-    {
-      "id": "luckin-coffee-s-pore-1-for-1-payday-coffee-deal-till-31-dec-",
-      "title": "Luckin Coffee S’pore 1-for-1 Payday Coffee Deal Till 31 Dec 2026",
-      "store": "Luckin Coffee",
-      "categories": [
-        "food"
-      ],
-      "icon": "🍜",
-      "badges": [
-        {
-          "type": "discount",
-          "label": "1-FOR-1"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "See source for how to redeem"
-      },
-      "desc": "Get two iced lattes for S$7 or mix and match different flavours for a year-end treat",
-      "expiry": "Ends 31 Dec",
-      "heat": 90,
-      "url": "https://singpromos.com/dining-restaurants-food/luckin-coffee-spore-1-for-1-payday-coffee-deal-till-31-dec-2026-311605/",
-      "source": {
-        "name": "SINGPromos",
-        "url": "https://singpromos.com/dining-restaurants-food/luckin-coffee-spore-1-for-1-payday-coffee-deal-till-31-dec-2026-311605/"
-      },
-      "expires_at": "2026-12-31",
-      "upcoming": false,
-      "starts_at": "",
-      "first_seen": "2026-12-26",
-      "image": "images/deals/luckin-coffee-s-pore-1-for-1-payday-coffee-deal-till-31-dec-.jpg"
-    },
-    {
-      "id": "starbucks-s-pore-shopee-1-for-1-more-deals-from-25-dec-2026",
-      "title": "Starbucks S’pore Shopee 1-for-1 & More Deals from 25 Dec 2026",
-      "store": "Starbucks",
-      "categories": [
-        "food"
-      ],
-      "icon": "🍜",
-      "badges": [
-        {
-          "type": "new",
-          "label": "STARBUCKS"
-        },
-        {
-          "type": "discount",
-          "label": "1-FOR-1"
-        }
-      ],
-      "access": {
-        "type": "app",
-        "label": "App or membership may be needed"
-      },
-      "desc": "Enjoy Venti Frappuccinos from $4.75 each or two Tall drinks for $12.12 at 120 locations",
-      "expiry": "Ongoing",
-      "heat": 120,
-      "url": "https://singpromos.com/dining-restaurants-food/starbucks-spore-shopee-1-for-1-more-deals-from-25-dec-2026-311594/",
-      "source": {
-        "name": "SINGPromos",
-        "url": "https://singpromos.com/dining-restaurants-food/starbucks-spore-shopee-1-for-1-more-deals-from-25-dec-2026-311594/"
-      },
-      "brand": "Starbucks",
-      "expires_at": "",
-      "upcoming": false,
-      "starts_at": "2026-12-25",
-      "first_seen": "2026-12-25",
-      "image": "images/deals/starbucks-s-pore-shopee-1-for-1-more-deals-from-25-dec-2026.jpg"
     },
     {
       "id": "thinking-of-what-to-do-this-ndp-weekend-here-s-how-you-can-b",
@@ -672,6 +685,42 @@
       "first_seen": "2026-12-16"
     },
     {
+      "id": "uss-has-1-for-1-tickets-for-safra-members-hometeamns-members",
+      "title": "USS Has 1-For-1 Tickets For SAFRA Members, HomeTeamNS Members & Servicemen Till End-Dec 2026 - TheSmartLocal",
+      "store": "Universal Studios Singapore",
+      "categories": [
+        "entertainment"
+      ],
+      "icon": "🎮",
+      "badges": [
+        {
+          "type": "new",
+          "label": "UNIVERSAL STUDIOS SINGAPORE"
+        },
+        {
+          "type": "discount",
+          "label": "1-FOR-1"
+        }
+      ],
+      "access": {
+        "type": "app",
+        "label": "App or membership may be needed"
+      },
+      "desc": "USS Has 1-For-1 Tickets For SAFRA Members, HomeTeamNS Members & Servicemen Till End-Dec 2026 TheSmartLocal",
+      "expiry": "Check link for dates",
+      "heat": 90,
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNOUozN0JVOHV3QzF6YlkwcUl4bFYwcjZfMUxZMVQwd2tISlh0dXliSGVSZ1pIbVd5UEYxWU5xck5kS0RqRHBhZVFRejdUNG96dHF5My1VRUNhZXpleEhQcW1XNWVzQzE4Uy1jMmxURUY2OHRQMTA1WWZVWHp6bWFVbdIBoAFBVV95cUxNX19YR1pUbEFQakdfUlp3al9aYUw1dEtoNlBpVXdNWTVHd1BoX004aWEwSHpSYkwyLVZyemY5cnJoX3c2c2VvR0tWS0FiZGFYNnRYaGdUNVBBQ3Vqdzl3R1J3LW9qRWdfYWg1anNRMkpYWmpxMU4tTWxtX3VqM1N3cDVUV0dsSktjS3NhaDNNdy02NWFtVGVhblBYc1JfQU1r?oc=5",
+      "source": {
+        "name": "TheSmartLocal",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNOUozN0JVOHV3QzF6YlkwcUl4bFYwcjZfMUxZMVQwd2tISlh0dXliSGVSZ1pIbVd5UEYxWU5xck5kS0RqRHBhZVFRejdUNG96dHF5My1VRUNhZXpleEhQcW1XNWVzQzE4Uy1jMmxURUY2OHRQMTA1WWZVWHp6bWFVbdIBoAFBVV95cUxNX19YR1pUbEFQakdfUlp3al9aYUw1dEtoNlBpVXdNWTVHd1BoX004aWEwSHpSYkwyLVZyemY5cnJoX3c2c2VvR0tWS0FiZGFYNnRYaGdUNVBBQ3Vqdzl3R1J3LW9qRWdfYWg1anNRMkpYWmpxMU4tTWxtX3VqM1N3cDVUV0dsSktjS3NhaDNNdy02NWFtVGVhblBYc1JfQU1r?oc=5"
+      },
+      "brand": "Universal Studios Singapore",
+      "expires_at": "",
+      "upcoming": false,
+      "starts_at": "",
+      "first_seen": "2026-12-15"
+    },
+    {
       "id": "harvey-norman-factory-outlet-s-biggest-price-smash-ever-has-",
       "title": "Harvey Norman Factory Outlet's Biggest Price Smash Ever Has Up To 80% Off Dyson, Ninja & More - Uchify",
       "store": "Harvey Norman",
@@ -706,38 +755,6 @@
       "upcoming": false,
       "starts_at": "",
       "first_seen": "2026-12-15"
-    },
-    {
-      "id": "bank-of-china-s-pore-latest-sgd-time-deposit-offers-up-to-2-",
-      "title": "Bank of China S’pore Latest SGD Time Deposit Offers Up To 2.15% p.a. from 28 Dec 2026",
-      "store": "Bank of China",
-      "categories": [
-        "finance"
-      ],
-      "icon": "💳",
-      "badges": [
-        {
-          "type": "new",
-          "label": "NEW"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "See source for how to redeem"
-      },
-      "desc": "Start from just S$500, with a choice of tenors ranging from one to 24 months",
-      "expiry": "Ongoing",
-      "heat": 90,
-      "url": "https://singpromos.com/banks-credit-cards/bank-of-china-spore-latest-sgd-time-deposit-offers-up-to-2-15-p-a-from-28-dec-2026-311652/",
-      "source": {
-        "name": "SINGPromos",
-        "url": "https://singpromos.com/banks-credit-cards/bank-of-china-spore-latest-sgd-time-deposit-offers-up-to-2-15-p-a-from-28-dec-2026-311652/"
-      },
-      "expires_at": "",
-      "upcoming": false,
-      "starts_at": "2026-12-28",
-      "first_seen": "2026-12-14",
-      "image": "images/deals/bank-of-china-s-pore-latest-sgd-time-deposit-offers-up-to-2-.jpg"
     },
     {
       "id": "jd-sports-year-end-sale-further-reductions-up-to-50-off-nike",
@@ -1086,8 +1103,7 @@
       "first_seen": "2026-07-05",
       "expires_at": "2027-07-10",
       "upcoming": false,
-      "starts_at": "",
-      "status": "claimed"
+      "starts_at": ""
     },
     {
       "id": "gaincity-jul-voucher",
@@ -1153,8 +1169,7 @@
       "expires_at": "2027-07-31",
       "upcoming": false,
       "starts_at": "",
-      "image": "images/deals/challenger-ms365.jpg",
-      "status": "claimed"
+      "image": "images/deals/challenger-ms365.jpg"
     },
     {
       "id": "courts-get7",
