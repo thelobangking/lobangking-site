@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "categories": [
     {
       "id": "all",
@@ -120,7 +120,6 @@
     "Challenger",
     "Cotton On",
     "Courts",
-    "Decathlon",
     "Eu Yan Sang",
     "FairPrice",
     "GOLDLION",
@@ -129,11 +128,9 @@
     "H&M",
     "HarbourFront Centre",
     "Harvey Norman",
-    "KFC",
     "Moley Apparels",
     "Muji",
     "Nike",
-    "Orchard Hotel",
     "Panasonic",
     "Popeyes",
     "Punggol GRC",
@@ -144,7 +141,6 @@
     "Shihlin",
     "Singapore Zoo",
     "Sothys",
-    "Starbucks",
     "Swensen's",
     "TANGS",
     "Toys“R”Us",
@@ -230,43 +226,6 @@
       "image": "images/deals/fairprice-50-off-sunkist-ice-cream-for-members-h-agen-dazs-a.jpg"
     },
     {
-      "id": "fairprice-cinnamoroll-my-melody-collection-up-to-71-off-with",
-      "title": "FairPrice Cinnamoroll & My Melody Collection Up to 71% Off with Bonus Points from 31 Dec 2026",
-      "store": "FairPrice",
-      "categories": [
-        "food"
-      ],
-      "icon": "🍜",
-      "badges": [
-        {
-          "type": "new",
-          "label": "FAIRPRICE"
-        },
-        {
-          "type": "discount",
-          "label": "71% OFF"
-        }
-      ],
-      "access": {
-        "type": "app",
-        "label": "App or membership may be needed"
-      },
-      "desc": "Redeem from $19.90 with 3 Bonus Points, earn 1 per $30 spent and catch character appearances",
-      "expiry": "Ongoing",
-      "heat": 160,
-      "url": "https://singpromos.com/department-stores/fairprice-cinnamoroll-my-melody-collection-up-to-71-off-with-bonus-points-from-31-dec-2026-311716/",
-      "source": {
-        "name": "SINGPromos",
-        "url": "https://singpromos.com/department-stores/fairprice-cinnamoroll-my-melody-collection-up-to-71-off-with-bonus-points-from-31-dec-2026-311716/"
-      },
-      "brand": "FairPrice",
-      "expires_at": "",
-      "upcoming": false,
-      "starts_at": "2026-12-31",
-      "first_seen": "2026-12-31",
-      "image": "images/deals/fairprice-cinnamoroll-my-melody-collection-up-to-71-off-with.jpg"
-    },
-    {
       "id": "sheng-siong-extends-4-senior-citizen-discount-until-31-dec-2",
       "title": "Sheng Siong Extends 4% Senior Citizen Discount Until 31 Dec 2027 and 6% CHAS Discount Until 26 Feb 2027",
       "store": "Sheng Siong",
@@ -298,38 +257,6 @@
       "starts_at": "",
       "first_seen": "2026-12-31",
       "image": "images/deals/sheng-siong-extends-4-senior-citizen-discount-until-31-dec-2.jpg"
-    },
-    {
-      "id": "baskin-robbins-s-pore-31-off-handpacked-ice-cream-until-31-d",
-      "title": "Baskin-Robbins S’pore 31% OFF Handpacked Ice Cream until 31 Dec 2026",
-      "store": "Baskin-Robbins",
-      "categories": [
-        "food"
-      ],
-      "icon": "🍜",
-      "badges": [
-        {
-          "type": "discount",
-          "label": "31% OFF"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "See source for how to redeem"
-      },
-      "desc": "Mix and match favourite flavours in three handpacked sizes for a sweeter New Year celebration",
-      "expiry": "Ends 31 Dec",
-      "heat": 125,
-      "url": "https://singpromos.com/dining-restaurants-food/baskin-robbins-spore-31-off-handpacked-ice-cream-until-31-dec-2026-311728/",
-      "source": {
-        "name": "SINGPromos",
-        "url": "https://singpromos.com/dining-restaurants-food/baskin-robbins-spore-31-off-handpacked-ice-cream-until-31-dec-2026-311728/"
-      },
-      "expires_at": "2026-12-31",
-      "upcoming": false,
-      "starts_at": "",
-      "first_seen": "2026-12-31",
-      "image": "images/deals/baskin-robbins-s-pore-31-off-handpacked-ice-cream-until-31-d.jpg"
     },
     {
       "id": "sephora-s-national-day-campaign-runs-on-two-clocks-15-off-wi",
@@ -436,75 +363,6 @@
       "image": "images/deals/new-balance-sale-at-takashimaya-with-up-to-70-off-till-11-ja.jpg"
     },
     {
-      "id": "dunkin-s-pore-payday-deals-from-28-dec-2026-buy-5-donuts-get",
-      "title": "Dunkin’ S’pore Payday Deals from 28 Dec 2026 – Buy 5 Donuts Get 2 Free & 1-for-1 Drinks",
-      "store": "Dunkin’",
-      "categories": [
-        "food"
-      ],
-      "icon": "🍜",
-      "badges": [
-        {
-          "type": "discount",
-          "label": "1-FOR-1"
-        },
-        {
-          "type": "free",
-          "label": "FREE"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "See source for how to redeem"
-      },
-      "desc": "Sweeten year-end gatherings with treats to share and all-day beverage specials",
-      "expiry": "Ongoing",
-      "heat": 95,
-      "url": "https://singpromos.com/dining-restaurants-food/dunkin-spore-payday-deals-from-28-dec-2026-buy-5-donuts-get-2-free-1-for-1-drinks-311667/",
-      "source": {
-        "name": "SINGPromos",
-        "url": "https://singpromos.com/dining-restaurants-food/dunkin-spore-payday-deals-from-28-dec-2026-buy-5-donuts-get-2-free-1-for-1-drinks-311667/"
-      },
-      "expires_at": "",
-      "upcoming": false,
-      "starts_at": "2026-12-28",
-      "first_seen": "2026-12-29",
-      "image": "images/deals/dunkin-s-pore-payday-deals-from-28-dec-2026-buy-5-donuts-get.jpg"
-    },
-    {
-      "id": "starbucks-s-pore-launches-6-new-ube-matcha-hojicha-drinks-fr",
-      "title": "Starbucks S’pore launches 6 new Ube Matcha & Hojicha drinks from 30 Dec 2026",
-      "store": "Starbucks",
-      "categories": [
-        "food"
-      ],
-      "icon": "🍜",
-      "badges": [
-        {
-          "type": "new",
-          "label": "STARBUCKS"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "See source for how to redeem"
-      },
-      "desc": "Sweet, nutty purple yam meets creamy cold foam in hot, iced and blended treats",
-      "expiry": "Ongoing",
-      "heat": 95,
-      "url": "https://singpromos.com/dining-restaurants-food/starbucks-spore-launches-6-new-ube-matcha-hojicha-drinks-from-30-dec-2026-311618/",
-      "source": {
-        "name": "SINGPromos",
-        "url": "https://singpromos.com/dining-restaurants-food/starbucks-spore-launches-6-new-ube-matcha-hojicha-drinks-from-30-dec-2026-311618/"
-      },
-      "brand": "Starbucks",
-      "expires_at": "",
-      "upcoming": false,
-      "starts_at": "2026-12-30",
-      "first_seen": "2026-12-27",
-      "image": "images/deals/starbucks-s-pore-launches-6-new-ube-matcha-hojicha-drinks-fr.jpg"
-    },
-    {
       "id": "h-m-sale-up-to-70-off-to-10-jan-2027-and-the-nex-store-close",
       "title": "H&M Sale: Up to 70% Off to 10 Jan 2027, and the NEX Store Closes on 7 Jan - https://www.misslobang.com/",
       "store": "H&M",
@@ -575,42 +433,6 @@
       "upcoming": false,
       "starts_at": "",
       "first_seen": "2026-12-24"
-    },
-    {
-      "id": "decathlon-singapore-hosting-second-hand-bike-festival-with-r",
-      "title": "Decathlon Singapore hosting second-hand bike festival with refurbished bikes up to 80% off - CNA",
-      "store": "Decathlon",
-      "categories": [
-        "entertainment"
-      ],
-      "icon": "🎮",
-      "badges": [
-        {
-          "type": "new",
-          "label": "DECATHLON"
-        },
-        {
-          "type": "discount",
-          "label": "80% OFF"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "See source for how to redeem"
-      },
-      "desc": "Decathlon Singapore hosting second-hand bike festival with refurbished bikes up to 80% off CNA",
-      "expiry": "Check link for dates",
-      "heat": 90,
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQVUxTeE8xc2xLOF96TzdzLXBaNk83MU5EU2hqc0RUZXhtREIzb0E2ZDNQYjhjdkE0VnFrbVI2Sk9wLU5Gc3p3TWdCSE10cnhtd01SbHI0RzFSVHQ2NGk1QUVEdGdGYUZuemVUeC1iNVktVV9SbUpHcFgxMWpGZk1fSWVVN3pCT09NVDJOUmJpcw?oc=5",
-      "source": {
-        "name": "CNA",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQVUxTeE8xc2xLOF96TzdzLXBaNk83MU5EU2hqc0RUZXhtREIzb0E2ZDNQYjhjdkE0VnFrbVI2Sk9wLU5Gc3p3TWdCSE10cnhtd01SbHI0RzFSVHQ2NGk1QUVEdGdGYUZuemVUeC1iNVktVV9SbUpHcFgxMWpGZk1fSWVVN3pCT09NVDJOUmJpcw?oc=5"
-      },
-      "brand": "Decathlon",
-      "expires_at": "",
-      "upcoming": false,
-      "starts_at": "",
-      "first_seen": "2026-12-23"
     },
     {
       "id": "massive-muji-clearance-sale-with-up-to-70-off-clothes-homewa",
@@ -685,42 +507,6 @@
       "first_seen": "2026-12-16"
     },
     {
-      "id": "uss-has-1-for-1-tickets-for-safra-members-hometeamns-members",
-      "title": "USS Has 1-For-1 Tickets For SAFRA Members, HomeTeamNS Members & Servicemen Till End-Dec 2026 - TheSmartLocal",
-      "store": "Universal Studios Singapore",
-      "categories": [
-        "entertainment"
-      ],
-      "icon": "🎮",
-      "badges": [
-        {
-          "type": "new",
-          "label": "UNIVERSAL STUDIOS SINGAPORE"
-        },
-        {
-          "type": "discount",
-          "label": "1-FOR-1"
-        }
-      ],
-      "access": {
-        "type": "app",
-        "label": "App or membership may be needed"
-      },
-      "desc": "USS Has 1-For-1 Tickets For SAFRA Members, HomeTeamNS Members & Servicemen Till End-Dec 2026 TheSmartLocal",
-      "expiry": "Check link for dates",
-      "heat": 90,
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNOUozN0JVOHV3QzF6YlkwcUl4bFYwcjZfMUxZMVQwd2tISlh0dXliSGVSZ1pIbVd5UEYxWU5xck5kS0RqRHBhZVFRejdUNG96dHF5My1VRUNhZXpleEhQcW1XNWVzQzE4Uy1jMmxURUY2OHRQMTA1WWZVWHp6bWFVbdIBoAFBVV95cUxNX19YR1pUbEFQakdfUlp3al9aYUw1dEtoNlBpVXdNWTVHd1BoX004aWEwSHpSYkwyLVZyemY5cnJoX3c2c2VvR0tWS0FiZGFYNnRYaGdUNVBBQ3Vqdzl3R1J3LW9qRWdfYWg1anNRMkpYWmpxMU4tTWxtX3VqM1N3cDVUV0dsSktjS3NhaDNNdy02NWFtVGVhblBYc1JfQU1r?oc=5",
-      "source": {
-        "name": "TheSmartLocal",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNOUozN0JVOHV3QzF6YlkwcUl4bFYwcjZfMUxZMVQwd2tISlh0dXliSGVSZ1pIbVd5UEYxWU5xck5kS0RqRHBhZVFRejdUNG96dHF5My1VRUNhZXpleEhQcW1XNWVzQzE4Uy1jMmxURUY2OHRQMTA1WWZVWHp6bWFVbdIBoAFBVV95cUxNX19YR1pUbEFQakdfUlp3al9aYUw1dEtoNlBpVXdNWTVHd1BoX004aWEwSHpSYkwyLVZyemY5cnJoX3c2c2VvR0tWS0FiZGFYNnRYaGdUNVBBQ3Vqdzl3R1J3LW9qRWdfYWg1anNRMkpYWmpxMU4tTWxtX3VqM1N3cDVUV0dsSktjS3NhaDNNdy02NWFtVGVhblBYc1JfQU1r?oc=5"
-      },
-      "brand": "Universal Studios Singapore",
-      "expires_at": "",
-      "upcoming": false,
-      "starts_at": "",
-      "first_seen": "2026-12-15"
-    },
-    {
       "id": "harvey-norman-factory-outlet-s-biggest-price-smash-ever-has-",
       "title": "Harvey Norman Factory Outlet's Biggest Price Smash Ever Has Up To 80% Off Dyson, Ninja & More - Uchify",
       "store": "Harvey Norman",
@@ -755,42 +541,6 @@
       "upcoming": false,
       "starts_at": "",
       "first_seen": "2026-12-15"
-    },
-    {
-      "id": "jd-sports-year-end-sale-further-reductions-up-to-50-off-nike",
-      "title": "JD Sports Year End Sale: Further Reductions, Up to 50% Off Nike, adidas and New Balance, Dec 2026 - https://www.missloba",
-      "store": "Nike",
-      "categories": [
-        "fashion"
-      ],
-      "icon": "👗",
-      "badges": [
-        {
-          "type": "new",
-          "label": "ADIDAS"
-        },
-        {
-          "type": "discount",
-          "label": "50% OFF"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "See source for how to redeem"
-      },
-      "desc": "JD Sports Year End Sale: Further Reductions, Up to 50% Off Nike, adidas and New Balance, Dec 2026 https://www.misslobang.com/",
-      "expiry": "Check link for dates",
-      "heat": 90,
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPeWpFUklZTnZhNF91VXNLcjRnazdyLXNwdnhGRTJwVUN0c21HSUdzRFhnNlE1Nk02elR1YXhpaFd3Z2xxM0lBNC1ZdFotVVRWRlItSEhfSFVudldzQjFkMENyOGpvXy1vaXNGdG5NWXkyaVNRcjEySUxzTlhhMElPQUxzTXBhQWtXNC1DQUd3V2trTzQxTVBrTFlIYXR5TndI?oc=5",
-      "source": {
-        "name": "https://www.misslobang.com/",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPeWpFUklZTnZhNF91VXNLcjRnazdyLXNwdnhGRTJwVUN0c21HSUdzRFhnNlE1Nk02elR1YXhpaFd3Z2xxM0lBNC1ZdFotVVRWRlItSEhfSFVudldzQjFkMENyOGpvXy1vaXNGdG5NWXkyaVNRcjEySUxzTlhhMElPQUxzTXBhQWtXNC1DQUd3V2trTzQxTVBrTFlIYXR5TndI?oc=5"
-      },
-      "brand": "Nike",
-      "expires_at": "",
-      "upcoming": false,
-      "starts_at": "",
-      "first_seen": "2026-12-14"
     },
     {
       "id": "nike-singapore-end-of-season-sale-adds-further-markdowns-wit",
@@ -931,75 +681,6 @@
       "expires_at": "",
       "upcoming": false,
       "starts_at": ""
-    },
-    {
-      "id": "orchard-hotel-nationalday-drinks",
-      "title": "Local-inspired drinks from $6.10",
-      "store": "Orchard Hotel Singapore",
-      "brand": "Orchard Hotel",
-      "categories": [
-        "food"
-      ],
-      "icon": "🥂",
-      "badges": [
-        {
-          "type": "discount",
-          "label": "FROM $6.10"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "Available through August"
-      },
-      "desc": "Celebrate National Day at Orchard Hotel Singapore with a series of local-inspired drinks priced from $6.10 all through August — a nostalgic, wallet-friendly way to toast SG61.",
-      "expiry": "Aug 2026",
-      "expires_at": "",
-      "starts_at": "2026-08-01",
-      "heat": 195,
-      "url": "https://sg.everydayonsales.com/sales-period/upcoming-sales/",
-      "source": {
-        "name": "EverydayOnSales",
-        "url": "https://sg.everydayonsales.com/sales-period/upcoming-sales/"
-      },
-      "image": "images/up-orchard-hotel.jpg",
-      "first_seen": "2026-11-03",
-      "upcoming": true
-    },
-    {
-      "id": "safra-members-enjoy-1-for-1-universal-studios-singapore-tick",
-      "title": "SAFRA Members Enjoy 1-FOR-1 Universal Studios Singapore Tickets and $59 Child Tickets Till Dec 31 - Great Deals Singapor",
-      "store": "Universal Studios Singapore",
-      "categories": [
-        "entertainment"
-      ],
-      "icon": "🎮",
-      "badges": [
-        {
-          "type": "new",
-          "label": "UNIVERSAL STUDIOS SINGAPORE"
-        },
-        {
-          "type": "discount",
-          "label": "1-FOR-1"
-        }
-      ],
-      "access": {
-        "type": "app",
-        "label": "App or membership may be needed"
-      },
-      "desc": "SAFRA Members Enjoy 1-FOR-1 Universal Studios Singapore Tickets and $59 Child Tickets Till Dec 31 Great Deals Singapore",
-      "expiry": "Check link for dates",
-      "heat": 90,
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNR3VLcGZzNHZjbmtveWxOS2ppc2J0cGp5LVpDZEwzX085YWVZaW9sbFk4bVVpSlhNRC0wN3BiQnNxaV9IT3lFUFZsZ2pmeXZvZVFzcHVGd251Qk5sZHExdFctejUtdkFNZ04yYUV1dDJHNWFmOS1fNUFLa0ZtM09TNTVIM3poQ0dNWkFKWGVnZGlNVnBCZXc?oc=5",
-      "source": {
-        "name": "Great Deals Singapore",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNR3VLcGZzNHZjbmtveWxOS2ppc2J0cGp5LVpDZEwzX085YWVZaW9sbFk4bVVpSlhNRC0wN3BiQnNxaV9IT3lFUFZsZ2pmeXZvZVFzcHVGd251Qk5sZHExdFctejUtdkFNZ04yYUV1dDJHNWFmOS1fNUFLa0ZtM09TNTVIM3poQ0dNWkFKWGVnZGlNVnBCZXc?oc=5"
-      },
-      "brand": "Universal Studios Singapore",
-      "expires_at": "",
-      "upcoming": false,
-      "starts_at": "",
-      "first_seen": "2026-10-31"
     },
     {
       "id": "klook-drops-50-off-singapore-oceanarium-universal-studios-si",
@@ -1496,38 +1177,6 @@
       },
       "first_seen": "2026-07-05",
       "expires_at": "2027-07-26",
-      "upcoming": false,
-      "starts_at": ""
-    },
-    {
-      "id": "kfc-drivethru-voucher",
-      "title": "Free decal + $5 voucher, no min spend",
-      "store": "KFC · Drive-Thru outlets",
-      "brand": "KFC",
-      "categories": [
-        "food"
-      ],
-      "icon": "🍗",
-      "badges": [
-        {
-          "type": "free",
-          "label": "FREE $5 VOUCHER"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "Islandwide Drive-Thru, no min spend"
-      },
-      "desc": "KFC Drive-Thru freebie: a free decal and a $5 voucher with no minimum spend, at islandwide Drive-Thru outlets while stocks last.",
-      "expiry": "While stocks last",
-      "heat": 240,
-      "url": "https://sg.everydayonsales.com/promotions-freebies/",
-      "source": {
-        "name": "EverydayOnSales",
-        "url": "https://sg.everydayonsales.com/promotions-freebies/"
-      },
-      "first_seen": "2026-07-05",
-      "expires_at": "",
       "upcoming": false,
       "starts_at": ""
     },
