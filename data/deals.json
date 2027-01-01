@@ -115,45 +115,34 @@
   "brands_today": [
     "4Fingers",
     "BEST Denki",
-    "Best Denki",
     "BreadTalk",
     "Challenger",
-    "Cotton On",
     "Courts",
     "Eu Yan Sang",
-    "FairPrice",
     "GOLDLION",
     "Gain City",
     "Giant",
-    "H&M",
     "HarbourFront Centre",
-    "Harvey Norman",
+    "McDonald's",
     "Moley Apparels",
-    "Muji",
-    "Nike",
     "Panasonic",
     "Popeyes",
     "Punggol GRC",
     "REFASH",
     "SUSHIRO",
-    "Sephora",
-    "Sheng Siong",
     "Shihlin",
-    "Singapore Zoo",
     "Sothys",
     "Swensen's",
     "TANGS",
     "Toys“R”Us",
-    "Uniqlo",
-    "Universal Studios Singapore",
     "Yellow Ribbon",
     "Zenyum"
   ],
   "deals": [
     {
-      "id": "sheng-siong-back-to-school-special-with-1-for-1-deals-and-sa",
-      "title": "Sheng Siong Back-to-School Special with 1-for-1 Deals and Savings till 6 Jan 2027",
-      "store": "Sheng Siong",
+      "id": "mcdonald-s-s-pore-launching-new-coriander-sauce-from-7-jan-2",
+      "title": "McDonald’s S’pore launching new Coriander Sauce from 7 Jan 2027",
+      "store": "McDonald's",
       "categories": [
         "food"
       ],
@@ -161,151 +150,37 @@
       "badges": [
         {
           "type": "new",
-          "label": "SHENG SIONG"
-        },
-        {
-          "type": "discount",
-          "label": "1-FOR-1"
+          "label": "MCDONALD'S"
         }
       ],
       "access": {
         "type": "easy",
         "label": "See source for how to redeem"
       },
-      "desc": "Stock up on breakfast essentials, lunchbox snacks, milk and more at all supermarkets",
-      "expiry": "Ends 6 Jan",
-      "heat": 175,
-      "url": "https://singpromos.com/dining-restaurants-food/sheng-siong-back-to-school-special-with-1-for-1-deals-and-savings-till-6-jan-2027-311752/",
+      "desc": "Love it or hate it, this polarising herb is getting its own dipping sauce",
+      "expiry": "Ongoing",
+      "heat": 155,
+      "url": "https://singpromos.com/dining-restaurants-food/mcdonalds-spore-launching-new-coriander-sauce-from-7-jan-2027-311847/",
       "source": {
         "name": "SINGPromos",
-        "url": "https://singpromos.com/dining-restaurants-food/sheng-siong-back-to-school-special-with-1-for-1-deals-and-savings-till-6-jan-2027-311752/"
+        "url": "https://singpromos.com/dining-restaurants-food/mcdonalds-spore-launching-new-coriander-sauce-from-7-jan-2027-311847/"
       },
-      "brand": "Sheng Siong",
-      "expires_at": "2027-01-06",
-      "upcoming": false,
-      "starts_at": "",
-      "first_seen": "2026-12-31",
-      "image": "images/deals/sheng-siong-back-to-school-special-with-1-for-1-deals-and-sa.jpg",
-      "spotlight": true
+      "brand": "McDonald's",
+      "expires_at": "",
+      "upcoming": true,
+      "starts_at": "2027-01-07",
+      "first_seen": "2027-01-01",
+      "spotlight": true,
+      "image": "images/deals/mcdonald-s-s-pore-launching-new-coriander-sauce-from-7-jan-2.jpg"
     },
     {
-      "id": "fairprice-50-off-sunkist-ice-cream-for-members-h-agen-dazs-a",
-      "title": "FairPrice 50% off Sunkist Ice Cream for Members, Häagen-Dazs at $9.90 & More till 6 Jan 2027",
-      "store": "FairPrice",
+      "id": "famous-filipino-bakery-mary-grace-to-open-at-paragon-with-ex",
+      "title": "Famous Filipino Bakery Mary Grace to Open at Paragon With Exclusive Bakes and New Flavours",
+      "store": "Famous Filipino Bakery Mary",
       "categories": [
         "food"
       ],
       "icon": "🍜",
-      "badges": [
-        {
-          "type": "new",
-          "label": "FAIRPRICE"
-        },
-        {
-          "type": "discount",
-          "label": "50% OFF"
-        }
-      ],
-      "access": {
-        "type": "app",
-        "label": "App or membership may be needed"
-      },
-      "desc": "Two lemon ice cream tubs for $9.64, plus 63% off New Moon abalone at three cans for $50",
-      "expiry": "Ends 6 Jan",
-      "heat": 170,
-      "url": "https://singpromos.com/dining-restaurants-food/fairprice-50-off-sunkist-ice-cream-for-members-haagen-dazs-at-9-90-more-till-6-jan-2027-311733/",
-      "source": {
-        "name": "SINGPromos",
-        "url": "https://singpromos.com/dining-restaurants-food/fairprice-50-off-sunkist-ice-cream-for-members-haagen-dazs-at-9-90-more-till-6-jan-2027-311733/"
-      },
-      "brand": "FairPrice",
-      "expires_at": "2027-01-06",
-      "upcoming": false,
-      "starts_at": "",
-      "first_seen": "2026-12-31",
-      "image": "images/deals/fairprice-50-off-sunkist-ice-cream-for-members-h-agen-dazs-a.jpg"
-    },
-    {
-      "id": "sheng-siong-extends-4-senior-citizen-discount-until-31-dec-2",
-      "title": "Sheng Siong Extends 4% Senior Citizen Discount Until 31 Dec 2027 and 6% CHAS Discount Until 26 Feb 2027",
-      "store": "Sheng Siong",
-      "categories": [
-        "food"
-      ],
-      "icon": "🍜",
-      "badges": [
-        {
-          "type": "new",
-          "label": "SHENG SIONG"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "See source for how to redeem"
-      },
-      "desc": "Additional savings on groceries, household essentials and everyday necessities",
-      "expiry": "Ends 31 Dec",
-      "heat": 135,
-      "url": "https://singpromos.com/dining-restaurants-food/sheng-siong-extends-4-senior-citizen-discount-until-31-dec-2027-and-6-chas-discount-until-26-feb-2027-311711/",
-      "source": {
-        "name": "SINGPromos",
-        "url": "https://singpromos.com/dining-restaurants-food/sheng-siong-extends-4-senior-citizen-discount-until-31-dec-2027-and-6-chas-discount-until-26-feb-2027-311711/"
-      },
-      "brand": "Sheng Siong",
-      "expires_at": "2027-12-31",
-      "upcoming": false,
-      "starts_at": "",
-      "first_seen": "2026-12-31",
-      "image": "images/deals/sheng-siong-extends-4-senior-citizen-discount-until-31-dec-2.jpg"
-    },
-    {
-      "id": "sephora-s-national-day-campaign-runs-on-two-clocks-15-off-wi",
-      "title": "Sephora's National Day Campaign Runs on TWO Clocks: 15% Off With $100 Spend + a Heart-Shaped Sling Bag at $200 (BEAUTY P",
-      "store": "Sephora",
-      "categories": [
-        "fashion"
-      ],
-      "icon": "👗",
-      "badges": [
-        {
-          "type": "new",
-          "label": "SEPHORA"
-        },
-        {
-          "type": "free",
-          "label": "FREE"
-        },
-        {
-          "type": "discount",
-          "label": "15% OFF"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "See source for how to redeem"
-      },
-      "desc": "Sephora's National Day Campaign Runs on TWO Clocks: 15% Off With $100 Spend + a Heart-Shaped Sling Bag at $200 (BEAUTY PASS, TILL 11 AUG): Then the Free 'Orh Orh' Enamel Cup at $120 Runs All the Way t",
-      "expiry": "Ends 11 Aug",
-      "heat": 90,
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcDlVU3p2T1FPV3ZIYVVMZmYwVGJ2LWRuRi0zWmhFRDdFMkZjSEF2dEpxZ2dRZm1PMDVUSXNHWHF0THVBRG9YZ1ZUTHpyaGRsUU1kcXBkaTZQTTFjNTZDMHVNeWVGc1FMV0FERHYyU19HanlENk5adkhKR01wejY2a3IwVW1MNnM?oc=5",
-      "source": {
-        "name": "www.misslobang.com",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcDlVU3p2T1FPV3ZIYVVMZmYwVGJ2LWRuRi0zWmhFRDdFMkZjSEF2dEpxZ2dRZm1PMDVUSXNHWHF0THVBRG9YZ1ZUTHpyaGRsUU1kcXBkaTZQTTFjNTZDMHVNeWVGc1FMV0FERHYyU19HanlENk5adkhKR01wejY2a3IwVW1MNnM?oc=5"
-      },
-      "brand": "Sephora",
-      "expires_at": "2027-08-11",
-      "upcoming": false,
-      "starts_at": "",
-      "first_seen": "2026-12-31"
-    },
-    {
-      "id": "singapore-2027-budget-statement-to-be-delivered-on-12-feb-20",
-      "title": "Singapore 2027 Budget Statement to be delivered on 12 Feb 2027",
-      "store": "Singapore 2027 Budget Statement",
-      "categories": [
-        "online"
-      ],
-      "icon": "🛒",
       "badges": [
         {
           "type": "new",
@@ -316,339 +191,19 @@
         "type": "easy",
         "label": "See source for how to redeem"
       },
-      "desc": "Submit feedback by 6 Jan 2027 and catch the Budget speech live in February",
-      "expiry": "Ends 6 Jan",
-      "heat": 90,
-      "url": "https://singpromos.com/news/singapore-2027-budget-statement-to-be-delivered-on-12-feb-2027-311687/",
-      "source": {
-        "name": "SINGPromos",
-        "url": "https://singpromos.com/news/singapore-2027-budget-statement-to-be-delivered-on-12-feb-2027-311687/"
-      },
-      "expires_at": "2027-01-06",
-      "upcoming": false,
-      "starts_at": "",
-      "first_seen": "2026-12-30",
-      "image": "images/deals/singapore-2027-budget-statement-to-be-delivered-on-12-feb-20.jpg"
-    },
-    {
-      "id": "new-balance-sale-at-takashimaya-with-up-to-70-off-till-11-ja",
-      "title": "New Balance Sale at Takashimaya with Up to 70% Off till 11 Jan 2027",
-      "store": "New Balance Sale at",
-      "categories": [
-        "fashion"
-      ],
-      "icon": "👗",
-      "badges": [
-        {
-          "type": "discount",
-          "label": "70% OFF"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "See source for how to redeem"
-      },
-      "desc": "Refresh the footwear collection with daily trainers, lifestyle sneakers and more.",
-      "expiry": "Ends 11 Jan",
-      "heat": 100,
-      "url": "https://singpromos.com/footwear/new-balance-sale-at-takashimaya-with-up-to-70-off-till-11-jan-2027-311675/",
-      "source": {
-        "name": "SINGPromos",
-        "url": "https://singpromos.com/footwear/new-balance-sale-at-takashimaya-with-up-to-70-off-till-11-jan-2027-311675/"
-      },
-      "expires_at": "2027-01-11",
-      "upcoming": false,
-      "starts_at": "",
-      "first_seen": "2026-12-29",
-      "image": "images/deals/new-balance-sale-at-takashimaya-with-up-to-70-off-till-11-ja.jpg"
-    },
-    {
-      "id": "h-m-sale-up-to-70-off-to-10-jan-2027-and-the-nex-store-close",
-      "title": "H&M Sale: Up to 70% Off to 10 Jan 2027, and the NEX Store Closes on 7 Jan - https://www.misslobang.com/",
-      "store": "H&M",
-      "categories": [
-        "fashion"
-      ],
-      "icon": "👗",
-      "badges": [
-        {
-          "type": "new",
-          "label": "H&M"
-        },
-        {
-          "type": "discount",
-          "label": "70% OFF"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "See source for how to redeem"
-      },
-      "desc": "H&M Sale: Up to 70% Off to 10 Jan 2027, and the NEX Store Closes on 7 Jan https://www.misslobang.com/",
-      "expiry": "Ends 7 Jan",
-      "heat": 90,
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOYURXR1hRdUV4YUhuOGRyaG0tX1o4NUZFTlpYenZPWVdnRlBXUHpwSnlyX1FwY2xPOEpLbU5LMTlNZ3k4dFRUT3RmQXhqbTlPTkZlMjE4b29mWDRZcWtXRzZiMlUxT1RDSW5Ca2twd042cFB4M0dHcHh6dFB5S1lDcVZ3?oc=5",
-      "source": {
-        "name": "https://www.misslobang.com/",
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOYURXR1hRdUV4YUhuOGRyaG0tX1o4NUZFTlpYenZPWVdnRlBXUHpwSnlyX1FwY2xPOEpLbU5LMTlNZ3k4dFRUT3RmQXhqbTlPTkZlMjE4b29mWDRZcWtXRzZiMlUxT1RDSW5Ca2twd042cFB4M0dHcHh6dFB5S1lDcVZ3?oc=5"
-      },
-      "brand": "H&M",
-      "expires_at": "2027-01-07",
-      "upcoming": false,
-      "starts_at": "",
-      "first_seen": "2026-12-27"
-    },
-    {
-      "id": "thinking-of-what-to-do-this-ndp-weekend-here-s-how-you-can-b",
-      "title": "Thinking of what to do this NDP weekend? Here's how you can battle zombies & visit the S’pore Zoo at 20% off - Mothershi",
-      "store": "Singapore Zoo",
-      "categories": [
-        "entertainment"
-      ],
-      "icon": "🎮",
-      "badges": [
-        {
-          "type": "new",
-          "label": "SINGAPORE ZOO"
-        },
-        {
-          "type": "discount",
-          "label": "20% OFF"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "See source for how to redeem"
-      },
-      "desc": "Thinking of what to do this NDP weekend? Here's how you can battle zombies & visit the S’pore Zoo at 20% off Mothership",
+      "desc": "New flavours await at Mary Grace's upcoming Paragon kiosk.",
       "expiry": "Check link for dates",
-      "heat": 90,
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5QU1BOQjZlQnAxTlZIYVplblpNb3UwTkVPM1pPUWxVRU1VSFZ1YzM0aU5veS0wcTRFM2RfOHJkbnFnNzVzS3dvQkpxXy1pcFRFZXprUDJyYVNpOVRtb0E?oc=5",
-      "source": {
-        "name": "Mothership",
-        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5QU1BOQjZlQnAxTlZIYVplblpNb3UwTkVPM1pPUWxVRU1VSFZ1YzM0aU5veS0wcTRFM2RfOHJkbnFnNzVzS3dvQkpxXy1pcFRFZXprUDJyYVNpOVRtb0E?oc=5"
-      },
-      "brand": "Singapore Zoo",
-      "expires_at": "",
-      "upcoming": false,
-      "starts_at": "",
-      "first_seen": "2026-12-24"
-    },
-    {
-      "id": "massive-muji-clearance-sale-with-up-to-70-off-clothes-homewa",
-      "title": "MASSIVE MUJI CLEARANCE SALE WITH UP TO 70% OFF CLOTHES, HOMEWARE, BEDDING, FOOTWEAR & MORE AT JEWEL CHANGI AIRPORT! - Sh",
-      "store": "Muji",
-      "categories": [
-        "home"
-      ],
-      "icon": "🏠",
-      "badges": [
-        {
-          "type": "new",
-          "label": "MUJI"
-        },
-        {
-          "type": "discount",
-          "label": "70% OFF"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "See source for how to redeem"
-      },
-      "desc": "MASSIVE MUJI CLEARANCE SALE WITH UP TO 70% OFF CLOTHES, HOMEWARE, BEDDING, FOOTWEAR & MORE AT JEWEL CHANGI AIRPORT! Shout.sg",
-      "expiry": "Check link for dates",
-      "heat": 90,
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOSnUycEY2Q21xYmVSYWdabXprYjRtcGlWdkt2UzI2QVMtdEF2dDlQaTJKZ2hGS0EzbGFHNzBnQkNQVFJHS1dtWkNaWlk4TXd4aHZVWXJfVFZUWDhXa3J5YldPOE9hWWxwdU5xeXR4T3phMjdlWUFoOXNleUlabjlubHl6a2R5VmtmNFNTeXh4X1pVdUh1b1pNekVMaTVBZUg3VUdfTzBzOHRjNnhXSnpuUWtobG1LRkdWOG1aZVB6QjNYOFFPeTFRcFJB?oc=5",
-      "source": {
-        "name": "Shout.sg",
-        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOSnUycEY2Q21xYmVSYWdabXprYjRtcGlWdkt2UzI2QVMtdEF2dDlQaTJKZ2hGS0EzbGFHNzBnQkNQVFJHS1dtWkNaWlk4TXd4aHZVWXJfVFZUWDhXa3J5YldPOE9hWWxwdU5xeXR4T3phMjdlWUFoOXNleUlabjlubHl6a2R5VmtmNFNTeXh4X1pVdUh1b1pNekVMaTVBZUg3VUdfTzBzOHRjNnhXSnpuUWtobG1LRkdWOG1aZVB6QjNYOFFPeTFRcFJB?oc=5"
-      },
-      "brand": "Muji",
-      "expires_at": "",
-      "upcoming": false,
-      "starts_at": "",
-      "first_seen": "2026-12-17"
-    },
-    {
-      "id": "best-denki-warehouse-stock-clearance-has-up-to-90-off-tvs-la",
-      "title": "BEST Denki Warehouse Stock Clearance Has Up to 90% Off TVs, Laptops, Smartphones, Headphones & More - MoneyDigest",
-      "store": "Best Denki",
-      "categories": [
-        "electronics"
-      ],
-      "icon": "💻",
-      "badges": [
-        {
-          "type": "new",
-          "label": "BEST DENKI"
-        },
-        {
-          "type": "discount",
-          "label": "90% OFF"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "See source for how to redeem"
-      },
-      "desc": "BEST Denki Warehouse Stock Clearance Has Up to 90% Off TVs, Laptops, Smartphones, Headphones & More MoneyDigest",
-      "expiry": "Check link for dates",
-      "heat": 90,
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWU9jZERGdFlJeWN5bksteUtDTEVHNVpnTjFJYS0zTU91dXhISkdGR3VIRGkyUzVxQWVncFRxVHdvRTZfc3pnb1o0MUVnWmhIQUlhcjd0WWxORWZPeHpWRGJBQTgzV0c4THJnUW1yWHVva3RmdkFQU2VOMUE0RnF6ekx5LTNZLUNVTDByaDN4WXpqUEhoWHpocWVYQU0tTFE3VFZEbV9jSDkyNl9tdnh1S1ZIeGRqdGRQZFloUjd3?oc=5",
-      "source": {
-        "name": "MoneyDigest",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWU9jZERGdFlJeWN5bksteUtDTEVHNVpnTjFJYS0zTU91dXhISkdGR3VIRGkyUzVxQWVncFRxVHdvRTZfc3pnb1o0MUVnWmhIQUlhcjd0WWxORWZPeHpWRGJBQTgzV0c4THJnUW1yWHVva3RmdkFQU2VOMUE0RnF6ekx5LTNZLUNVTDByaDN4WXpqUEhoWHpocWVYQU0tTFE3VFZEbV9jSDkyNl9tdnh1S1ZIeGRqdGRQZFloUjd3?oc=5"
-      },
-      "brand": "Best Denki",
-      "expires_at": "",
-      "upcoming": false,
-      "starts_at": "",
-      "first_seen": "2026-12-16"
-    },
-    {
-      "id": "harvey-norman-factory-outlet-s-biggest-price-smash-ever-has-",
-      "title": "Harvey Norman Factory Outlet's Biggest Price Smash Ever Has Up To 80% Off Dyson, Ninja & More - Uchify",
-      "store": "Harvey Norman",
-      "categories": [
-        "home"
-      ],
-      "icon": "🏠",
-      "badges": [
-        {
-          "type": "new",
-          "label": "HARVEY NORMAN"
-        },
-        {
-          "type": "discount",
-          "label": "80% OFF"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "See source for how to redeem"
-      },
-      "desc": "Harvey Norman Factory Outlet's Biggest Price Smash Ever Has Up To 80% Off Dyson, Ninja & More Uchify",
-      "expiry": "Check link for dates",
-      "heat": 90,
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9iSndINmV2QXBHSkY2UFZkVmFaOXVGN2dpZ0VVT2Y3eE05TFAwRmFTaDd0c045eWZXUlliUWl3cy1HTFhuU1JoNnJ1MkFudTlVd2pQV0s2bzY4b3BXMjRkOXdsODcxS2ZhdVE?oc=5",
-      "source": {
-        "name": "Uchify",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9iSndINmV2QXBHSkY2UFZkVmFaOXVGN2dpZ0VVT2Y3eE05TFAwRmFTaDd0c045eWZXUlliUWl3cy1HTFhuU1JoNnJ1MkFudTlVd2pQV0s2bzY4b3BXMjRkOXdsODcxS2ZhdVE?oc=5"
-      },
-      "brand": "Harvey Norman",
-      "expires_at": "",
-      "upcoming": false,
-      "starts_at": "",
-      "first_seen": "2026-12-15"
-    },
-    {
-      "id": "nike-singapore-end-of-season-sale-adds-further-markdowns-wit",
-      "title": "Nike Singapore End of Season Sale Adds Further Markdowns with Extra 30% OFF Till April 26 - Great Deals Singapore",
-      "store": "Nike",
-      "categories": [
-        "fashion"
-      ],
-      "icon": "👗",
-      "badges": [
-        {
-          "type": "new",
-          "label": "NIKE"
-        },
-        {
-          "type": "discount",
-          "label": "30% OFF"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "See source for how to redeem"
-      },
-      "desc": "Nike Singapore End of Season Sale Adds Further Markdowns with Extra 30% OFF Till April 26 Great Deals Singapore",
-      "expiry": "Check link for dates",
-      "heat": 90,
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbWY1UDZQaUdLdkhIZkJLZ2pKa2N0VHdMOEVGa0ZJRlZqWUwzZFFNLWhIcDB3LUNvcmdMcEQ3RDlYbjQ4SXdKSFRueGRUbzJlVGlydkE3bkd4RG5FX04zbnp6bUJPMWRSM2g0bnREZjRsX0hhY0lIZVVkSlVYXzBqdHUxblVKZ1JvMGNNa2RJdm5ScGZL?oc=5",
+      "heat": 110,
+      "url": "https://www.greatdeals.com.sg/2027/01/01/mary-grace-paragon-opening-jan-2027",
       "source": {
         "name": "Great Deals Singapore",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbWY1UDZQaUdLdkhIZkJLZ2pKa2N0VHdMOEVGa0ZJRlZqWUwzZFFNLWhIcDB3LUNvcmdMcEQ3RDlYbjQ4SXdKSFRueGRUbzJlVGlydkE3bkd4RG5FX04zbnp6bUJPMWRSM2g0bnREZjRsX0hhY0lIZVVkSlVYXzBqdHUxblVKZ1JvMGNNa2RJdm5ScGZL?oc=5"
+        "url": "https://www.greatdeals.com.sg/2027/01/01/mary-grace-paragon-opening-jan-2027"
       },
-      "brand": "Nike",
       "expires_at": "",
       "upcoming": false,
       "starts_at": "",
-      "first_seen": "2026-12-08"
-    },
-    {
-      "id": "uniqlo-singapore-giving-away-free-mini-fleece-jacket-charms-",
-      "title": "UNIQLO Singapore Giving Away FREE Mini Fleece Jacket Charms and Travel Bags From Nov 20 - Great Deals Singapore",
-      "store": "Uniqlo",
-      "categories": [
-        "fashion"
-      ],
-      "icon": "👗",
-      "badges": [
-        {
-          "type": "new",
-          "label": "UNIQLO"
-        },
-        {
-          "type": "free",
-          "label": "FREE"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "See source for how to redeem"
-      },
-      "desc": "UNIQLO Singapore Giving Away FREE Mini Fleece Jacket Charms and Travel Bags From Nov 20 Great Deals Singapore",
-      "expiry": "Check link for dates",
-      "heat": 90,
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTWsxd3ctQ04xREFFaUpUY0xxUWJ3YVBiNlZxRVBXUkhfSVJyOVlRczJPMHJ1OTh3eDVjNktjTm90cC1RRkc1Z3ZmOFpRelBENlpSZVhWTENZaFZmS1YtVXRrb1p0bDVwd3JxT1VnZ1V2QmtUY196T3plZWVINFAteUFTUFgtU2xQYVlBcUljaHFUSzBCR0NmYWpOdjRndGdNQ1FSZUw2NA?oc=5",
-      "source": {
-        "name": "Great Deals Singapore",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTWsxd3ctQ04xREFFaUpUY0xxUWJ3YVBiNlZxRVBXUkhfSVJyOVlRczJPMHJ1OTh3eDVjNktjTm90cC1RRkc1Z3ZmOFpRelBENlpSZVhWTENZaFZmS1YtVXRrb1p0bDVwd3JxT1VnZ1V2QmtUY196T3plZWVINFAteUFTUFgtU2xQYVlBcUljaHFUSzBCR0NmYWpOdjRndGdNQ1FSZUw2NA?oc=5"
-      },
-      "brand": "Uniqlo",
-      "expires_at": "",
-      "upcoming": false,
-      "starts_at": "",
-      "first_seen": "2026-11-17"
-    },
-    {
-      "id": "cotton-on-reaffirms-singapore-presence-with-free-matcha-trea",
-      "title": "Cotton On Reaffirms Singapore Presence With FREE Matcha Treat at 5 Stores on April 4–5 - Great Deals Singapore",
-      "store": "Cotton On",
-      "categories": [
-        "food"
-      ],
-      "icon": "🍜",
-      "badges": [
-        {
-          "type": "new",
-          "label": "COTTON ON"
-        },
-        {
-          "type": "free",
-          "label": "FREE"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "See source for how to redeem"
-      },
-      "desc": "Cotton On Reaffirms Singapore Presence With FREE Matcha Treat at 5 Stores on April 4–5 Great Deals Singapore",
-      "expiry": "Check link for dates",
-      "heat": 90,
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcWpFOXlUZ2lGSV9EOW9vekNCQkYwOEU5Z3M5Q24zc2EyLWhxeGY3SzVCYlNUSTVqZXJsOXJBcGhqVHhmdDhoaC0wZ25Mb0NLSUpXd19OZU1mNkpyeTdsWjJRR1g5OHFhMmJnd3RMcExzZ0x6TDIzOFB0WU1EWmFWWlFwZFFPUQ?oc=5",
-      "source": {
-        "name": "Great Deals Singapore",
-        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcWpFOXlUZ2lGSV9EOW9vekNCQkYwOEU5Z3M5Q24zc2EyLWhxeGY3SzVCYlNUSTVqZXJsOXJBcGhqVHhmdDhoaC0wZ25Mb0NLSUpXd19OZU1mNkpyeTdsWjJRR1g5OHFhMmJnd3RMcExzZ0x6TDIzOFB0WU1EWmFWWlFwZFFPUQ?oc=5"
-      },
-      "brand": "Cotton On",
-      "expires_at": "",
-      "upcoming": false,
-      "starts_at": "",
-      "first_seen": "2026-11-09"
+      "first_seen": "2027-01-01",
+      "image": "images/deals/famous-filipino-bakery-mary-grace-to-open-at-paragon-with-ex.jpg"
     },
     {
       "id": "sothys-july-skincare",
@@ -680,79 +235,8 @@
       "first_seen": "2026-11-03",
       "expires_at": "",
       "upcoming": false,
-      "starts_at": ""
-    },
-    {
-      "id": "klook-drops-50-off-singapore-oceanarium-universal-studios-si",
-      "title": "Klook Drops 50% Off Singapore Oceanarium & Universal Studios Singapore Tickets From 23–25 October - MoneyDigest",
-      "store": "Universal Studios Singapore",
-      "categories": [
-        "travel"
-      ],
-      "icon": "✈️",
-      "badges": [
-        {
-          "type": "new",
-          "label": "UNIVERSAL STUDIOS SINGAPORE"
-        },
-        {
-          "type": "discount",
-          "label": "50% OFF"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "See source for how to redeem"
-      },
-      "desc": "Klook Drops 50% Off Singapore Oceanarium & Universal Studios Singapore Tickets From 23–25 October MoneyDigest",
-      "expiry": "Ends 25 Oct",
-      "heat": 90,
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOT0tBUUlDY0xiZkY1eXRIdWkzZENYOGo0U1NOOXZtaEJYQXBYTjV0SFZFTUJDY0tpOGZuVzVyVjl1NFZ1ajJHU3ZCNmVwVmkwZkRBclBOUXY1RzVMakE0WHhmQkFHV1d1cm9UN1NJVGhMbS11TVRDTEJfYXFla1AzUFJ1NHZLUG9QSWV1STZQeC1FdjBuVVZUb3plS0dqQVg4TUxpamJELUtWQmZnUDZXRXNXaTQ1MUtjS2ROOEIzUQ?oc=5",
-      "source": {
-        "name": "MoneyDigest",
-        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOT0tBUUlDY0xiZkY1eXRIdWkzZENYOGo0U1NOOXZtaEJYQXBYTjV0SFZFTUJDY0tpOGZuVzVyVjl1NFZ1ajJHU3ZCNmVwVmkwZkRBclBOUXY1RzVMakE0WHhmQkFHV1d1cm9UN1NJVGhMbS11TVRDTEJfYXFla1AzUFJ1NHZLUG9QSWV1STZQeC1FdjBuVVZUb3plS0dqQVg4TUxpamJELUtWQmZnUDZXRXNXaTQ1MUtjS2ROOEIzUQ?oc=5"
-      },
-      "brand": "Universal Studios Singapore",
-      "expires_at": "2027-10-25",
-      "upcoming": true,
-      "starts_at": "2027-10-23",
-      "first_seen": "2026-10-23"
-    },
-    {
-      "id": "smeg-appliances-are-going-at-up-to-50-off-at-harvey-norman-s",
-      "title": "SMEG Appliances Are Going At Up To 50% Off At Harvey Norman’s Carpark Sale From 18–20 September - MoneyDigest",
-      "store": "Harvey Norman",
-      "categories": [
-        "home"
-      ],
-      "icon": "🏠",
-      "badges": [
-        {
-          "type": "new",
-          "label": "HARVEY NORMAN"
-        },
-        {
-          "type": "discount",
-          "label": "50% OFF"
-        }
-      ],
-      "access": {
-        "type": "app",
-        "label": "App or membership may be needed"
-      },
-      "desc": "SMEG Appliances Are Going At Up To 50% Off At Harvey Norman’s Carpark Sale From 18–20 September MoneyDigest",
-      "expiry": "Ends 20 Sep",
-      "heat": 90,
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMC1Oa3V6NFJndVdHRkxIQXdKdGRIMWNlQk4tOVBOY1RBOWpyazA2amxyZzk5WGw1bzNRbTc4UmRIQnd2OWJqRG93RDRoRUQ2Z1VTeGM0TUo0ZEkySjZyVUN3RE1GcEdVLVc5ajBsUU1FcUhnOXh6ZkYxR0dKNTZXWVo0VGlBZUl6alF0SEt3V21hek5vNzJlc1hMYXl2T0NHeEozZlY2OXoyMFA0MlJSOWs0aktyV0R6ZDBsa1hR?oc=5",
-      "source": {
-        "name": "MoneyDigest",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMC1Oa3V6NFJndVdHRkxIQXdKdGRIMWNlQk4tOVBOY1RBOWpyazA2amxyZzk5WGw1bzNRbTc4UmRIQnd2OWJqRG93RDRoRUQ2Z1VTeGM0TUo0ZEkySjZyVUN3RE1GcEdVLVc5ajBsUU1FcUhnOXh6ZkYxR0dKNTZXWVo0VGlBZUl6alF0SEt3V21hek5vNzJlc1hMYXl2T0NHeEozZlY2OXoyMFA0MlJSOWs0aktyV0R6ZDBsa1hR?oc=5"
-      },
-      "brand": "Harvey Norman",
-      "expires_at": "2027-09-20",
-      "upcoming": true,
-      "starts_at": "2027-09-18",
-      "first_seen": "2026-09-17"
+      "starts_at": "",
+      "image": "images/deals/sothys-july-skincare.jpg"
     },
     {
       "id": "bestdenki-jackpot",
@@ -784,8 +268,7 @@
       "first_seen": "2026-07-05",
       "expires_at": "2027-07-10",
       "upcoming": false,
-      "starts_at": "",
-      "status": "claimed"
+      "starts_at": ""
     },
     {
       "id": "gaincity-jul-voucher",
@@ -851,8 +334,7 @@
       "expires_at": "2027-07-31",
       "upcoming": false,
       "starts_at": "",
-      "image": "images/deals/challenger-ms365.jpg",
-      "status": "claimed"
+      "image": "images/deals/challenger-ms365.jpg"
     },
     {
       "id": "courts-get7",
@@ -951,7 +433,8 @@
       "first_seen": "2026-07-05",
       "expires_at": "2027-07-09",
       "upcoming": false,
-      "starts_at": "2026-07-06"
+      "starts_at": "2026-07-06",
+      "image": "images/deals/4fingers-fried-chicken-day.jpg"
     },
     {
       "id": "breadtalk-26th-anniversary",
@@ -1016,7 +499,8 @@
       "first_seen": "2026-07-05",
       "expires_at": "2027-07-31",
       "upcoming": false,
-      "starts_at": ""
+      "starts_at": "",
+      "image": "images/deals/swensens-saf-sundae.jpg"
     },
     {
       "id": "euyansang-online-jul",
@@ -1049,7 +533,8 @@
       "first_seen": "2026-07-05",
       "expires_at": "2027-07-08",
       "upcoming": false,
-      "starts_at": "2026-07-02"
+      "starts_at": "2026-07-02",
+      "image": "images/deals/euyansang-online-jul.jpg"
     },
     {
       "id": "bestdenki-oppo-x9s",
@@ -1081,7 +566,8 @@
       "first_seen": "2026-07-05",
       "expires_at": "2027-07-31",
       "upcoming": false,
-      "starts_at": ""
+      "starts_at": "",
+      "image": "images/deals/bestdenki-oppo-x9s.jpg"
     },
     {
       "id": "yellowribbon-hellokitty-plush",
@@ -1113,7 +599,8 @@
       "first_seen": "2026-07-05",
       "expires_at": "2027-07-31",
       "upcoming": false,
-      "starts_at": ""
+      "starts_at": "",
+      "image": "images/deals/yellowribbon-hellokitty-plush.jpg"
     },
     {
       "id": "giant-durian-buffet",
@@ -1146,7 +633,7 @@
       "expires_at": "2027-07-19",
       "upcoming": true,
       "starts_at": "2026-07-18",
-      "image": "images/up-giant-durian.jpg"
+      "image": "images/deals/giant-durian-buffet.jpg"
     },
     {
       "id": "harbourfront-summer-popup",
@@ -1178,7 +665,8 @@
       "first_seen": "2026-07-05",
       "expires_at": "2027-07-26",
       "upcoming": false,
-      "starts_at": ""
+      "starts_at": "",
+      "image": "images/deals/harbourfront-summer-popup.jpg"
     },
     {
       "id": "zenyum-sonic2-50off",
@@ -1210,7 +698,8 @@
       "first_seen": "2026-07-05",
       "expires_at": "2027-07-12",
       "upcoming": false,
-      "starts_at": ""
+      "starts_at": "",
+      "image": "images/deals/zenyum-sonic2-50off.jpg"
     },
     {
       "id": "sushiro-myvillage-opening",
@@ -1341,7 +830,8 @@
       "first_seen": "2026-07-05",
       "expires_at": "2027-07-15",
       "upcoming": false,
-      "starts_at": ""
+      "starts_at": "",
+      "image": "images/deals/panasonic-grooming-10off.jpg"
     },
     {
       "id": "refash-go-green-market",
@@ -1472,7 +962,8 @@
         "url": "https://sg.everydayonsales.com/warehouse-sale/"
       },
       "first_seen": "2026-07-05",
-      "upcoming": false
+      "upcoming": false,
+      "image": "images/deals/goldlion-moving-out.jpg"
     },
     {
       "id": "moley-apparels-closing",
@@ -1504,7 +995,8 @@
         "url": "https://sg.everydayonsales.com/warehouse-sale/"
       },
       "first_seen": "2026-07-05",
-      "upcoming": false
+      "upcoming": false,
+      "image": "images/deals/moley-apparels-closing.jpg"
     }
   ]
 }
