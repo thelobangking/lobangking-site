@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-02",
+  "updated": "2027-01-02",
   "categories": [
     {
       "id": "all",
@@ -114,16 +114,12 @@
   ],
   "brands_today": [
     "4Fingers",
-    "Adidas",
+    "Amazon",
     "BEST Denki",
-    "Best Denki",
     "BreadTalk",
-    "Burger King",
-    "Chagee",
     "Challenger",
+    "Cold Storage",
     "Courts",
-    "Decathlon",
-    "Don Don Donki",
     "Eu Yan Sang",
     "FairPrice",
     "GOLDLION",
@@ -133,599 +129,63 @@
     "KFC",
     "McDonald's",
     "Moley Apparels",
-    "Muji",
-    "Nike",
     "Panasonic",
     "Popeyes",
     "Punggol GRC",
     "REFASH",
     "SUSHIRO",
+    "Sheng Siong",
     "Shihlin",
-    "Singapore Zoo",
+    "Sothys",
     "Starbucks",
-    "Subway",
     "Swensen's",
     "TANGS",
     "Toys“R”Us",
-    "Universal Studios Singapore",
-    "Watsons",
     "Yellow Ribbon",
     "Zenyum"
   ],
   "deals": [
     {
-      "id": "adidas-s-pore-11-11-sale-offers-extra-30-off-selected-styles",
-      "title": "adidas S’pore 11.11 Sale Offers Extra 30% Off Selected Styles Until 11 Nov 2026",
-      "store": "Adidas",
+      "id": "cold-storage-2-day-fortune-deals-with-abalone-1-for-1-offers",
+      "title": "Cold Storage 2-Day Fortune Deals with Abalone, 1-for-1 Offers and More till 3 Jan 2027",
+      "store": "Cold Storage",
       "categories": [
-        "fashion"
+        "food"
       ],
-      "icon": "👗",
+      "icon": "🍜",
       "badges": [
         {
           "type": "new",
-          "label": "ADIDAS"
+          "label": "COLD STORAGE"
         },
         {
           "type": "discount",
-          "label": "30% OFF"
+          "label": "1-FOR-1"
         }
       ],
       "access": {
         "type": "easy",
-        "label": "Online — see source link to claim"
+        "label": "See source for how to redeem"
       },
-      "desc": "Explore thousands of sale styles, with extra checkout savings on selected footwear and clothing",
-      "expiry": "Ends 11 Nov",
+      "desc": "Festive grocery savings and up to S$28 off with DBS/POSB cards",
+      "expiry": "Ends 3 Jan",
       "heat": 175,
-      "url": "https://singpromos.com/fashion-accessories/adidas-spore-11-11-sale-offers-extra-30-off-selected-styles-until-11-nov-2026-308879/",
+      "url": "https://singpromos.com/dining-restaurants-food/cold-storage-2-day-fortune-deals-with-abalone-1-for-1-offers-and-more-till-3-jan-2027-311967/",
       "source": {
         "name": "SINGPromos",
-        "url": "https://singpromos.com/fashion-accessories/adidas-spore-11-11-sale-offers-extra-30-off-selected-styles-until-11-nov-2026-308879/"
+        "url": "https://singpromos.com/dining-restaurants-food/cold-storage-2-day-fortune-deals-with-abalone-1-for-1-offers-and-more-till-3-jan-2027-311967/"
       },
-      "brand": "Adidas",
-      "expires_at": "2026-11-11",
+      "brand": "Cold Storage",
+      "expires_at": "2027-01-03",
       "upcoming": false,
       "starts_at": "",
-      "first_seen": "2026-11-02",
+      "first_seen": "2027-01-02",
       "spotlight": true,
-      "image": "images/deals/adidas-s-pore-11-11-sale-offers-extra-30-off-selected-styles.jpg"
+      "image": "images/deals/cold-storage-2-day-fortune-deals-with-abalone-1-for-1-offers.jpg"
     },
     {
-      "id": "nike-sg-11-11-sale-up-to-50-off-plus-extra-20-off-with-gameo",
-      "title": "Nike SG 11.11 Sale Up To 50% Off Plus Extra 20% Off With GAMEON Till 11 Nov 2026",
-      "store": "Nike",
-      "categories": [
-        "fashion"
-      ],
-      "icon": "👗",
-      "badges": [
-        {
-          "type": "new",
-          "label": "NIKE"
-        },
-        {
-          "type": "discount",
-          "label": "50% OFF"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "See source for how to redeem"
-      },
-      "desc": "Big savings on Nike sneakers, sportswear and more, with an extra 20% off eligible items.",
-      "expiry": "Ends 11 Nov",
-      "heat": 170,
-      "url": "https://singpromos.com/department-stores/nike-sg-11-11-sale-up-to-50-off-plus-extra-20-off-with-gameon-till-11-nov-2026-308873/",
-      "source": {
-        "name": "SINGPromos",
-        "url": "https://singpromos.com/department-stores/nike-sg-11-11-sale-up-to-50-off-plus-extra-20-off-with-gameon-till-11-nov-2026-308873/"
-      },
-      "brand": "Nike",
-      "expires_at": "2026-11-11",
-      "upcoming": false,
-      "starts_at": "",
-      "first_seen": "2026-11-02",
-      "image": "images/deals/nike-sg-11-11-sale-up-to-50-off-plus-extra-20-off-with-gameo.jpg"
-    },
-    {
-      "id": "kfc-s-pore-6-50-2pc-chicken-meal-monday-app-deal-on-2-nov-20",
-      "title": "KFC S’pore $6.50 2pc Chicken Meal Monday App Deal on 2 Nov 2026",
-      "store": "KFC",
-      "categories": [
-        "food"
-      ],
-      "icon": "🍜",
-      "badges": [
-        {
-          "type": "new",
-          "label": "KFC"
-        }
-      ],
-      "access": {
-        "type": "app",
-        "label": "App or membership may be needed"
-      },
-      "desc": "Enjoy two pieces of fried chicken, classic sides and a refreshing drink at a wallet-friendly price.",
-      "expiry": "Ends 2 Nov",
-      "heat": 145,
-      "url": "https://singpromos.com/dining-restaurants-food/kfc-spore-6-50-2pc-chicken-meal-monday-app-deal-on-2-nov-2026-308848/",
-      "source": {
-        "name": "SINGPromos",
-        "url": "https://singpromos.com/dining-restaurants-food/kfc-spore-6-50-2pc-chicken-meal-monday-app-deal-on-2-nov-2026-308848/"
-      },
-      "brand": "KFC",
-      "expires_at": "2026-11-02",
-      "upcoming": false,
-      "starts_at": "",
-      "first_seen": "2026-11-02",
-      "image": "images/deals/kfc-s-pore-6-50-2pc-chicken-meal-monday-app-deal-on-2-nov-20.jpg"
-    },
-    {
-      "id": "coffee-bean-sg-turkey-chicken-cranberry-mayo-wrap-weekday-br",
-      "title": "Coffee Bean SG Turkey & Chicken Cranberry Mayo Wrap Weekday Breakfast Set From 2 Nov 2026",
-      "store": "Coffee Bean",
-      "categories": [
-        "food"
-      ],
-      "icon": "🍜",
-      "badges": [
-        {
-          "type": "new",
-          "label": "NEW"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "See source for how to redeem"
-      },
-      "desc": "Get a festive wrap, salad, mini cupcake and Americano for just $6.25 per set when buying two.",
-      "expiry": "Ongoing",
-      "heat": 100,
-      "url": "https://singpromos.com/dining-restaurants-food/coffee-bean-sg-turkey-chicken-cranberry-mayo-wrap-breakfast-set-from-2-nov-2026-308843/",
-      "source": {
-        "name": "SINGPromos",
-        "url": "https://singpromos.com/dining-restaurants-food/coffee-bean-sg-turkey-chicken-cranberry-mayo-wrap-breakfast-set-from-2-nov-2026-308843/"
-      },
-      "expires_at": "",
-      "upcoming": false,
-      "starts_at": "2026-11-02",
-      "first_seen": "2026-11-02",
-      "image": "images/deals/coffee-bean-sg-turkey-chicken-cranberry-mayo-wrap-weekday-br.jpg"
-    },
-    {
-      "id": "pizza-hut-s-pore-1-for-1-melts-at-9-95-with-new-flavours-unt",
-      "title": "Pizza Hut S’pore 1-for-1 Melts at $9.95 with new flavours until 15 Nov 2026",
-      "store": "Pizza Hut",
-      "categories": [
-        "food"
-      ],
-      "icon": "🍜",
-      "badges": [
-        {
-          "type": "discount",
-          "label": "1-FOR-1"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "See source for how to redeem"
-      },
-      "desc": "Enjoy two cheesy Melts for just $9.95, including new Cheesy Otah and Korean Garlic Cream Cheese flavours.",
-      "expiry": "Ends 15 Nov",
-      "heat": 115,
-      "url": "https://singpromos.com/dining-restaurants-food/pizza-hut-spore-1-for-1-melts-at-9-95-with-new-flavours-until-15-nov-2026-308804/",
-      "source": {
-        "name": "SINGPromos",
-        "url": "https://singpromos.com/dining-restaurants-food/pizza-hut-spore-1-for-1-melts-at-9-95-with-new-flavours-until-15-nov-2026-308804/"
-      },
-      "expires_at": "2026-11-15",
-      "upcoming": false,
-      "starts_at": "",
-      "first_seen": "2026-11-01",
-      "image": "images/deals/pizza-hut-s-pore-1-for-1-melts-at-9-95-with-new-flavours-unt.jpg"
-    },
-    {
-      "id": "cimb-s-pore-offers-up-to-2-88-p-a-with-at-least-s-10-000-fre",
-      "title": "CIMB S’pore Offers Up To 2.88% p.a. With At Least S$10,000 Fresh Funds for Nov 2026",
-      "store": "CIMB",
-      "categories": [
-        "finance"
-      ],
-      "icon": "💳",
-      "badges": [
-        {
-          "type": "new",
-          "label": "NEW"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "See source for how to redeem"
-      },
-      "desc": "A S$10,000 fresh-funds top-up can unlock bonus interest across eligible CIMB savings accounts.",
-      "expiry": "Check link for dates",
-      "heat": 90,
-      "url": "https://singpromos.com/banks-credit-cards/cimb-spore-offers-up-to-2-88-p-a-with-at-least-s10000-fresh-funds-for-nov-2026-308811/",
-      "source": {
-        "name": "SINGPromos",
-        "url": "https://singpromos.com/banks-credit-cards/cimb-spore-offers-up-to-2-88-p-a-with-at-least-s10000-fresh-funds-for-nov-2026-308811/"
-      },
-      "expires_at": "",
-      "upcoming": false,
-      "starts_at": "",
-      "first_seen": "2026-11-01",
-      "image": "images/deals/cimb-s-pore-offers-up-to-2-88-p-a-with-at-least-s-10-000-fre.jpg"
-    },
-    {
-      "id": "safra-members-enjoy-1-for-1-universal-studios-singapore-tick",
-      "title": "SAFRA Members Enjoy 1-FOR-1 Universal Studios Singapore Tickets and $59 Child Tickets Till Dec 31",
-      "store": "Universal Studios Singapore",
-      "categories": [
-        "entertainment"
-      ],
-      "icon": "🎮",
-      "badges": [
-        {
-          "type": "new",
-          "label": "UNIVERSAL STUDIOS SINGAPORE"
-        },
-        {
-          "type": "discount",
-          "label": "1-FOR-1"
-        }
-      ],
-      "access": {
-        "type": "app",
-        "label": "App or membership may be needed"
-      },
-      "desc": "Your next USS outing just got cheaper with this SAFRA-exclusive deal.",
-      "expiry": "Check link for dates",
-      "heat": 110,
-      "url": "https://www.greatdeals.com.sg/2026/10/30/safra-1-for-1-uss-tickets-promo-till-december-2026",
-      "source": {
-        "name": "Great Deals Singapore",
-        "url": "https://www.greatdeals.com.sg/2026/10/30/safra-1-for-1-uss-tickets-promo-till-december-2026"
-      },
-      "brand": "Universal Studios Singapore",
-      "expires_at": "",
-      "upcoming": false,
-      "starts_at": "",
-      "first_seen": "2026-10-31",
-      "image": "images/deals/safra-members-enjoy-1-for-1-universal-studios-singapore-tick.jpg"
-    },
-    {
-      "id": "giant-s-pore-ben-jerry-s-3-for-24-50-top-nanox-1-for-1-till-",
-      "title": "Giant S’pore Ben & Jerry’s 3 for $24.50 & Top Nanox 1-for-1 Till 4 Nov 2026",
-      "store": "Giant",
-      "categories": [
-        "food"
-      ],
-      "icon": "🍜",
-      "badges": [
-        {
-          "type": "discount",
-          "label": "1-FOR-1"
-        },
-        {
-          "type": "free",
-          "label": "FREE"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "See source for how to redeem"
-      },
-      "desc": "Scoop up big savings on Ben & Jerry's ice cream, plus grocery bargains and buy 1 get 1 free deals.",
-      "expiry": "Ends 4 Nov",
-      "heat": 90,
-      "url": "https://singpromos.com/dining-restaurants-food/giant-spore-ben-jerrys-3-for-24-50-top-nanox-1-for-1-till-4-nov-2026-308743/",
-      "source": {
-        "name": "SINGPromos",
-        "url": "https://singpromos.com/dining-restaurants-food/giant-spore-ben-jerrys-3-for-24-50-top-nanox-1-for-1-till-4-nov-2026-308743/"
-      },
-      "expires_at": "2026-11-04",
-      "upcoming": false,
-      "starts_at": "",
-      "first_seen": "2026-10-31",
-      "image": "images/deals/giant-s-pore-ben-jerry-s-3-for-24-50-top-nanox-1-for-1-till-.jpg"
-    },
-    {
-      "id": "best-denki-the-grand-electrical-fair-26-27-top-electronics-d",
-      "title": "Best Denki The Grand Electrical Fair 26/27: Top electronics deals, free gifts with purchase, lucky draw, and more - The ",
-      "store": "Best Denki",
-      "categories": [
-        "electronics"
-      ],
-      "icon": "💻",
-      "badges": [
-        {
-          "type": "new",
-          "label": "BEST DENKI"
-        },
-        {
-          "type": "free",
-          "label": "FREE"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "See source for how to redeem"
-      },
-      "desc": "Best Denki The Grand Electrical Fair 26/27: Top electronics deals, free gifts with purchase, lucky draw, and more The Straits Times",
-      "expiry": "Check link for dates",
-      "heat": 90,
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUlk5VWtwdlBUTDNYS3hFWGI5QmkyNjJhV1I3ZWplVzhYVnhaUHBpay16WGEtTlNyakZCM0RFUjhPTzRNQ0sta1M4SzI5aUpWMi1nWVUxYXlEZUNmQ29mQXRwb2kyOUZqVExQRG5tUUEyR002dkpjdVZxSktKbi11NFFwcEdoWHM?oc=5",
-      "source": {
-        "name": "The Straits Times",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUlk5VWtwdlBUTDNYS3hFWGI5QmkyNjJhV1I3ZWplVzhYVnhaUHBpay16WGEtTlNyakZCM0RFUjhPTzRNQ0sta1M4SzI5aUpWMi1nWVUxYXlEZUNmQ29mQXRwb2kyOUZqVExQRG5tUUEyR002dkpjdVZxSktKbi11NFFwcEdoWHM?oc=5"
-      },
-      "brand": "Best Denki",
-      "expires_at": "",
-      "upcoming": false,
-      "starts_at": "",
-      "first_seen": "2026-10-31"
-    },
-    {
-      "id": "fairprice-ice-cream-deals-with-50-off-bulla-more-till-4-nov-",
-      "title": "FairPrice Ice Cream Deals With 50% Off Bulla & More Till 4 Nov 2026",
-      "store": "FairPrice",
-      "categories": [
-        "food"
-      ],
-      "icon": "🍜",
-      "badges": [
-        {
-          "type": "new",
-          "label": "FAIRPRICE"
-        },
-        {
-          "type": "discount",
-          "label": "50% OFF"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "See source for how to redeem"
-      },
-      "desc": "Enjoy 50% off Bulla ice cream, plus sweet savings on Häagen-Dazs, Ben & Jerry's and frozen snacks.",
-      "expiry": "Ends 4 Nov",
-      "heat": 125,
-      "url": "https://singpromos.com/dining-restaurants-food/fairprice-ice-cream-deals-with-50-off-bulla-more-till-4-nov-2026-308714/",
-      "source": {
-        "name": "SINGPromos",
-        "url": "https://singpromos.com/dining-restaurants-food/fairprice-ice-cream-deals-with-50-off-bulla-more-till-4-nov-2026-308714/"
-      },
-      "brand": "FairPrice",
-      "expires_at": "2026-11-04",
-      "upcoming": false,
-      "starts_at": "",
-      "first_seen": "2026-10-30",
-      "image": "images/deals/fairprice-ice-cream-deals-with-50-off-bulla-more-till-4-nov-.jpg"
-    },
-    {
-      "id": "burger-king-singapore-app-deals-2-for-s-6-61-off-guide-2026-",
-      "title": "Burger King Singapore — App Deals, 2-for-S$6 & 61% Off Guide (2026) - www.misslobang.com",
-      "store": "Burger King",
-      "categories": [
-        "food"
-      ],
-      "icon": "🍜",
-      "badges": [
-        {
-          "type": "new",
-          "label": "BURGER KING"
-        },
-        {
-          "type": "discount",
-          "label": "61% OFF"
-        }
-      ],
-      "access": {
-        "type": "app",
-        "label": "App or membership may be needed"
-      },
-      "desc": "Burger King Singapore — App Deals, 2-for-S$6 & 61% Off Guide (2026) www.misslobang.com",
-      "expiry": "Check link for dates",
-      "heat": 90,
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOYlVRcHcyTnNHR3VvdGdCMXg2eGVMakI0aU1ldXlOdmU4NVpPUXBhb01uYzJ4WHkyRGpsaUxlMy0wN3JvZ2oxQWZ5Tk1ZdzNKSy1TYlM4eWluaU1MTnVjQXVXLWxhTmVHS21nbFJleHYzeVJDc2JOQXJ1WlotR213VURKOA?oc=5",
-      "source": {
-        "name": "www.misslobang.com",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOYlVRcHcyTnNHR3VvdGdCMXg2eGVMakI0aU1ldXlOdmU4NVpPUXBhb01uYzJ4WHkyRGpsaUxlMy0wN3JvZ2oxQWZ5Tk1ZdzNKSy1TYlM4eWluaU1MTnVjQXVXLWxhTmVHS21nbFJleHYzeVJDc2JOQXJ1WlotR213VURKOA?oc=5"
-      },
-      "brand": "Burger King",
-      "expires_at": "",
-      "upcoming": false,
-      "starts_at": "",
-      "first_seen": "2026-10-26"
-    },
-    {
-      "id": "gain-city-s-go-green-campaign-offers-up-to-1k-off-on-applian",
-      "title": "Gain City’s Go Green campaign offers up to $1k off on appliances with trade-ins, free weekend repairs - The Straits Time",
-      "store": "Gain City",
-      "categories": [
-        "home"
-      ],
-      "icon": "🏠",
-      "badges": [
-        {
-          "type": "new",
-          "label": "GAIN CITY"
-        },
-        {
-          "type": "free",
-          "label": "FREE"
-        }
-      ],
-      "access": {
-        "type": "app",
-        "label": "App or membership may be needed"
-      },
-      "desc": "Gain City’s Go Green campaign offers up to $1k off on appliances with trade-ins, free weekend repairs The Straits Times",
-      "expiry": "Check link for dates",
-      "heat": 90,
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNeWJUYlNxeWI3SmRabHZ4Nk54R21GTER6LW8zZU80SlZfcXd1V2d1SXFJWVpmV200QThibTZxUThqRVRpRklWVDdlczBUNUdLQktWQlRsSVZRbEstSkJQNDF3aWM4ZEVhLUFLMExJOS0yUjhTZmdGUjVMdC1CTjdtMEE3Zkp3LS1oTVdIR0QxbU8tQmNGS2lPRXhPNEY4V3RzdFVzNUtIWVg4ZnBsejdjU2dONGhpLURXekFiTFRjckg3amhpQTFOdXV1TXU?oc=5",
-      "source": {
-        "name": "The Straits Times",
-        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNeWJUYlNxeWI3SmRabHZ4Nk54R21GTER6LW8zZU80SlZfcXd1V2d1SXFJWVpmV200QThibTZxUThqRVRpRklWVDdlczBUNUdLQktWQlRsSVZRbEstSkJQNDF3aWM4ZEVhLUFLMExJOS0yUjhTZmdGUjVMdC1CTjdtMEE3Zkp3LS1oTVdIR0QxbU8tQmNGS2lPRXhPNEY4V3RzdFVzNUtIWVg4ZnBsejdjU2dONGhpLURXekFiTFRjckg3amhpQTFOdXV1TXU?oc=5"
-      },
-      "brand": "Gain City",
-      "expires_at": "",
-      "upcoming": false,
-      "starts_at": "",
-      "first_seen": "2026-10-23"
-    },
-    {
-      "id": "watsons-gnc-clearance-sale-2-for-50-off-3-for-60-off-online-",
-      "title": "Watsons GNC Clearance Sale: 2 for 50% Off, 3 for 60% Off Online, to 31 Dec 2026 - https://www.misslobang.com/",
-      "store": "Watsons",
-      "categories": [
-        "fashion"
-      ],
-      "icon": "👗",
-      "badges": [
-        {
-          "type": "new",
-          "label": "WATSONS"
-        },
-        {
-          "type": "discount",
-          "label": "50% OFF"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "Online — see source link to claim"
-      },
-      "desc": "Watsons GNC Clearance Sale: 2 for 50% Off, 3 for 60% Off Online, to 31 Dec 2026 https://www.misslobang.com/",
-      "expiry": "Ends 31 Dec",
-      "heat": 90,
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRmdxaVNpYl9wUG9hSkx6SklDLTRmRnlSaHpETVgzVnZrRXV2TzlHcHlSZkxIRW1xSjdzMHJPMHEySE9SOXQ5MmdCTDRLMkhCbTZ1X0ZLanFxUWIzVjZqRTQ1U3FhTkUxWW1TWkhQUmhaSklkaXZrNHlSanV2ODg4bW5HRWdzWjR6ZURndE1JTUp5UQ?oc=5",
-      "source": {
-        "name": "https://www.misslobang.com/",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRmdxaVNpYl9wUG9hSkx6SklDLTRmRnlSaHpETVgzVnZrRXV2TzlHcHlSZkxIRW1xSjdzMHJPMHEySE9SOXQ5MmdCTDRLMkhCbTZ1X0ZLanFxUWIzVjZqRTQ1U3FhTkUxWW1TWkhQUmhaSklkaXZrNHlSanV2ODg4bW5HRWdzWjR6ZURndE1JTUp5UQ?oc=5"
-      },
-      "brand": "Watsons",
-      "expires_at": "2026-12-31",
-      "upcoming": false,
-      "starts_at": "",
-      "first_seen": "2026-10-21"
-    },
-    {
-      "id": "kids-enter-free-promo-at-singapore-zoo-rainforest-wild-adven",
-      "title": "Kids Enter Free Promo At Singapore Zoo & Rainforest Wild Adventure For Children's Day 2026 - Little Day Out",
-      "store": "Singapore Zoo",
-      "categories": [
-        "entertainment"
-      ],
-      "icon": "🎮",
-      "badges": [
-        {
-          "type": "new",
-          "label": "SINGAPORE ZOO"
-        },
-        {
-          "type": "free",
-          "label": "FREE"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "See source for how to redeem"
-      },
-      "desc": "Kids Enter Free Promo At Singapore Zoo & Rainforest Wild Adventure For Children's Day 2026 Little Day Out",
-      "expiry": "Check link for dates",
-      "heat": 90,
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMERlTHBGNElBOExBTmZOcTVFQWw1ckRHRHk2UnNKNmZlQk9GLTdlSGRXWmdvVmI3TE9fZEw4R0p3RWx4amNkMzZGVVNQOVpxVVFCQ1prV3V3a3FmX0F1TkJxaUdjR0dSbi1lTWE5ME9LRWx5WWhfZWF4OXZ6cmVMemZ0UTFxZjBsRHViZTFxdk1SR3o0Nm1rSHZDSllicTFC?oc=5",
-      "source": {
-        "name": "Little Day Out",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMERlTHBGNElBOExBTmZOcTVFQWw1ckRHRHk2UnNKNmZlQk9GLTdlSGRXWmdvVmI3TE9fZEw4R0p3RWx4amNkMzZGVVNQOVpxVVFCQ1prV3V3a3FmX0F1TkJxaUdjR0dSbi1lTWE5ME9LRWx5WWhfZWF4OXZ6cmVMemZ0UTFxZjBsRHViZTFxdk1SR3o0Nm1rSHZDSllicTFC?oc=5"
-      },
-      "brand": "Singapore Zoo",
-      "expires_at": "",
-      "upcoming": false,
-      "starts_at": "",
-      "first_seen": "2026-09-30"
-    },
-    {
-      "id": "kids-get-to-build-their-own-meal-at-mcdonald-s-this-children",
-      "title": "Kids Get To Build Their Own Meal At McDonald’s This Children’s Day (+ Free Vanilla Cone!) - Sassy Mama Singapore",
-      "store": "McDonald's",
-      "categories": [
-        "food"
-      ],
-      "icon": "🍜",
-      "badges": [
-        {
-          "type": "new",
-          "label": "MCDONALD'S"
-        },
-        {
-          "type": "free",
-          "label": "FREE"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "See source for how to redeem"
-      },
-      "desc": "Kids Get To Build Their Own Meal At McDonald’s This Children’s Day (+ Free Vanilla Cone!) Sassy Mama Singapore",
-      "expiry": "Check link for dates",
-      "heat": 90,
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9IRUx0ZGl1V0VoVGZieUpkX2J4N1ZULUF5NVZkOU1TbTBjSl9KdTF6Rldicy1sX1FjN0lBOHdUeS1HbnJnME01M253NHhRTWJ5YTZwakt5UTJYc2xEdDI3R2pB?oc=5",
-      "source": {
-        "name": "Sassy Mama Singapore",
-        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9IRUx0ZGl1V0VoVGZieUpkX2J4N1ZULUF5NVZkOU1TbTBjSl9KdTF6Rldicy1sX1FjN0lBOHdUeS1HbnJnME01M253NHhRTWJ5YTZwakt5UTJYc2xEdDI3R2pB?oc=5"
-      },
-      "brand": "McDonald's",
-      "expires_at": "",
-      "upcoming": false,
-      "starts_at": "",
-      "first_seen": "2026-09-29"
-    },
-    {
-      "id": "8-best-bubble-tea-deals-promos-in-singapore-2026-beutea-s-50",
-      "title": "8 Best Bubble Tea Deals & Promos in Singapore (2026): Beutea's 50% Off Plus 1-for-1 Sign-Up Pack, CHAGEE's 15% Off Every",
-      "store": "Chagee",
-      "categories": [
-        "food"
-      ],
-      "icon": "🍜",
-      "badges": [
-        {
-          "type": "new",
-          "label": "CHAGEE"
-        },
-        {
-          "type": "discount",
-          "label": "1-FOR-1"
-        },
-        {
-          "type": "discount",
-          "label": "50% OFF"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "See source for how to redeem"
-      },
-      "desc": "8 Best Bubble Tea Deals & Promos in Singapore (2026): Beutea's 50% Off Plus 1-for-1 Sign-Up Pack, CHAGEE's 15% Off Every Wednesday, and the Cheapest Cup at S$1.50 www.misslobang.com",
-      "expiry": "Check link for dates",
-      "heat": 90,
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1QS1o2YXhzZW8taVo2dDFtR2d3WGNtNHlIMUJ1RDhZNWdJenNfcEtCSzRhVGZ2MkhKZXpYNXM3aUlYcFZrTm00OGRQZm81cmVtWUpqRDVoYmJHZElhLXRYSWRhSXBKNDJKZ092bWJRdEYwSEUwUm1ocDVTQQ?oc=5",
-      "source": {
-        "name": "www.misslobang.com",
-        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1QS1o2YXhzZW8taVo2dDFtR2d3WGNtNHlIMUJ1RDhZNWdJenNfcEtCSzRhVGZ2MkhKZXpYNXM3aUlYcFZrTm00OGRQZm81cmVtWUpqRDVoYmJHZElhLXRYSWRhSXBKNDJKZ092bWJRdEYwSEUwUm1ocDVTQQ?oc=5"
-      },
-      "brand": "Chagee",
-      "expires_at": "",
-      "upcoming": false,
-      "starts_at": "",
-      "first_seen": "2026-09-27"
-    },
-    {
-      "id": "starbucks-singapore-is-offering-1-for-1-on-all-venti-sized-d",
-      "title": "Starbucks Singapore Is Offering 1-FOR-1 On All Venti-Sized Drinks From September 21 to 24 - Great Deals Singapore",
+      "id": "starbucks-s-pore-shopee-1-for-1-venti-drinks-from-4-25-each-",
+      "title": "Starbucks S’pore Shopee 1-for-1 Venti Drinks from $4.25 Each & More Deals from 1 Jan 2027",
       "store": "Starbucks",
       "categories": [
         "food"
@@ -745,24 +205,390 @@
         "type": "easy",
         "label": "See source for how to redeem"
       },
-      "desc": "Starbucks Singapore Is Offering 1-FOR-1 On All Venti-Sized Drinks From September 21 to 24 Great Deals Singapore",
+      "desc": "Save up to 50%, grab a Tall Latte with a sandwich or cake from $10.90, or get $12 for $10",
+      "expiry": "Ongoing",
+      "heat": 165,
+      "url": "https://singpromos.com/dining-restaurants-food/starbucks-spore-shopee-1-for-1-venti-drinks-from-4-25-each-more-deals-from-1-jan-2027-311951/",
+      "source": {
+        "name": "SINGPromos",
+        "url": "https://singpromos.com/dining-restaurants-food/starbucks-spore-shopee-1-for-1-venti-drinks-from-4-25-each-more-deals-from-1-jan-2027-311951/"
+      },
+      "brand": "Starbucks",
+      "expires_at": "",
+      "upcoming": false,
+      "starts_at": "2027-01-01",
+      "first_seen": "2027-01-02",
+      "image": "images/deals/starbucks-s-pore-shopee-1-for-1-venti-drinks-from-4-25-each-.jpg"
+    },
+    {
+      "id": "starbucks-s-pore-fortune-cat-bearista-coin-bank-and-drink-vo",
+      "title": "Starbucks S’pore Fortune Cat Bearista Coin Bank and Drink Vouchers at $56.90 from 6 Jan 2027",
+      "store": "Starbucks",
+      "categories": [
+        "food"
+      ],
+      "icon": "🍜",
+      "badges": [
+        {
+          "type": "new",
+          "label": "STARBUCKS"
+        }
+      ],
+      "access": {
+        "type": "easy",
+        "label": "See source for how to redeem"
+      },
+      "desc": "Ring in the New Year with an adorable lucky collectible and three beverage vouchers",
+      "expiry": "Ongoing",
+      "heat": 150,
+      "url": "https://singpromos.com/dining-restaurants-food/starbucks-spore-fortune-cat-bearista-coin-bank-and-drink-vouchers-at-56-90-from-6-jan-2027-311946/",
+      "source": {
+        "name": "SINGPromos",
+        "url": "https://singpromos.com/dining-restaurants-food/starbucks-spore-fortune-cat-bearista-coin-bank-and-drink-vouchers-at-56-90-from-6-jan-2027-311946/"
+      },
+      "brand": "Starbucks",
+      "expires_at": "",
+      "upcoming": true,
+      "starts_at": "2027-01-06",
+      "first_seen": "2027-01-02",
+      "image": "images/deals/starbucks-s-pore-fortune-cat-bearista-coin-bank-and-drink-vo.jpg"
+    },
+    {
+      "id": "kfc-s-pore-dine-in-takeaway-delivery-deals-till-31-dec-2027",
+      "title": "KFC S’pore Dine-In, Takeaway & Delivery Deals Till 31 Dec 2027",
+      "store": "KFC",
+      "categories": [
+        "food"
+      ],
+      "icon": "🍜",
+      "badges": [
+        {
+          "type": "new",
+          "label": "KFC"
+        }
+      ],
+      "access": {
+        "type": "easy",
+        "label": "See source for how to redeem"
+      },
+      "desc": "Freebies with spends from $6, plus free delivery on orders of $50 or more",
+      "expiry": "Ends 31 Dec",
+      "heat": 140,
+      "url": "https://singpromos.com/dining-restaurants-food/kfc-spore-dine-in-takeaway-delivery-deals-till-31-dec-2027-311886/",
+      "source": {
+        "name": "SINGPromos",
+        "url": "https://singpromos.com/dining-restaurants-food/kfc-spore-dine-in-takeaway-delivery-deals-till-31-dec-2027-311886/"
+      },
+      "brand": "KFC",
+      "expires_at": "2027-12-31",
+      "upcoming": false,
+      "starts_at": "",
+      "first_seen": "2027-01-02",
+      "image": "images/deals/kfc-s-pore-dine-in-takeaway-delivery-deals-till-31-dec-2027.jpg"
+    },
+    {
+      "id": "sheng-siong-3-day-specials-with-53-off-milo-51-off-ferrero-m",
+      "title": "Sheng Siong 3-Day Specials with 53% off Milo, 51% off Ferrero & More till 3 Jan 2027",
+      "store": "Sheng Siong",
+      "categories": [
+        "food"
+      ],
+      "icon": "🍜",
+      "badges": [
+        {
+          "type": "new",
+          "label": "SHENG SIONG"
+        },
+        {
+          "type": "discount",
+          "label": "1-FOR-1"
+        },
+        {
+          "type": "discount",
+          "label": "53% OFF"
+        }
+      ],
+      "access": {
+        "type": "easy",
+        "label": "See source for how to redeem"
+      },
+      "desc": "Save on abalone, Hokkaido scallops and salmon, plus separate 1-for-1 deals till 4 Jan",
+      "expiry": "Ends 3 Jan",
+      "heat": 135,
+      "url": "https://singpromos.com/dining-restaurants-food/sheng-siong-3-day-specials-with-53-off-milo-51-off-ferrero-more-till-3-jan-2027-311858/",
+      "source": {
+        "name": "SINGPromos",
+        "url": "https://singpromos.com/dining-restaurants-food/sheng-siong-3-day-specials-with-53-off-milo-51-off-ferrero-more-till-3-jan-2027-311858/"
+      },
+      "brand": "Sheng Siong",
+      "expires_at": "2027-01-03",
+      "upcoming": false,
+      "starts_at": "",
+      "first_seen": "2027-01-02",
+      "image": "images/deals/sheng-siong-3-day-specials-with-53-off-milo-51-off-ferrero-m.jpg"
+    },
+    {
+      "id": "texas-chicken-s-pore-offers-1-for-1-fried-chicken-at-just-4-",
+      "title": "Texas Chicken S’pore offers 1-for-1 fried chicken at just $4.90 from 4-8 January 2027",
+      "store": "Texas Chicken",
+      "categories": [
+        "food"
+      ],
+      "icon": "🍜",
+      "badges": [
+        {
+          "type": "discount",
+          "label": "1-FOR-1"
+        }
+      ],
+      "access": {
+        "type": "easy",
+        "label": "See source for how to redeem"
+      },
+      "desc": "Double the crispy, juicy goodness for five days only",
+      "expiry": "Ends 8 Jan",
+      "heat": 110,
+      "url": "https://singpromos.com/dining-restaurants-food/texas-chicken-spore-offers-1-for-1-fried-chicken-at-just-4-90-from-4-8-january-2027-311915/",
+      "source": {
+        "name": "SINGPromos",
+        "url": "https://singpromos.com/dining-restaurants-food/texas-chicken-spore-offers-1-for-1-fried-chicken-at-just-4-90-from-4-8-january-2027-311915/"
+      },
+      "expires_at": "2027-01-08",
+      "upcoming": true,
+      "starts_at": "2027-01-04",
+      "first_seen": "2027-01-02",
+      "image": "images/deals/texas-chicken-s-pore-offers-1-for-1-fried-chicken-at-just-4-.jpg"
+    },
+    {
+      "id": "hotels-com-s-pore-x-trust-bank-enjoy-8-off-hotel-stays-world",
+      "title": "Hotels.com S’pore x Trust Bank Enjoy 8% Off Hotel Stays Worldwide till 31 Dec 2027",
+      "store": "Hotels.com",
+      "categories": [
+        "travel"
+      ],
+      "icon": "✈️",
+      "badges": [
+        {
+          "type": "discount",
+          "label": "8% OFF"
+        }
+      ],
+      "access": {
+        "type": "easy",
+        "label": "See source for how to redeem"
+      },
+      "desc": "Stays up till 30 June 2028",
+      "expiry": "Ends 31 Dec",
+      "heat": 105,
+      "url": "https://singpromos.com/vacations/hotels-com-spore-x-trust-bank-enjoy-8-off-hotel-stays-worldwide-till-31-dec-2027-311913/",
+      "source": {
+        "name": "SINGPromos",
+        "url": "https://singpromos.com/vacations/hotels-com-spore-x-trust-bank-enjoy-8-off-hotel-stays-worldwide-till-31-dec-2027-311913/"
+      },
+      "expires_at": "2027-12-31",
+      "upcoming": false,
+      "starts_at": "",
+      "first_seen": "2027-01-02",
+      "image": "images/deals/hotels-com-s-pore-x-trust-bank-enjoy-8-off-hotel-stays-world.jpg"
+    },
+    {
+      "id": "starbucks-launching-cny-inspired-fortune-cat-bearista-coin-b",
+      "title": "Starbucks Launching CNY-Inspired Fortune Cat Bearista Coin Bank With Drink Vouchers From Jan 6",
+      "store": "Starbucks",
+      "categories": [
+        "finance"
+      ],
+      "icon": "💳",
+      "badges": [
+        {
+          "type": "new",
+          "label": "STARBUCKS"
+        }
+      ],
+      "access": {
+        "type": "easy",
+        "label": "See source for how to redeem"
+      },
+      "desc": "Your coffee fund just got a cuter home.",
       "expiry": "Check link for dates",
-      "heat": 90,
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPakxBRnFVT013MHF3ektVUEhaTWFWVVo1NWZtT0lET1g0RHp3VU8tRXNQQkk1TmdrcmNPT1JaREprNDBpVWVoSTl0NFI2M2tHTU5ONk1jSUhmN283Y3hfamVOLVBnOXE0ZF81Y0Nic1dWTi1QQXFpNWk3Mzk4OFZXQVRQV2Z0ZXZYN1pqMEpXZm1HOEhu?oc=5",
+      "heat": 100,
+      "url": "https://www.greatdeals.com.sg/2027/01/02/starbucks-fortune-cat-bearista-coin-bank-promo-jan-2026",
       "source": {
         "name": "Great Deals Singapore",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPakxBRnFVT013MHF3ektVUEhaTWFWVVo1NWZtT0lET1g0RHp3VU8tRXNQQkk1TmdrcmNPT1JaREprNDBpVWVoSTl0NFI2M2tHTU5ONk1jSUhmN283Y3hfamVOLVBnOXE0ZF81Y0Nic1dWTi1QQXFpNWk3Mzk4OFZXQVRQV2Z0ZXZYN1pqMEpXZm1HOEhu?oc=5"
+        "url": "https://www.greatdeals.com.sg/2027/01/02/starbucks-fortune-cat-bearista-coin-bank-promo-jan-2026"
       },
       "brand": "Starbucks",
       "expires_at": "",
       "upcoming": false,
       "starts_at": "",
-      "first_seen": "2026-09-20"
+      "first_seen": "2027-01-02",
+      "image": "images/deals/starbucks-launching-cny-inspired-fortune-cat-bearista-coin-b.jpg"
     },
     {
-      "id": "decathlon-singapore-hosting-second-hand-bike-festival-with-r",
-      "title": "Decathlon Singapore hosting second-hand bike festival with refurbished bikes up to 80% off - CNA Lifestyle",
-      "store": "Decathlon",
+      "id": "expedia-s-pore-trust-bank-promo-codes-valid-up-to-dec-2027",
+      "title": "Expedia S’pore Trust Bank Promo Codes valid up to Dec 2027",
+      "store": "Expedia",
+      "categories": [
+        "finance"
+      ],
+      "icon": "💳",
+      "badges": [
+        {
+          "type": "code",
+          "label": "PROMO CODE"
+        }
+      ],
+      "access": {
+        "type": "easy",
+        "label": "Online — see source link to claim"
+      },
+      "desc": "For stays up to June 2028",
+      "expiry": "Check link for dates",
+      "heat": 95,
+      "url": "https://singpromos.com/vacations/expedia-spore-trust-bank-promo-codes-valid-up-to-dec-2027-311924/",
+      "source": {
+        "name": "SINGPromos",
+        "url": "https://singpromos.com/vacations/expedia-spore-trust-bank-promo-codes-valid-up-to-dec-2027-311924/"
+      },
+      "expires_at": "",
+      "upcoming": false,
+      "starts_at": "",
+      "first_seen": "2027-01-02",
+      "image": "images/deals/expedia-s-pore-trust-bank-promo-codes-valid-up-to-dec-2027.jpg"
+    },
+    {
+      "id": "mcdonald-s-singapore-is-launching-a-new-coriander-sauce-on-j",
+      "title": "McDonald’s Singapore Is Launching a New Coriander Sauce on Jan 7, and It Might Divide Diners",
+      "store": "McDonald's",
+      "categories": [
+        "food"
+      ],
+      "icon": "🍜",
+      "badges": [
+        {
+          "type": "new",
+          "label": "MCDONALD'S"
+        }
+      ],
+      "access": {
+        "type": "easy",
+        "label": "See source for how to redeem"
+      },
+      "desc": "The love-it-or-hate-it herb takes centre stage.",
+      "expiry": "Check link for dates",
+      "heat": 90,
+      "url": "https://www.greatdeals.com.sg/2027/01/01/mcdonalds-coriander-sauce-launch-jan-2027",
+      "source": {
+        "name": "Great Deals Singapore",
+        "url": "https://www.greatdeals.com.sg/2027/01/01/mcdonalds-coriander-sauce-launch-jan-2027"
+      },
+      "brand": "McDonald's",
+      "expires_at": "",
+      "upcoming": false,
+      "starts_at": "",
+      "first_seen": "2027-01-02",
+      "image": "images/deals/mcdonald-s-singapore-is-launching-a-new-coriander-sauce-on-j.jpg"
+    },
+    {
+      "id": "longbridge-promotion-get-up-to-s-515-in-rewards-including-ex",
+      "title": "Longbridge Promotion: Get up to S$515 in rewards including exclusive S$80 FairPrice voucher, Anthropic and Google shares",
+      "store": "FairPrice",
+      "categories": [
+        "food"
+      ],
+      "icon": "🍜",
+      "badges": [
+        {
+          "type": "new",
+          "label": "FAIRPRICE"
+        }
+      ],
+      "access": {
+        "type": "app",
+        "label": "App or membership may be needed"
+      },
+      "desc": "Longbridge Promotion: Get up to S$515 in rewards including exclusive S$80 FairPrice voucher, Anthropic and Google shares Beansprout",
+      "expiry": "Check link for dates",
+      "heat": 80,
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBFdWdKMEVEdjgyVFNqWEZkb0FiRkl2STQ5bGxhWHIyYVIzR3VOekJMaDBrZnE5RWoyb2RadHdqZGFzdlF5aF9RUkYyaXdPelZ1emxYNEpqdkJ4NzA?oc=5",
+      "source": {
+        "name": "Beansprout",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBFdWdKMEVEdjgyVFNqWEZkb0FiRkl2STQ5bGxhWHIyYVIzR3VOekJMaDBrZnE5RWoyb2RadHdqZGFzdlF5aF9RUkYyaXdPelZ1emxYNEpqdkJ4NzA?oc=5"
+      },
+      "brand": "FairPrice",
+      "expires_at": "",
+      "upcoming": false,
+      "starts_at": "",
+      "first_seen": "2027-01-02"
+    },
+    {
+      "id": "sheng-siong-chas-discount-extended-into-2027-grocery-trade-n",
+      "title": "Sheng Siong CHAS discount extended into 2027 - Grocery Trade News",
+      "store": "Sheng Siong",
+      "categories": [
+        "food"
+      ],
+      "icon": "🍜",
+      "badges": [
+        {
+          "type": "new",
+          "label": "SHENG SIONG"
+        }
+      ],
+      "access": {
+        "type": "easy",
+        "label": "See source for how to redeem"
+      },
+      "desc": "Sheng Siong CHAS discount extended into 2027 Grocery Trade News",
+      "expiry": "Check link for dates",
+      "heat": 75,
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9MS0RkczFfbjVTN2hzQ19EOUMzeVFsbG5ZQjA4dXdRdGlHVklhYk5sRVBzaHpJYVhOQ3pjYmxyM2lROE10aUxXRXV1VmVHNWpCZWtrci1rVUJNS1ZNUWN4X2dwTmFvamVqYXNucUxvRDJSQQ?oc=5",
+      "source": {
+        "name": "Grocery Trade News",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9MS0RkczFfbjVTN2hzQ19EOUMzeVFsbG5ZQjA4dXdRdGlHVklhYk5sRVBzaHpJYVhOQ3pjYmxyM2lROE10aUxXRXV1VmVHNWpCZWtrci1rVUJNS1ZNUWN4X2dwTmFvamVqYXNucUxvRDJSQQ?oc=5"
+      },
+      "brand": "Sheng Siong",
+      "expires_at": "",
+      "upcoming": false,
+      "starts_at": "",
+      "first_seen": "2027-01-02"
+    },
+    {
+      "id": "7-eleven-singapore-launches-wall-s-roasted-corn-ice-cream-th",
+      "title": "7-Eleven Singapore Launches Wall’s Roasted Corn Ice Cream That Looks Just Like Grilled Corn on the Cob",
+      "store": "7-Eleven",
+      "categories": [
+        "food"
+      ],
+      "icon": "🍜",
+      "badges": [
+        {
+          "type": "new",
+          "label": "NEW"
+        }
+      ],
+      "access": {
+        "type": "easy",
+        "label": "See source for how to redeem"
+      },
+      "desc": "Not quite the vegetable serving you were expecting.",
+      "expiry": "Check link for dates",
+      "heat": 65,
+      "url": "https://www.greatdeals.com.sg/2027/01/02/7-eleven-walls-roasted-corn-ice-cream",
+      "source": {
+        "name": "Great Deals Singapore",
+        "url": "https://www.greatdeals.com.sg/2027/01/02/7-eleven-walls-roasted-corn-ice-cream"
+      },
+      "expires_at": "",
+      "upcoming": false,
+      "starts_at": "",
+      "first_seen": "2027-01-02",
+      "image": "images/deals/7-eleven-singapore-launches-wall-s-roasted-corn-ice-cream-th.jpg"
+    },
+    {
+      "id": "gardens-by-the-bay-s-15-wonder-pass-lets-you-visit-flower-do",
+      "title": "Gardens by the Bay’s $15 Wonder Pass Lets You Visit Flower Dome as Often as You Like Till May 31",
+      "store": "Gardens by the Bay’s",
       "categories": [
         "entertainment"
       ],
@@ -770,35 +596,31 @@
       "badges": [
         {
           "type": "new",
-          "label": "DECATHLON"
-        },
-        {
-          "type": "discount",
-          "label": "80% OFF"
+          "label": "NEW"
         }
       ],
       "access": {
         "type": "easy",
         "label": "See source for how to redeem"
       },
-      "desc": "Decathlon Singapore hosting second-hand bike festival with refurbished bikes up to 80% off CNA Lifestyle",
+      "desc": "From cherry blossoms to colourful tulips, all with one pass.",
       "expiry": "Check link for dates",
-      "heat": 90,
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNaDR5cElCdU1qc3EzSWZnMGtMMkpxVVlQRUxiX0FYSW5Sa2pTU0lkLUhYVUpnN0E0aDVicUxuSHVBTGJDTmNUejU0WUlvSzlTdnoyS3RoN3JRSkoxT1gyTHBLNzNNdVFhNzlhd1hXd3RELW1mT1RmMm9qb09FU3FUYXItVFBRT1ZHYzRNNA?oc=5",
+      "heat": 55,
+      "url": "https://www.greatdeals.com.sg/2027/01/01/gardens-by-the-bay-wonder-pass-unlimited-visits-flower-dome-till-may-2027",
       "source": {
-        "name": "CNA Lifestyle",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNaDR5cElCdU1qc3EzSWZnMGtMMkpxVVlQRUxiX0FYSW5Sa2pTU0lkLUhYVUpnN0E0aDVicUxuSHVBTGJDTmNUejU0WUlvSzlTdnoyS3RoN3JRSkoxT1gyTHBLNzNNdVFhNzlhd1hXd3RELW1mT1RmMm9qb09FU3FUYXItVFBRT1ZHYzRNNA?oc=5"
+        "name": "Great Deals Singapore",
+        "url": "https://www.greatdeals.com.sg/2027/01/01/gardens-by-the-bay-wonder-pass-unlimited-visits-flower-dome-till-may-2027"
       },
-      "brand": "Decathlon",
       "expires_at": "",
       "upcoming": false,
       "starts_at": "",
-      "first_seen": "2026-07-10"
+      "first_seen": "2027-01-02",
+      "image": "images/deals/gardens-by-the-bay-s-15-wonder-pass-lets-you-visit-flower-do.jpg"
     },
     {
-      "id": "up-to-70-off-selected-items-at-don-don-donki-till-19-jul-set",
-      "title": "Up to 70% off selected items at Don Don Donki till 19 Jul - SETHLUI.com",
-      "store": "Don Don Donki",
+      "id": "mcdonald-s-s-pore-launching-new-coriander-sauce-from-7-jan-2",
+      "title": "McDonald’s S’pore launching new Coriander Sauce from 7 Jan 2027",
+      "store": "McDonald's",
       "categories": [
         "food"
       ],
@@ -806,138 +628,129 @@
       "badges": [
         {
           "type": "new",
-          "label": "DON DON DONKI"
-        },
-        {
-          "type": "discount",
-          "label": "70% OFF"
+          "label": "MCDONALD'S"
         }
       ],
       "access": {
         "type": "easy",
         "label": "See source for how to redeem"
       },
-      "desc": "Up to 70% off selected items at Don Don Donki till 19 Jul SETHLUI.com",
-      "expiry": "Ends 19 Jul",
-      "heat": 100,
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWWpDTG1lbHVncC1TRkl6RkpvU2JBY2hmZjlqQ0R0RmFhLUNjOXFZUm16QVd4Vklnc3JJOEdzS1RWRk9TWWt3Y3I3TWhxSEkzbmlaV2xBaVhCSUdFTklyVkt4ZU5oTVZSa3hWWF9zMlVNd3dXclBrMVJpSTBtMmVpU3ZDOHBSaU0?oc=5",
+      "desc": "Love it or hate it, this polarising herb is getting its own dipping sauce",
+      "expiry": "Ongoing",
+      "heat": 110,
+      "url": "https://singpromos.com/dining-restaurants-food/mcdonalds-spore-launching-new-coriander-sauce-from-7-jan-2027-311847/",
       "source": {
-        "name": "SETHLUI.com",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWWpDTG1lbHVncC1TRkl6RkpvU2JBY2hmZjlqQ0R0RmFhLUNjOXFZUm16QVd4Vklnc3JJOEdzS1RWRk9TWWt3Y3I3TWhxSEkzbmlaV2xBaVhCSUdFTklyVkt4ZU5oTVZSa3hWWF9zMlVNd3dXclBrMVJpSTBtMmVpU3ZDOHBSaU0?oc=5"
+        "name": "SINGPromos",
+        "url": "https://singpromos.com/dining-restaurants-food/mcdonalds-spore-launching-new-coriander-sauce-from-7-jan-2027-311847/"
       },
-      "brand": "Don Don Donki",
-      "expires_at": "2027-07-19",
-      "upcoming": false,
-      "starts_at": "",
-      "first_seen": "2026-07-06"
+      "brand": "McDonald's",
+      "expires_at": "",
+      "upcoming": true,
+      "starts_at": "2027-01-07",
+      "first_seen": "2027-01-01",
+      "image": "images/deals/mcdonald-s-s-pore-launching-new-coriander-sauce-from-7-jan-2.jpg"
     },
     {
-      "id": "muji-online-exclusive-sale-just-dropped-with-up-to-40-off-ho",
-      "title": "MUJI Online Exclusive Sale Just Dropped with Up to 40% OFF Home and Living Picks Till April 30 - Great Deals Singapore",
-      "store": "Muji",
+      "id": "famous-filipino-bakery-mary-grace-to-open-at-paragon-with-ex",
+      "title": "Famous Filipino Bakery Mary Grace to Open at Paragon With Exclusive Bakes and New Flavours",
+      "store": "Famous Filipino Bakery Mary",
       "categories": [
-        "home"
+        "food"
       ],
-      "icon": "🏠",
+      "icon": "🍜",
       "badges": [
         {
           "type": "new",
-          "label": "MUJI"
-        },
-        {
-          "type": "discount",
-          "label": "40% OFF"
+          "label": "NEW"
         }
       ],
       "access": {
         "type": "easy",
-        "label": "Online — see source link to claim"
+        "label": "See source for how to redeem"
       },
-      "desc": "MUJI Online Exclusive Sale Just Dropped with Up to 40% OFF Home and Living Picks Till April 30 Great Deals Singapore",
+      "desc": "New flavours await at Mary Grace's upcoming Paragon kiosk.",
       "expiry": "Check link for dates",
-      "heat": 90,
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQmdYcDBWZi15eFkxMnVGZ1Z5RGJYc2wyWEVMUVkwX3JqcjdJUEpjN2lfaXY3emxFRVVxei1CUm9BSWRzODVIdzdycHpGSVozcTVWSl9uZWhTdXVjMzFobWwwb3VRTWkxT1VYc2gwaGw4dkc0T3dTb0twUW9XdXk2ZW1oQkQ?oc=5",
+      "heat": 45,
+      "url": "https://www.greatdeals.com.sg/2027/01/01/mary-grace-paragon-opening-jan-2027",
       "source": {
         "name": "Great Deals Singapore",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQmdYcDBWZi15eFkxMnVGZ1Z5RGJYc2wyWEVMUVkwX3JqcjdJUEpjN2lfaXY3emxFRVVxei1CUm9BSWRzODVIdzdycHpGSVozcTVWSl9uZWhTdXVjMzFobWwwb3VRTWkxT1VYc2gwaGw4dkc0T3dTb0twUW9XdXk2ZW1oQkQ?oc=5"
+        "url": "https://www.greatdeals.com.sg/2027/01/01/mary-grace-paragon-opening-jan-2027"
       },
-      "brand": "Muji",
       "expires_at": "",
       "upcoming": false,
       "starts_at": "",
-      "first_seen": "2026-07-06"
+      "first_seen": "2027-01-01",
+      "image": "images/deals/famous-filipino-bakery-mary-grace-to-open-at-paragon-with-ex.jpg"
     },
     {
-      "id": "nike-singapore-end-of-season-sale-adds-further-markdowns-wit",
-      "title": "Nike Singapore End of Season Sale Adds Further Markdowns with Extra 30% OFF Till April 26 - Great Deals Singapore",
-      "store": "Nike",
+      "id": "amazon-sg-offering-s-5-off-s-80-spend-with-mastercard-till-3",
+      "title": "Amazon SG offering S$5 off S$80 spend with Mastercard till 31 Jan 2027",
+      "store": "Amazon",
+      "categories": [
+        "online"
+      ],
+      "icon": "🛒",
+      "badges": [
+        {
+          "type": "new",
+          "label": "AMAZON"
+        },
+        {
+          "type": "code",
+          "label": "PROMO CODE"
+        }
+      ],
+      "access": {
+        "type": "app",
+        "label": "App or membership may be needed"
+      },
+      "desc": "Stack savings with compatible coupons and discounts, with no Prime membership required",
+      "expiry": "Ends 31 Jan",
+      "heat": 120,
+      "url": "https://singpromos.com/department-stores/amazon-sg-offering-s5-off-s80-spend-with-mastercard-till-31-jan-2027-311901/",
+      "source": {
+        "name": "SINGPromos",
+        "url": "https://singpromos.com/department-stores/amazon-sg-offering-s5-off-s80-spend-with-mastercard-till-31-jan-2027-311901/"
+      },
+      "brand": "Amazon",
+      "expires_at": "2027-01-31",
+      "upcoming": false,
+      "starts_at": "",
+      "first_seen": "2026-12-02",
+      "image": "images/deals/amazon-sg-offering-s-5-off-s-80-spend-with-mastercard-till-3.jpg"
+    },
+    {
+      "id": "sothys-july-skincare",
+      "title": "10% off + gifts worth up to $106",
+      "store": "Sothys Singapore",
+      "brand": "Sothys",
       "categories": [
         "fashion"
       ],
-      "icon": "👗",
+      "icon": "🧴",
       "badges": [
-        {
-          "type": "new",
-          "label": "NIKE"
-        },
         {
           "type": "discount",
-          "label": "30% OFF"
+          "label": "10% OFF + GIFTS"
         }
       ],
       "access": {
         "type": "easy",
-        "label": "See source for how to redeem"
+        "label": "In-store & online while stocks last"
       },
-      "desc": "Nike Singapore End of Season Sale Adds Further Markdowns with Extra 30% OFF Till April 26 Great Deals Singapore",
-      "expiry": "Check link for dates",
-      "heat": 90,
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbWY1UDZQaUdLdkhIZkJLZ2pKa2N0VHdMOEVGa0ZJRlZqWUwzZFFNLWhIcDB3LUNvcmdMcEQ3RDlYbjQ4SXdKSFRueGRUbzJlVGlydkE3bkd4RG5FX04zbnp6bUJPMWRSM2g0bnREZjRsX0hhY0lIZVVkSlVYXzBqdHUxblVKZ1JvMGNNa2RJdm5ScGZL?oc=5",
+      "desc": "Sothys July skincare offers: the new MultiVit range, complimentary gifts worth up to $106, limited-edition cleansing sets, anti-ageing offers and 10% off selected favourites.",
+      "expiry": "While stocks last",
+      "heat": 250,
+      "url": "https://sg.everydayonsales.com/promotions-freebies/",
       "source": {
-        "name": "Great Deals Singapore",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbWY1UDZQaUdLdkhIZkJLZ2pKa2N0VHdMOEVGa0ZJRlZqWUwzZFFNLWhIcDB3LUNvcmdMcEQ3RDlYbjQ4SXdKSFRueGRUbzJlVGlydkE3bkd4RG5FX04zbnp6bUJPMWRSM2g0bnREZjRsX0hhY0lIZVVkSlVYXzBqdHUxblVKZ1JvMGNNa2RJdm5ScGZL?oc=5"
+        "name": "EverydayOnSales",
+        "url": "https://sg.everydayonsales.com/promotions-freebies/"
       },
-      "brand": "Nike",
+      "first_seen": "2026-11-03",
       "expires_at": "",
       "upcoming": false,
       "starts_at": "",
-      "first_seen": "2026-07-06"
-    },
-    {
-      "id": "subway-singapore-giving-free-cookie-with-every-sub-purchase-",
-      "title": "Subway Singapore Giving FREE Cookie With Every Sub Purchase This Ramadan Till March 21 - Great Deals Singapore",
-      "store": "Subway",
-      "categories": [
-        "food"
-      ],
-      "icon": "🍜",
-      "badges": [
-        {
-          "type": "new",
-          "label": "SUBWAY"
-        },
-        {
-          "type": "free",
-          "label": "FREE"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "See source for how to redeem"
-      },
-      "desc": "Subway Singapore Giving FREE Cookie With Every Sub Purchase This Ramadan Till March 21 Great Deals Singapore",
-      "expiry": "Check link for dates",
-      "heat": 90,
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOV2lVZHk5MWJsaTlBX01LbzZwSDZZTTRZTUR4MlhmR05QcTJFZUFOYkpWSm1YaUNjMHNJZUM0aTZzS1dReXJzZElQUWpUYURhSlQzU2RBb1N5WFpCRFYyclBvVEh2WWRDY3A5UXRzeDkyTm03N1BvQklWSFhtNDFEc1hhQ0t3ZVU0bndTRg?oc=5",
-      "source": {
-        "name": "Great Deals Singapore",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOV2lVZHk5MWJsaTlBX01LbzZwSDZZTTRZTUR4MlhmR05QcTJFZUFOYkpWSm1YaUNjMHNJZUM0aTZzS1dReXJzZElQUWpUYURhSlQzU2RBb1N5WFpCRFYyclBvVEh2WWRDY3A5UXRzeDkyTm03N1BvQklWSFhtNDFEc1hhQ0t3ZVU0bndTRg?oc=5"
-      },
-      "brand": "Subway",
-      "expires_at": "",
-      "upcoming": false,
-      "starts_at": "",
-      "first_seen": "2026-07-06"
+      "image": "images/deals/sothys-july-skincare.jpg"
     },
     {
       "id": "bestdenki-jackpot",
@@ -1134,7 +947,8 @@
       "first_seen": "2026-07-05",
       "expires_at": "2027-07-09",
       "upcoming": false,
-      "starts_at": "2026-07-06"
+      "starts_at": "2026-07-06",
+      "image": "images/deals/4fingers-fried-chicken-day.jpg"
     },
     {
       "id": "breadtalk-26th-anniversary",
@@ -1199,7 +1013,8 @@
       "first_seen": "2026-07-05",
       "expires_at": "2027-07-31",
       "upcoming": false,
-      "starts_at": ""
+      "starts_at": "",
+      "image": "images/deals/swensens-saf-sundae.jpg"
     },
     {
       "id": "euyansang-online-jul",
@@ -1232,7 +1047,8 @@
       "first_seen": "2026-07-05",
       "expires_at": "2027-07-08",
       "upcoming": false,
-      "starts_at": "2026-07-02"
+      "starts_at": "2026-07-02",
+      "image": "images/deals/euyansang-online-jul.jpg"
     },
     {
       "id": "bestdenki-oppo-x9s",
@@ -1264,7 +1080,8 @@
       "first_seen": "2026-07-05",
       "expires_at": "2027-07-31",
       "upcoming": false,
-      "starts_at": ""
+      "starts_at": "",
+      "image": "images/deals/bestdenki-oppo-x9s.jpg"
     },
     {
       "id": "yellowribbon-hellokitty-plush",
@@ -1296,7 +1113,8 @@
       "first_seen": "2026-07-05",
       "expires_at": "2027-07-31",
       "upcoming": false,
-      "starts_at": ""
+      "starts_at": "",
+      "image": "images/deals/yellowribbon-hellokitty-plush.jpg"
     },
     {
       "id": "giant-durian-buffet",
@@ -1361,39 +1179,8 @@
       "first_seen": "2026-07-05",
       "expires_at": "2027-07-26",
       "upcoming": false,
-      "starts_at": ""
-    },
-    {
-      "id": "kfc-drivethru-voucher",
-      "title": "Free decal + $5 voucher, no min spend",
-      "store": "KFC · Drive-Thru outlets",
-      "brand": "KFC",
-      "categories": [
-        "food"
-      ],
-      "icon": "🍗",
-      "badges": [
-        {
-          "type": "free",
-          "label": "FREE $5 VOUCHER"
-        }
-      ],
-      "access": {
-        "type": "easy",
-        "label": "Islandwide Drive-Thru, no min spend"
-      },
-      "desc": "KFC Drive-Thru freebie: a free decal and a $5 voucher with no minimum spend, at islandwide Drive-Thru outlets while stocks last.",
-      "expiry": "While stocks last",
-      "heat": 240,
-      "url": "https://sg.everydayonsales.com/promotions-freebies/",
-      "source": {
-        "name": "EverydayOnSales",
-        "url": "https://sg.everydayonsales.com/promotions-freebies/"
-      },
-      "first_seen": "2026-07-05",
-      "expires_at": "",
-      "upcoming": false,
-      "starts_at": ""
+      "starts_at": "",
+      "image": "images/deals/harbourfront-summer-popup.jpg"
     },
     {
       "id": "zenyum-sonic2-50off",
@@ -1425,7 +1212,8 @@
       "first_seen": "2026-07-05",
       "expires_at": "2027-07-12",
       "upcoming": false,
-      "starts_at": ""
+      "starts_at": "",
+      "image": "images/deals/zenyum-sonic2-50off.jpg"
     },
     {
       "id": "sushiro-myvillage-opening",
@@ -1556,7 +1344,8 @@
       "first_seen": "2026-07-05",
       "expires_at": "2027-07-15",
       "upcoming": false,
-      "starts_at": ""
+      "starts_at": "",
+      "image": "images/deals/panasonic-grooming-10off.jpg"
     },
     {
       "id": "refash-go-green-market",
@@ -1687,7 +1476,8 @@
         "url": "https://sg.everydayonsales.com/warehouse-sale/"
       },
       "first_seen": "2026-07-05",
-      "upcoming": false
+      "upcoming": false,
+      "image": "images/deals/goldlion-moving-out.jpg"
     },
     {
       "id": "moley-apparels-closing",
@@ -1719,7 +1509,8 @@
         "url": "https://sg.everydayonsales.com/warehouse-sale/"
       },
       "first_seen": "2026-07-05",
-      "upcoming": false
+      "upcoming": false,
+      "image": "images/deals/moley-apparels-closing.jpg"
     }
   ]
 }
